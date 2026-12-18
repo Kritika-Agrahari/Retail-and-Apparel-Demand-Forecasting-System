@@ -1,0 +1,11 @@
+pandas>=2.0
+numpy>=1.24
+lightgbm>=4.0
+joblib>=1.3
+ephem>=4.1          # astronomy: tithi / lunar months / solar ingress for the Hindu calendar
+holidays>=0.50      # Diwali, Dussehra, Holi, Janmashtami, Eid ... dates
+matplotlib>=3.7
+streamlit>=1.30
+plotly>=5.18
+pytest>=7.4
+# datasets>=2.18    # optional: only for scripts that load Hugging Face datasets

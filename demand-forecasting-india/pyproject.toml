@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "demand-india"
+version = "1.0.0"
+description = "Leakage-safe demand forecasting for Indian retail with Hindu-calendar features"
+requires-python = ">=3.10"
+dependencies = ["pandas", "numpy", "lightgbm", "joblib", "ephem", "holidays", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

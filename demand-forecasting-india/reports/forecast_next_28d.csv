@@ -1,0 +1,2241 @@
+date,store_id,city,region,category,forecast,p10,p90
+2026-11-29,S10,Ahmedabad,West,Beverages,365.8,281.6,441.6
+2026-11-30,S10,Ahmedabad,West,Beverages,323.9,246.4,409.2
+2026-12-01,S10,Ahmedabad,West,Beverages,335.2,256.0,426.1
+2026-12-02,S10,Ahmedabad,West,Beverages,365.8,260.1,433.8
+2026-12-03,S10,Ahmedabad,West,Beverages,363.5,276.9,440.3
+2026-12-04,S10,Ahmedabad,West,Beverages,352.4,265.6,439.3
+2026-12-05,S10,Ahmedabad,West,Beverages,397.5,297.7,505.5
+2026-12-06,S10,Ahmedabad,West,Beverages,391.9,298.9,486.7
+2026-12-07,S10,Ahmedabad,West,Beverages,345.7,272.5,443.8
+2026-12-08,S10,Ahmedabad,West,Beverages,329.5,261.9,416.0
+2026-12-09,S10,Ahmedabad,West,Beverages,345.2,284.5,439.0
+2026-12-10,S10,Ahmedabad,West,Beverages,336.3,269.4,436.5
+2026-12-11,S10,Ahmedabad,West,Beverages,324.2,261.9,415.5
+2026-12-12,S10,Ahmedabad,West,Beverages,372.9,298.0,480.7
+2026-12-13,S10,Ahmedabad,West,Beverages,364.8,294.6,463.5
+2026-12-14,S10,Ahmedabad,West,Beverages,330.0,259.8,422.6
+2026-12-15,S10,Ahmedabad,West,Beverages,326.4,248.6,400.1
+2026-12-16,S10,Ahmedabad,West,Beverages,337.6,256.0,413.8
+2026-12-17,S10,Ahmedabad,West,Beverages,345.2,260.7,440.4
+2026-12-18,S10,Ahmedabad,West,Beverages,325.2,259.1,410.9
+2026-12-19,S10,Ahmedabad,West,Beverages,380.1,291.4,463.0
+2026-12-20,S10,Ahmedabad,West,Beverages,369.3,287.5,467.7
+2026-12-21,S10,Ahmedabad,West,Beverages,360.7,273.5,440.2
+2026-12-22,S10,Ahmedabad,West,Beverages,358.1,259.5,450.7
+2026-12-23,S10,Ahmedabad,West,Beverages,393.8,312.5,450.1
+2026-12-24,S10,Ahmedabad,West,Beverages,398.7,279.2,448.3
+2026-12-25,S10,Ahmedabad,West,Beverages,390.9,296.0,464.2
+2026-12-26,S10,Ahmedabad,West,Beverages,447.0,355.7,596.1
+2026-11-29,S10,Ahmedabad,West,Dry Fruits & Gifting,191.6,140.5,238.7
+2026-11-30,S10,Ahmedabad,West,Dry Fruits & Gifting,166.1,122.8,205.5
+2026-12-01,S10,Ahmedabad,West,Dry Fruits & Gifting,170.1,136.5,214.1
+2026-12-02,S10,Ahmedabad,West,Dry Fruits & Gifting,187.3,138.3,229.1
+2026-12-03,S10,Ahmedabad,West,Dry Fruits & Gifting,187.7,141.4,224.3
+2026-12-04,S10,Ahmedabad,West,Dry Fruits & Gifting,183.4,154.4,225.3
+2026-12-05,S10,Ahmedabad,West,Dry Fruits & Gifting,186.3,145.4,231.4
+2026-12-06,S10,Ahmedabad,West,Dry Fruits & Gifting,201.0,158.2,253.4
+2026-12-07,S10,Ahmedabad,West,Dry Fruits & Gifting,168.5,134.7,199.7
+2026-12-08,S10,Ahmedabad,West,Dry Fruits & Gifting,168.5,134.0,197.5
+2026-12-09,S10,Ahmedabad,West,Dry Fruits & Gifting,173.8,132.9,210.2
+2026-12-10,S10,Ahmedabad,West,Dry Fruits & Gifting,170.1,126.4,201.5
+2026-12-11,S10,Ahmedabad,West,Dry Fruits & Gifting,173.2,128.7,204.5
+2026-12-12,S10,Ahmedabad,West,Dry Fruits & Gifting,173.4,122.9,203.1
+2026-12-13,S10,Ahmedabad,West,Dry Fruits & Gifting,169.4,133.6,222.7
+2026-12-14,S10,Ahmedabad,West,Dry Fruits & Gifting,144.0,113.4,175.4
+2026-12-15,S10,Ahmedabad,West,Dry Fruits & Gifting,141.4,114.3,182.5
+2026-12-16,S10,Ahmedabad,West,Dry Fruits & Gifting,144.0,121.3,173.6
+2026-12-17,S10,Ahmedabad,West,Dry Fruits & Gifting,132.3,109.9,173.9
+2026-12-18,S10,Ahmedabad,West,Dry Fruits & Gifting,134.4,110.3,170.1
+2026-12-19,S10,Ahmedabad,West,Dry Fruits & Gifting,153.4,124.3,197.7
+2026-12-20,S10,Ahmedabad,West,Dry Fruits & Gifting,158.7,128.2,214.5
+2026-12-21,S10,Ahmedabad,West,Dry Fruits & Gifting,141.3,100.7,183.6
+2026-12-22,S10,Ahmedabad,West,Dry Fruits & Gifting,153.3,106.8,189.9
+2026-12-23,S10,Ahmedabad,West,Dry Fruits & Gifting,166.4,120.8,220.0
+2026-12-24,S10,Ahmedabad,West,Dry Fruits & Gifting,178.7,123.2,224.8
+2026-12-25,S10,Ahmedabad,West,Dry Fruits & Gifting,193.0,133.7,247.5
+2026-12-26,S10,Ahmedabad,West,Dry Fruits & Gifting,188.7,141.7,227.7
+2026-11-29,S10,Ahmedabad,West,Electronics,68.8,48.1,90.9
+2026-11-30,S10,Ahmedabad,West,Electronics,58.0,42.7,76.9
+2026-12-01,S10,Ahmedabad,West,Electronics,66.4,50.3,89.3
+2026-12-02,S10,Ahmedabad,West,Electronics,69.0,50.8,85.5
+2026-12-03,S10,Ahmedabad,West,Electronics,73.1,48.6,87.7
+2026-12-04,S10,Ahmedabad,West,Electronics,71.7,53.0,88.5
+2026-12-05,S10,Ahmedabad,West,Electronics,82.3,67.6,111.7
+2026-12-06,S10,Ahmedabad,West,Electronics,79.0,65.3,105.8
+2026-12-07,S10,Ahmedabad,West,Electronics,66.8,55.1,85.9
+2026-12-08,S10,Ahmedabad,West,Electronics,60.1,48.7,82.2
+2026-12-09,S10,Ahmedabad,West,Electronics,65.2,48.7,82.2
+2026-12-10,S10,Ahmedabad,West,Electronics,63.1,45.7,82.6
+2026-12-11,S10,Ahmedabad,West,Electronics,64.0,46.1,84.4
+2026-12-12,S10,Ahmedabad,West,Electronics,65.2,48.1,83.5
+2026-12-13,S10,Ahmedabad,West,Electronics,68.6,47.7,82.8
+2026-12-14,S10,Ahmedabad,West,Electronics,55.2,36.1,67.9
+2026-12-15,S10,Ahmedabad,West,Electronics,54.5,38.1,67.7
+2026-12-16,S10,Ahmedabad,West,Electronics,56.8,42.0,74.1
+2026-12-17,S10,Ahmedabad,West,Electronics,53.5,35.9,68.9
+2026-12-18,S10,Ahmedabad,West,Electronics,56.6,33.8,68.1
+2026-12-19,S10,Ahmedabad,West,Electronics,63.8,45.5,81.4
+2026-12-20,S10,Ahmedabad,West,Electronics,62.7,42.7,84.3
+2026-12-21,S10,Ahmedabad,West,Electronics,50.7,34.7,68.7
+2026-12-22,S10,Ahmedabad,West,Electronics,46.9,29.3,62.5
+2026-12-23,S10,Ahmedabad,West,Electronics,48.4,32.7,65.6
+2026-12-24,S10,Ahmedabad,West,Electronics,47.1,35.3,64.5
+2026-12-25,S10,Ahmedabad,West,Electronics,48.3,38.8,65.9
+2026-12-26,S10,Ahmedabad,West,Electronics,54.7,41.0,73.6
+2026-11-29,S10,Ahmedabad,West,Ethnic Wear,277.7,189.5,361.5
+2026-11-30,S10,Ahmedabad,West,Ethnic Wear,232.5,157.7,298.0
+2026-12-01,S10,Ahmedabad,West,Ethnic Wear,247.6,172.4,312.5
+2026-12-02,S10,Ahmedabad,West,Ethnic Wear,277.1,186.6,331.4
+2026-12-03,S10,Ahmedabad,West,Ethnic Wear,271.0,193.0,321.1
+2026-12-04,S10,Ahmedabad,West,Ethnic Wear,269.8,190.6,311.7
+2026-12-05,S10,Ahmedabad,West,Ethnic Wear,300.4,206.5,395.1
+2026-12-06,S10,Ahmedabad,West,Ethnic Wear,297.5,201.7,377.7
+2026-12-07,S10,Ahmedabad,West,Ethnic Wear,238.5,180.8,299.9
+2026-12-08,S10,Ahmedabad,West,Ethnic Wear,222.1,165.7,282.2
+2026-12-09,S10,Ahmedabad,West,Ethnic Wear,240.6,167.9,309.9
+2026-12-10,S10,Ahmedabad,West,Ethnic Wear,228.3,173.7,308.2
+2026-12-11,S10,Ahmedabad,West,Ethnic Wear,226.3,173.5,315.5
+2026-12-12,S10,Ahmedabad,West,Ethnic Wear,246.9,196.3,354.9
+2026-12-13,S10,Ahmedabad,West,Ethnic Wear,238.8,195.4,349.2
+2026-12-14,S10,Ahmedabad,West,Ethnic Wear,185.1,149.0,268.1
+2026-12-15,S10,Ahmedabad,West,Ethnic Wear,162.3,116.9,222.5
+2026-12-16,S10,Ahmedabad,West,Ethnic Wear,156.9,118.5,213.0
+2026-12-17,S10,Ahmedabad,West,Ethnic Wear,119.7,96.3,166.1
+2026-12-18,S10,Ahmedabad,West,Ethnic Wear,121.5,92.5,154.4
+2026-12-19,S10,Ahmedabad,West,Ethnic Wear,125.7,105.3,177.3
+2026-12-20,S10,Ahmedabad,West,Ethnic Wear,119.2,100.4,168.6
+2026-12-21,S10,Ahmedabad,West,Ethnic Wear,101.8,85.4,134.6
+2026-12-22,S10,Ahmedabad,West,Ethnic Wear,101.9,76.9,128.3
+2026-12-23,S10,Ahmedabad,West,Ethnic Wear,102.8,80.7,143.8
+2026-12-24,S10,Ahmedabad,West,Ethnic Wear,102.0,78.4,143.2
+2026-12-25,S10,Ahmedabad,West,Ethnic Wear,105.3,75.6,145.3
+2026-12-26,S10,Ahmedabad,West,Ethnic Wear,125.6,91.9,177.5
+2026-11-29,S10,Ahmedabad,West,Grocery Staples,1054.4,797.4,1311.4
+2026-11-30,S10,Ahmedabad,West,Grocery Staples,956.8,675.1,1167.0
+2026-12-01,S10,Ahmedabad,West,Grocery Staples,1026.1,806.3,1292.3
+2026-12-02,S10,Ahmedabad,West,Grocery Staples,1108.5,786.5,1340.2
+2026-12-03,S10,Ahmedabad,West,Grocery Staples,1110.3,790.9,1341.5
+2026-12-04,S10,Ahmedabad,West,Grocery Staples,1124.3,761.5,1286.5
+2026-12-05,S10,Ahmedabad,West,Grocery Staples,1103.0,882.9,1350.0
+2026-12-06,S10,Ahmedabad,West,Grocery Staples,1126.5,882.8,1351.3
+2026-12-07,S10,Ahmedabad,West,Grocery Staples,988.5,757.1,1192.4
+2026-12-08,S10,Ahmedabad,West,Grocery Staples,950.5,751.9,1126.5
+2026-12-09,S10,Ahmedabad,West,Grocery Staples,945.0,720.9,1173.6
+2026-12-10,S10,Ahmedabad,West,Grocery Staples,890.6,700.9,1220.5
+2026-12-11,S10,Ahmedabad,West,Grocery Staples,898.2,679.5,1187.6
+2026-12-12,S10,Ahmedabad,West,Grocery Staples,910.5,752.1,1207.8
+2026-12-13,S10,Ahmedabad,West,Grocery Staples,884.6,782.9,1229.0
+2026-12-14,S10,Ahmedabad,West,Grocery Staples,925.2,623.1,1176.2
+2026-12-15,S10,Ahmedabad,West,Grocery Staples,857.8,628.3,1124.6
+2026-12-16,S10,Ahmedabad,West,Grocery Staples,814.0,636.2,1157.3
+2026-12-17,S10,Ahmedabad,West,Grocery Staples,844.9,635.6,1129.8
+2026-12-18,S10,Ahmedabad,West,Grocery Staples,858.8,636.3,1116.0
+2026-12-19,S10,Ahmedabad,West,Grocery Staples,938.8,666.9,1143.1
+2026-12-20,S10,Ahmedabad,West,Grocery Staples,928.1,660.7,1161.0
+2026-12-21,S10,Ahmedabad,West,Grocery Staples,763.9,555.9,1055.3
+2026-12-22,S10,Ahmedabad,West,Grocery Staples,818.5,587.5,1048.4
+2026-12-23,S10,Ahmedabad,West,Grocery Staples,830.7,547.0,1104.9
+2026-12-24,S10,Ahmedabad,West,Grocery Staples,772.6,591.5,1103.1
+2026-12-25,S10,Ahmedabad,West,Grocery Staples,733.6,589.5,1092.2
+2026-12-26,S10,Ahmedabad,West,Grocery Staples,828.1,550.0,1155.1
+2026-11-29,S10,Ahmedabad,West,Home Decor,90.8,65.0,110.3
+2026-11-30,S10,Ahmedabad,West,Home Decor,78.2,56.8,103.2
+2026-12-01,S10,Ahmedabad,West,Home Decor,80.7,64.7,107.9
+2026-12-02,S10,Ahmedabad,West,Home Decor,90.7,67.0,128.2
+2026-12-03,S10,Ahmedabad,West,Home Decor,87.5,66.7,117.3
+2026-12-04,S10,Ahmedabad,West,Home Decor,85.2,63.9,105.8
+2026-12-05,S10,Ahmedabad,West,Home Decor,89.1,67.5,109.9
+2026-12-06,S10,Ahmedabad,West,Home Decor,87.4,70.9,118.5
+2026-12-07,S10,Ahmedabad,West,Home Decor,78.2,66.1,105.0
+2026-12-08,S10,Ahmedabad,West,Home Decor,80.5,64.7,102.8
+2026-12-09,S10,Ahmedabad,West,Home Decor,86.4,66.2,107.8
+2026-12-10,S10,Ahmedabad,West,Home Decor,82.0,63.6,101.7
+2026-12-11,S10,Ahmedabad,West,Home Decor,79.2,62.7,104.2
+2026-12-12,S10,Ahmedabad,West,Home Decor,85.2,63.8,118.3
+2026-12-13,S10,Ahmedabad,West,Home Decor,82.4,64.1,112.0
+2026-12-14,S10,Ahmedabad,West,Home Decor,71.6,53.0,97.0
+2026-12-15,S10,Ahmedabad,West,Home Decor,68.5,49.7,90.0
+2026-12-16,S10,Ahmedabad,West,Home Decor,68.9,53.0,93.4
+2026-12-17,S10,Ahmedabad,West,Home Decor,64.9,45.0,84.5
+2026-12-18,S10,Ahmedabad,West,Home Decor,61.7,41.3,83.4
+2026-12-19,S10,Ahmedabad,West,Home Decor,69.6,55.6,90.3
+2026-12-20,S10,Ahmedabad,West,Home Decor,65.7,53.4,85.8
+2026-12-21,S10,Ahmedabad,West,Home Decor,57.3,40.0,70.9
+2026-12-22,S10,Ahmedabad,West,Home Decor,55.7,41.6,68.3
+2026-12-23,S10,Ahmedabad,West,Home Decor,57.9,42.3,75.7
+2026-12-24,S10,Ahmedabad,West,Home Decor,55.4,42.1,73.8
+2026-12-25,S10,Ahmedabad,West,Home Decor,56.2,36.0,72.3
+2026-12-26,S10,Ahmedabad,West,Home Decor,68.1,55.0,89.8
+2026-11-29,S10,Ahmedabad,West,Jewellery,62.6,44.0,80.0
+2026-11-30,S10,Ahmedabad,West,Jewellery,50.0,37.1,71.4
+2026-12-01,S10,Ahmedabad,West,Jewellery,51.0,41.1,78.4
+2026-12-02,S10,Ahmedabad,West,Jewellery,57.6,43.4,77.6
+2026-12-03,S10,Ahmedabad,West,Jewellery,63.0,43.6,89.0
+2026-12-04,S10,Ahmedabad,West,Jewellery,65.8,51.8,88.1
+2026-12-05,S10,Ahmedabad,West,Jewellery,69.0,52.6,95.0
+2026-12-06,S10,Ahmedabad,West,Jewellery,68.2,52.3,93.9
+2026-12-07,S10,Ahmedabad,West,Jewellery,59.4,47.2,79.1
+2026-12-08,S10,Ahmedabad,West,Jewellery,56.0,43.3,78.9
+2026-12-09,S10,Ahmedabad,West,Jewellery,57.5,40.9,82.8
+2026-12-10,S10,Ahmedabad,West,Jewellery,52.4,38.0,70.4
+2026-12-11,S10,Ahmedabad,West,Jewellery,49.2,36.2,68.0
+2026-12-12,S10,Ahmedabad,West,Jewellery,50.9,38.1,70.2
+2026-12-13,S10,Ahmedabad,West,Jewellery,46.7,37.8,64.2
+2026-12-14,S10,Ahmedabad,West,Jewellery,39.2,30.3,55.2
+2026-12-15,S10,Ahmedabad,West,Jewellery,34.7,24.8,48.3
+2026-12-16,S10,Ahmedabad,West,Jewellery,32.4,23.4,47.5
+2026-12-17,S10,Ahmedabad,West,Jewellery,23.4,13.6,34.9
+2026-12-18,S10,Ahmedabad,West,Jewellery,23.6,12.3,31.7
+2026-12-19,S10,Ahmedabad,West,Jewellery,24.8,15.6,34.3
+2026-12-20,S10,Ahmedabad,West,Jewellery,25.1,17.4,36.0
+2026-12-21,S10,Ahmedabad,West,Jewellery,21.5,13.8,30.4
+2026-12-22,S10,Ahmedabad,West,Jewellery,20.4,12.5,27.4
+2026-12-23,S10,Ahmedabad,West,Jewellery,21.4,13.8,28.8
+2026-12-24,S10,Ahmedabad,West,Jewellery,21.3,13.1,29.1
+2026-12-25,S10,Ahmedabad,West,Jewellery,21.4,13.8,29.7
+2026-12-26,S10,Ahmedabad,West,Jewellery,24.4,16.5,33.8
+2026-11-29,S10,Ahmedabad,West,Sweets & Snacks,420.4,295.2,545.2
+2026-11-30,S10,Ahmedabad,West,Sweets & Snacks,379.9,259.0,468.6
+2026-12-01,S10,Ahmedabad,West,Sweets & Snacks,386.6,266.4,487.9
+2026-12-02,S10,Ahmedabad,West,Sweets & Snacks,416.4,303.3,532.1
+2026-12-03,S10,Ahmedabad,West,Sweets & Snacks,405.6,278.7,527.2
+2026-12-04,S10,Ahmedabad,West,Sweets & Snacks,411.2,289.7,531.8
+2026-12-05,S10,Ahmedabad,West,Sweets & Snacks,410.8,321.4,555.1
+2026-12-06,S10,Ahmedabad,West,Sweets & Snacks,430.9,334.1,567.2
+2026-12-07,S10,Ahmedabad,West,Sweets & Snacks,382.4,265.9,488.0
+2026-12-08,S10,Ahmedabad,West,Sweets & Snacks,378.5,291.5,477.1
+2026-12-09,S10,Ahmedabad,West,Sweets & Snacks,392.6,301.8,498.4
+2026-12-10,S10,Ahmedabad,West,Sweets & Snacks,382.3,292.9,466.2
+2026-12-11,S10,Ahmedabad,West,Sweets & Snacks,376.2,279.7,459.0
+2026-12-12,S10,Ahmedabad,West,Sweets & Snacks,381.2,293.9,459.9
+2026-12-13,S10,Ahmedabad,West,Sweets & Snacks,376.7,290.3,473.7
+2026-12-14,S10,Ahmedabad,West,Sweets & Snacks,333.7,243.5,449.3
+2026-12-15,S10,Ahmedabad,West,Sweets & Snacks,334.5,237.0,423.5
+2026-12-16,S10,Ahmedabad,West,Sweets & Snacks,324.4,240.2,420.3
+2026-12-17,S10,Ahmedabad,West,Sweets & Snacks,290.5,223.2,386.4
+2026-12-18,S10,Ahmedabad,West,Sweets & Snacks,280.1,200.7,369.9
+2026-12-19,S10,Ahmedabad,West,Sweets & Snacks,309.5,235.9,423.0
+2026-12-20,S10,Ahmedabad,West,Sweets & Snacks,327.8,238.6,431.4
+2026-12-21,S10,Ahmedabad,West,Sweets & Snacks,308.8,226.8,383.5
+2026-12-22,S10,Ahmedabad,West,Sweets & Snacks,287.7,228.2,363.0
+2026-12-23,S10,Ahmedabad,West,Sweets & Snacks,293.2,228.7,380.4
+2026-12-24,S10,Ahmedabad,West,Sweets & Snacks,329.5,237.5,459.4
+2026-12-25,S10,Ahmedabad,West,Sweets & Snacks,343.5,247.1,492.9
+2026-12-26,S10,Ahmedabad,West,Sweets & Snacks,328.9,243.1,451.2
+2026-11-29,S03,Bengaluru,South,Beverages,351.0,250.0,432.1
+2026-11-30,S03,Bengaluru,South,Beverages,293.1,210.0,345.4
+2026-12-01,S03,Bengaluru,South,Beverages,314.7,218.6,368.5
+2026-12-02,S03,Bengaluru,South,Beverages,331.8,241.1,397.2
+2026-12-03,S03,Bengaluru,South,Beverages,327.2,240.7,401.3
+2026-12-04,S03,Bengaluru,South,Beverages,327.5,239.0,371.7
+2026-12-05,S03,Bengaluru,South,Beverages,342.5,234.6,432.6
+2026-12-06,S03,Bengaluru,South,Beverages,344.0,243.1,427.7
+2026-12-07,S03,Bengaluru,South,Beverages,300.1,228.4,375.5
+2026-12-08,S03,Bengaluru,South,Beverages,294.2,222.3,361.6
+2026-12-09,S03,Bengaluru,South,Beverages,303.3,211.9,373.4
+2026-12-10,S03,Bengaluru,South,Beverages,292.2,219.2,359.4
+2026-12-11,S03,Bengaluru,South,Beverages,301.8,214.6,355.2
+2026-12-12,S03,Bengaluru,South,Beverages,331.5,229.2,400.5
+2026-12-13,S03,Bengaluru,South,Beverages,334.0,242.0,394.1
+2026-12-14,S03,Bengaluru,South,Beverages,302.1,221.0,364.3
+2026-12-15,S03,Bengaluru,South,Beverages,296.1,219.5,362.0
+2026-12-16,S03,Bengaluru,South,Beverages,299.3,224.2,370.0
+2026-12-17,S03,Bengaluru,South,Beverages,290.1,228.6,361.4
+2026-12-18,S03,Bengaluru,South,Beverages,296.8,227.4,362.7
+2026-12-19,S03,Bengaluru,South,Beverages,344.5,263.3,404.6
+2026-12-20,S03,Bengaluru,South,Beverages,340.9,255.9,388.8
+2026-12-21,S03,Bengaluru,South,Beverages,303.1,224.4,369.8
+2026-12-22,S03,Bengaluru,South,Beverages,308.8,221.5,354.1
+2026-12-23,S03,Bengaluru,South,Beverages,321.9,236.6,372.0
+2026-12-24,S03,Bengaluru,South,Beverages,331.6,232.7,377.4
+2026-12-25,S03,Bengaluru,South,Beverages,364.5,241.0,395.6
+2026-12-26,S03,Bengaluru,South,Beverages,388.4,274.6,417.5
+2026-11-29,S03,Bengaluru,South,Dry Fruits & Gifting,215.9,148.2,251.7
+2026-11-30,S03,Bengaluru,South,Dry Fruits & Gifting,195.0,133.8,231.0
+2026-12-01,S03,Bengaluru,South,Dry Fruits & Gifting,199.9,151.3,242.0
+2026-12-02,S03,Bengaluru,South,Dry Fruits & Gifting,218.7,155.2,247.4
+2026-12-03,S03,Bengaluru,South,Dry Fruits & Gifting,220.2,164.4,252.9
+2026-12-04,S03,Bengaluru,South,Dry Fruits & Gifting,219.3,168.1,260.5
+2026-12-05,S03,Bengaluru,South,Dry Fruits & Gifting,239.4,171.2,302.5
+2026-12-06,S03,Bengaluru,South,Dry Fruits & Gifting,239.8,173.8,287.4
+2026-12-07,S03,Bengaluru,South,Dry Fruits & Gifting,207.2,163.9,264.0
+2026-12-08,S03,Bengaluru,South,Dry Fruits & Gifting,208.6,167.9,266.4
+2026-12-09,S03,Bengaluru,South,Dry Fruits & Gifting,211.8,165.3,269.6
+2026-12-10,S03,Bengaluru,South,Dry Fruits & Gifting,207.7,159.4,252.1
+2026-12-11,S03,Bengaluru,South,Dry Fruits & Gifting,205.3,154.3,248.4
+2026-12-12,S03,Bengaluru,South,Dry Fruits & Gifting,217.7,151.8,270.6
+2026-12-13,S03,Bengaluru,South,Dry Fruits & Gifting,217.7,157.7,256.5
+2026-12-14,S03,Bengaluru,South,Dry Fruits & Gifting,187.9,137.0,236.6
+2026-12-15,S03,Bengaluru,South,Dry Fruits & Gifting,172.0,133.6,228.7
+2026-12-16,S03,Bengaluru,South,Dry Fruits & Gifting,188.8,134.2,251.5
+2026-12-17,S03,Bengaluru,South,Dry Fruits & Gifting,188.0,141.9,256.5
+2026-12-18,S03,Bengaluru,South,Dry Fruits & Gifting,188.2,141.5,250.8
+2026-12-19,S03,Bengaluru,South,Dry Fruits & Gifting,192.5,133.3,265.6
+2026-12-20,S03,Bengaluru,South,Dry Fruits & Gifting,183.2,132.4,259.2
+2026-12-21,S03,Bengaluru,South,Dry Fruits & Gifting,182.9,127.1,234.0
+2026-12-22,S03,Bengaluru,South,Dry Fruits & Gifting,185.6,129.5,223.3
+2026-12-23,S03,Bengaluru,South,Dry Fruits & Gifting,200.2,149.0,259.9
+2026-12-24,S03,Bengaluru,South,Dry Fruits & Gifting,212.9,149.5,271.1
+2026-12-25,S03,Bengaluru,South,Dry Fruits & Gifting,236.6,166.0,305.8
+2026-12-26,S03,Bengaluru,South,Dry Fruits & Gifting,231.2,161.8,290.2
+2026-11-29,S03,Bengaluru,South,Electronics,64.6,43.6,85.9
+2026-11-30,S03,Bengaluru,South,Electronics,57.2,40.5,72.0
+2026-12-01,S03,Bengaluru,South,Electronics,61.8,45.8,85.2
+2026-12-02,S03,Bengaluru,South,Electronics,69.3,50.4,87.6
+2026-12-03,S03,Bengaluru,South,Electronics,70.4,45.8,86.4
+2026-12-04,S03,Bengaluru,South,Electronics,68.8,45.1,83.0
+2026-12-05,S03,Bengaluru,South,Electronics,73.6,52.1,92.1
+2026-12-06,S03,Bengaluru,South,Electronics,69.1,52.2,86.3
+2026-12-07,S03,Bengaluru,South,Electronics,60.2,44.6,75.9
+2026-12-08,S03,Bengaluru,South,Electronics,53.6,40.0,74.9
+2026-12-09,S03,Bengaluru,South,Electronics,56.0,39.4,77.1
+2026-12-10,S03,Bengaluru,South,Electronics,57.3,38.4,75.2
+2026-12-11,S03,Bengaluru,South,Electronics,54.8,39.3,72.7
+2026-12-12,S03,Bengaluru,South,Electronics,61.5,40.3,77.8
+2026-12-13,S03,Bengaluru,South,Electronics,58.4,40.2,75.6
+2026-12-14,S03,Bengaluru,South,Electronics,51.3,35.3,66.4
+2026-12-15,S03,Bengaluru,South,Electronics,50.2,35.2,66.0
+2026-12-16,S03,Bengaluru,South,Electronics,51.3,34.8,70.1
+2026-12-17,S03,Bengaluru,South,Electronics,50.1,33.3,63.4
+2026-12-18,S03,Bengaluru,South,Electronics,50.2,30.6,63.1
+2026-12-19,S03,Bengaluru,South,Electronics,56.9,37.3,69.6
+2026-12-20,S03,Bengaluru,South,Electronics,54.7,34.6,68.5
+2026-12-21,S03,Bengaluru,South,Electronics,44.2,31.0,57.4
+2026-12-22,S03,Bengaluru,South,Electronics,40.8,30.4,54.6
+2026-12-23,S03,Bengaluru,South,Electronics,43.4,33.4,56.9
+2026-12-24,S03,Bengaluru,South,Electronics,44.2,33.6,59.0
+2026-12-25,S03,Bengaluru,South,Electronics,46.2,32.9,62.0
+2026-12-26,S03,Bengaluru,South,Electronics,55.2,38.4,70.0
+2026-11-29,S03,Bengaluru,South,Ethnic Wear,309.3,203.0,389.3
+2026-11-30,S03,Bengaluru,South,Ethnic Wear,249.2,161.2,302.0
+2026-12-01,S03,Bengaluru,South,Ethnic Wear,263.0,177.9,330.1
+2026-12-02,S03,Bengaluru,South,Ethnic Wear,320.5,207.9,370.4
+2026-12-03,S03,Bengaluru,South,Ethnic Wear,347.9,221.5,383.4
+2026-12-04,S03,Bengaluru,South,Ethnic Wear,323.1,219.6,363.8
+2026-12-05,S03,Bengaluru,South,Ethnic Wear,340.8,232.4,412.9
+2026-12-06,S03,Bengaluru,South,Ethnic Wear,339.5,232.2,425.7
+2026-12-07,S03,Bengaluru,South,Ethnic Wear,251.2,181.7,298.8
+2026-12-08,S03,Bengaluru,South,Ethnic Wear,237.2,174.8,298.1
+2026-12-09,S03,Bengaluru,South,Ethnic Wear,264.8,186.1,332.5
+2026-12-10,S03,Bengaluru,South,Ethnic Wear,249.5,179.2,293.3
+2026-12-11,S03,Bengaluru,South,Ethnic Wear,247.2,176.6,289.7
+2026-12-12,S03,Bengaluru,South,Ethnic Wear,234.8,178.2,311.7
+2026-12-13,S03,Bengaluru,South,Ethnic Wear,244.5,181.7,329.1
+2026-12-14,S03,Bengaluru,South,Ethnic Wear,183.1,140.7,242.5
+2026-12-15,S03,Bengaluru,South,Ethnic Wear,175.8,127.7,219.2
+2026-12-16,S03,Bengaluru,South,Ethnic Wear,173.7,130.0,218.6
+2026-12-17,S03,Bengaluru,South,Ethnic Wear,138.6,108.3,186.7
+2026-12-18,S03,Bengaluru,South,Ethnic Wear,134.6,103.0,172.0
+2026-12-19,S03,Bengaluru,South,Ethnic Wear,149.0,117.3,207.0
+2026-12-20,S03,Bengaluru,South,Ethnic Wear,153.2,117.3,220.6
+2026-12-21,S03,Bengaluru,South,Ethnic Wear,129.1,103.2,177.2
+2026-12-22,S03,Bengaluru,South,Ethnic Wear,113.5,88.7,144.4
+2026-12-23,S03,Bengaluru,South,Ethnic Wear,118.2,93.7,150.2
+2026-12-24,S03,Bengaluru,South,Ethnic Wear,120.0,95.2,150.2
+2026-12-25,S03,Bengaluru,South,Ethnic Wear,121.8,95.4,152.7
+2026-12-26,S03,Bengaluru,South,Ethnic Wear,127.1,105.6,165.7
+2026-11-29,S03,Bengaluru,South,Grocery Staples,1159.9,838.7,1429.0
+2026-11-30,S03,Bengaluru,South,Grocery Staples,1048.3,780.4,1276.7
+2026-12-01,S03,Bengaluru,South,Grocery Staples,1117.6,782.8,1338.5
+2026-12-02,S03,Bengaluru,South,Grocery Staples,1207.2,816.1,1382.4
+2026-12-03,S03,Bengaluru,South,Grocery Staples,1189.1,836.1,1390.0
+2026-12-04,S03,Bengaluru,South,Grocery Staples,1199.4,819.3,1366.2
+2026-12-05,S03,Bengaluru,South,Grocery Staples,1192.8,937.4,1534.7
+2026-12-06,S03,Bengaluru,South,Grocery Staples,1199.4,896.5,1548.6
+2026-12-07,S03,Bengaluru,South,Grocery Staples,1188.5,796.7,1328.4
+2026-12-08,S03,Bengaluru,South,Grocery Staples,1110.1,739.2,1222.2
+2026-12-09,S03,Bengaluru,South,Grocery Staples,1060.1,790.2,1338.8
+2026-12-10,S03,Bengaluru,South,Grocery Staples,1063.3,736.0,1324.8
+2026-12-11,S03,Bengaluru,South,Grocery Staples,1025.6,712.7,1269.0
+2026-12-12,S03,Bengaluru,South,Grocery Staples,1113.8,755.8,1417.9
+2026-12-13,S03,Bengaluru,South,Grocery Staples,1105.4,745.6,1336.4
+2026-12-14,S03,Bengaluru,South,Grocery Staples,960.3,680.0,1241.4
+2026-12-15,S03,Bengaluru,South,Grocery Staples,860.4,678.2,1131.1
+2026-12-16,S03,Bengaluru,South,Grocery Staples,967.8,727.2,1247.7
+2026-12-17,S03,Bengaluru,South,Grocery Staples,886.0,696.8,1124.0
+2026-12-18,S03,Bengaluru,South,Grocery Staples,892.7,701.2,1157.1
+2026-12-19,S03,Bengaluru,South,Grocery Staples,930.1,755.3,1220.5
+2026-12-20,S03,Bengaluru,South,Grocery Staples,958.9,805.6,1335.4
+2026-12-21,S03,Bengaluru,South,Grocery Staples,903.2,736.9,1177.5
+2026-12-22,S03,Bengaluru,South,Grocery Staples,846.1,692.7,1146.9
+2026-12-23,S03,Bengaluru,South,Grocery Staples,861.0,704.9,1203.2
+2026-12-24,S03,Bengaluru,South,Grocery Staples,843.0,621.4,1155.5
+2026-12-25,S03,Bengaluru,South,Grocery Staples,853.2,657.3,1195.5
+2026-12-26,S03,Bengaluru,South,Grocery Staples,921.9,692.9,1218.5
+2026-11-29,S03,Bengaluru,South,Home Decor,114.0,81.6,144.1
+2026-11-30,S03,Bengaluru,South,Home Decor,99.4,71.3,126.4
+2026-12-01,S03,Bengaluru,South,Home Decor,105.3,75.1,138.8
+2026-12-02,S03,Bengaluru,South,Home Decor,113.8,82.1,156.5
+2026-12-03,S03,Bengaluru,South,Home Decor,110.1,79.9,143.6
+2026-12-04,S03,Bengaluru,South,Home Decor,115.0,85.4,142.8
+2026-12-05,S03,Bengaluru,South,Home Decor,119.1,91.0,152.7
+2026-12-06,S03,Bengaluru,South,Home Decor,121.9,91.4,167.7
+2026-12-07,S03,Bengaluru,South,Home Decor,103.5,79.3,133.5
+2026-12-08,S03,Bengaluru,South,Home Decor,99.4,76.3,128.0
+2026-12-09,S03,Bengaluru,South,Home Decor,106.0,77.0,142.2
+2026-12-10,S03,Bengaluru,South,Home Decor,100.4,72.0,137.7
+2026-12-11,S03,Bengaluru,South,Home Decor,99.9,71.4,136.0
+2026-12-12,S03,Bengaluru,South,Home Decor,105.7,78.5,136.1
+2026-12-13,S03,Bengaluru,South,Home Decor,104.9,83.1,147.7
+2026-12-14,S03,Bengaluru,South,Home Decor,89.9,66.9,126.4
+2026-12-15,S03,Bengaluru,South,Home Decor,84.0,59.2,113.9
+2026-12-16,S03,Bengaluru,South,Home Decor,90.7,61.0,122.2
+2026-12-17,S03,Bengaluru,South,Home Decor,80.0,56.8,106.8
+2026-12-18,S03,Bengaluru,South,Home Decor,80.0,56.1,97.8
+2026-12-19,S03,Bengaluru,South,Home Decor,82.0,64.8,117.1
+2026-12-20,S03,Bengaluru,South,Home Decor,83.1,64.8,112.1
+2026-12-21,S03,Bengaluru,South,Home Decor,68.1,51.6,94.8
+2026-12-22,S03,Bengaluru,South,Home Decor,66.8,46.7,90.4
+2026-12-23,S03,Bengaluru,South,Home Decor,68.4,52.2,95.6
+2026-12-24,S03,Bengaluru,South,Home Decor,67.9,53.4,97.0
+2026-12-25,S03,Bengaluru,South,Home Decor,74.4,54.1,103.8
+2026-12-26,S03,Bengaluru,South,Home Decor,84.7,67.1,115.2
+2026-11-29,S03,Bengaluru,South,Jewellery,73.7,46.2,95.9
+2026-11-30,S03,Bengaluru,South,Jewellery,59.6,44.0,83.3
+2026-12-01,S03,Bengaluru,South,Jewellery,62.6,48.2,88.7
+2026-12-02,S03,Bengaluru,South,Jewellery,72.3,53.8,101.2
+2026-12-03,S03,Bengaluru,South,Jewellery,74.2,54.9,102.5
+2026-12-04,S03,Bengaluru,South,Jewellery,74.4,58.1,105.7
+2026-12-05,S03,Bengaluru,South,Jewellery,74.7,52.1,107.3
+2026-12-06,S03,Bengaluru,South,Jewellery,74.5,54.0,98.6
+2026-12-07,S03,Bengaluru,South,Jewellery,63.8,51.1,84.2
+2026-12-08,S03,Bengaluru,South,Jewellery,56.7,43.1,79.6
+2026-12-09,S03,Bengaluru,South,Jewellery,60.7,44.2,85.7
+2026-12-10,S03,Bengaluru,South,Jewellery,57.5,42.2,80.5
+2026-12-11,S03,Bengaluru,South,Jewellery,54.4,38.5,76.8
+2026-12-12,S03,Bengaluru,South,Jewellery,56.4,38.1,81.7
+2026-12-13,S03,Bengaluru,South,Jewellery,56.5,40.5,75.1
+2026-12-14,S03,Bengaluru,South,Jewellery,44.8,33.7,63.3
+2026-12-15,S03,Bengaluru,South,Jewellery,39.6,30.2,54.4
+2026-12-16,S03,Bengaluru,South,Jewellery,39.9,29.7,55.0
+2026-12-17,S03,Bengaluru,South,Jewellery,26.0,16.4,37.3
+2026-12-18,S03,Bengaluru,South,Jewellery,27.3,18.8,37.7
+2026-12-19,S03,Bengaluru,South,Jewellery,28.4,21.3,40.8
+2026-12-20,S03,Bengaluru,South,Jewellery,28.4,20.6,38.6
+2026-12-21,S03,Bengaluru,South,Jewellery,24.7,16.1,33.0
+2026-12-22,S03,Bengaluru,South,Jewellery,24.0,16.4,32.6
+2026-12-23,S03,Bengaluru,South,Jewellery,24.1,17.3,33.9
+2026-12-24,S03,Bengaluru,South,Jewellery,24.2,16.6,33.0
+2026-12-25,S03,Bengaluru,South,Jewellery,24.2,16.3,32.7
+2026-12-26,S03,Bengaluru,South,Jewellery,28.6,20.3,39.9
+2026-11-29,S03,Bengaluru,South,Sweets & Snacks,419.1,291.5,537.4
+2026-11-30,S03,Bengaluru,South,Sweets & Snacks,364.4,257.3,459.7
+2026-12-01,S03,Bengaluru,South,Sweets & Snacks,387.4,265.9,501.7
+2026-12-02,S03,Bengaluru,South,Sweets & Snacks,447.0,290.1,552.0
+2026-12-03,S03,Bengaluru,South,Sweets & Snacks,419.5,272.7,544.5
+2026-12-04,S03,Bengaluru,South,Sweets & Snacks,412.7,295.6,547.5
+2026-12-05,S03,Bengaluru,South,Sweets & Snacks,430.0,304.2,528.7
+2026-12-06,S03,Bengaluru,South,Sweets & Snacks,416.5,311.4,504.3
+2026-12-07,S03,Bengaluru,South,Sweets & Snacks,385.1,285.5,456.6
+2026-12-08,S03,Bengaluru,South,Sweets & Snacks,388.0,279.2,472.6
+2026-12-09,S03,Bengaluru,South,Sweets & Snacks,404.3,317.5,513.8
+2026-12-10,S03,Bengaluru,South,Sweets & Snacks,383.9,288.8,489.4
+2026-12-11,S03,Bengaluru,South,Sweets & Snacks,385.7,299.2,499.7
+2026-12-12,S03,Bengaluru,South,Sweets & Snacks,379.4,299.1,502.9
+2026-12-13,S03,Bengaluru,South,Sweets & Snacks,389.4,294.8,500.7
+2026-12-14,S03,Bengaluru,South,Sweets & Snacks,337.8,241.2,443.8
+2026-12-15,S03,Bengaluru,South,Sweets & Snacks,323.5,241.6,421.3
+2026-12-16,S03,Bengaluru,South,Sweets & Snacks,337.7,239.8,413.9
+2026-12-17,S03,Bengaluru,South,Sweets & Snacks,293.3,214.5,373.2
+2026-12-18,S03,Bengaluru,South,Sweets & Snacks,298.3,228.0,370.5
+2026-12-19,S03,Bengaluru,South,Sweets & Snacks,361.5,268.2,467.6
+2026-12-20,S03,Bengaluru,South,Sweets & Snacks,387.6,274.5,467.5
+2026-12-21,S03,Bengaluru,South,Sweets & Snacks,341.5,261.0,416.7
+2026-12-22,S03,Bengaluru,South,Sweets & Snacks,338.4,255.4,417.1
+2026-12-23,S03,Bengaluru,South,Sweets & Snacks,348.8,257.4,460.0
+2026-12-24,S03,Bengaluru,South,Sweets & Snacks,394.7,319.5,496.1
+2026-12-25,S03,Bengaluru,South,Sweets & Snacks,429.3,324.0,543.5
+2026-12-26,S03,Bengaluru,South,Sweets & Snacks,448.7,338.7,513.0
+2026-11-29,S05,Chennai,South,Beverages,554.0,404.5,678.6
+2026-11-30,S05,Chennai,South,Beverages,452.9,351.3,574.0
+2026-12-01,S05,Chennai,South,Beverages,485.3,367.4,601.9
+2026-12-02,S05,Chennai,South,Beverages,541.2,352.6,638.6
+2026-12-03,S05,Chennai,South,Beverages,526.3,389.4,651.5
+2026-12-04,S05,Chennai,South,Beverages,554.2,415.0,730.8
+2026-12-05,S05,Chennai,South,Beverages,573.9,445.0,748.6
+2026-12-06,S05,Chennai,South,Beverages,576.5,426.0,727.6
+2026-12-07,S05,Chennai,South,Beverages,487.2,387.7,609.2
+2026-12-08,S05,Chennai,South,Beverages,472.8,388.2,597.2
+2026-12-09,S05,Chennai,South,Beverages,490.2,346.7,606.5
+2026-12-10,S05,Chennai,South,Beverages,467.9,377.8,611.4
+2026-12-11,S05,Chennai,South,Beverages,490.4,373.4,619.0
+2026-12-12,S05,Chennai,South,Beverages,529.7,429.9,711.6
+2026-12-13,S05,Chennai,South,Beverages,522.7,399.9,668.6
+2026-12-14,S05,Chennai,South,Beverages,457.8,359.3,590.3
+2026-12-15,S05,Chennai,South,Beverages,455.9,357.1,573.2
+2026-12-16,S05,Chennai,South,Beverages,482.0,345.1,583.5
+2026-12-17,S05,Chennai,South,Beverages,471.9,351.2,558.7
+2026-12-18,S05,Chennai,South,Beverages,462.9,348.7,561.8
+2026-12-19,S05,Chennai,South,Beverages,511.7,421.0,655.9
+2026-12-20,S05,Chennai,South,Beverages,534.4,425.6,693.3
+2026-12-21,S05,Chennai,South,Beverages,487.8,387.5,641.7
+2026-12-22,S05,Chennai,South,Beverages,474.5,355.4,589.8
+2026-12-23,S05,Chennai,South,Beverages,506.6,412.5,632.4
+2026-12-24,S05,Chennai,South,Beverages,530.7,427.7,656.8
+2026-12-25,S05,Chennai,South,Beverages,639.5,468.0,762.6
+2026-12-26,S05,Chennai,South,Beverages,660.6,488.3,841.9
+2026-11-29,S05,Chennai,South,Dry Fruits & Gifting,228.6,163.9,287.5
+2026-11-30,S05,Chennai,South,Dry Fruits & Gifting,210.0,148.0,253.1
+2026-12-01,S05,Chennai,South,Dry Fruits & Gifting,203.3,155.2,249.1
+2026-12-02,S05,Chennai,South,Dry Fruits & Gifting,245.1,170.9,292.7
+2026-12-03,S05,Chennai,South,Dry Fruits & Gifting,241.5,189.0,291.8
+2026-12-04,S05,Chennai,South,Dry Fruits & Gifting,233.4,186.7,295.2
+2026-12-05,S05,Chennai,South,Dry Fruits & Gifting,241.0,191.7,333.1
+2026-12-06,S05,Chennai,South,Dry Fruits & Gifting,245.2,181.1,322.1
+2026-12-07,S05,Chennai,South,Dry Fruits & Gifting,212.3,164.7,265.8
+2026-12-08,S05,Chennai,South,Dry Fruits & Gifting,212.7,164.3,256.4
+2026-12-09,S05,Chennai,South,Dry Fruits & Gifting,220.6,175.5,297.8
+2026-12-10,S05,Chennai,South,Dry Fruits & Gifting,228.5,178.7,325.5
+2026-12-11,S05,Chennai,South,Dry Fruits & Gifting,227.3,178.4,336.2
+2026-12-12,S05,Chennai,South,Dry Fruits & Gifting,249.0,172.9,358.7
+2026-12-13,S05,Chennai,South,Dry Fruits & Gifting,227.1,171.4,284.8
+2026-12-14,S05,Chennai,South,Dry Fruits & Gifting,192.4,134.9,252.7
+2026-12-15,S05,Chennai,South,Dry Fruits & Gifting,187.8,138.0,240.4
+2026-12-16,S05,Chennai,South,Dry Fruits & Gifting,194.5,139.0,251.2
+2026-12-17,S05,Chennai,South,Dry Fruits & Gifting,191.7,126.9,243.2
+2026-12-18,S05,Chennai,South,Dry Fruits & Gifting,184.3,123.2,234.7
+2026-12-19,S05,Chennai,South,Dry Fruits & Gifting,194.9,127.9,235.6
+2026-12-20,S05,Chennai,South,Dry Fruits & Gifting,211.8,140.8,287.3
+2026-12-21,S05,Chennai,South,Dry Fruits & Gifting,199.1,134.3,262.1
+2026-12-22,S05,Chennai,South,Dry Fruits & Gifting,187.1,124.6,246.6
+2026-12-23,S05,Chennai,South,Dry Fruits & Gifting,190.2,125.3,233.9
+2026-12-24,S05,Chennai,South,Dry Fruits & Gifting,184.0,126.5,238.2
+2026-12-25,S05,Chennai,South,Dry Fruits & Gifting,214.5,130.1,283.2
+2026-12-26,S05,Chennai,South,Dry Fruits & Gifting,194.0,141.2,249.4
+2026-11-29,S05,Chennai,South,Electronics,89.6,72.3,131.9
+2026-11-30,S05,Chennai,South,Electronics,77.5,64.3,105.2
+2026-12-01,S05,Chennai,South,Electronics,89.8,66.4,107.5
+2026-12-02,S05,Chennai,South,Electronics,93.3,69.3,117.7
+2026-12-03,S05,Chennai,South,Electronics,94.5,71.2,115.7
+2026-12-04,S05,Chennai,South,Electronics,100.1,77.0,129.8
+2026-12-05,S05,Chennai,South,Electronics,107.8,80.8,134.8
+2026-12-06,S05,Chennai,South,Electronics,104.3,85.9,131.8
+2026-12-07,S05,Chennai,South,Electronics,90.0,71.2,98.5
+2026-12-08,S05,Chennai,South,Electronics,83.6,62.4,99.7
+2026-12-09,S05,Chennai,South,Electronics,83.5,62.5,99.5
+2026-12-10,S05,Chennai,South,Electronics,80.8,61.9,98.7
+2026-12-11,S05,Chennai,South,Electronics,81.6,58.5,102.9
+2026-12-12,S05,Chennai,South,Electronics,89.3,62.9,113.8
+2026-12-13,S05,Chennai,South,Electronics,88.0,63.5,110.5
+2026-12-14,S05,Chennai,South,Electronics,75.9,54.3,89.4
+2026-12-15,S05,Chennai,South,Electronics,72.9,52.2,90.8
+2026-12-16,S05,Chennai,South,Electronics,71.7,54.9,90.7
+2026-12-17,S05,Chennai,South,Electronics,64.7,49.3,83.0
+2026-12-18,S05,Chennai,South,Electronics,65.6,47.0,80.2
+2026-12-19,S05,Chennai,South,Electronics,76.1,54.4,96.3
+2026-12-20,S05,Chennai,South,Electronics,78.0,55.1,101.0
+2026-12-21,S05,Chennai,South,Electronics,63.1,45.6,78.6
+2026-12-22,S05,Chennai,South,Electronics,60.7,44.6,74.0
+2026-12-23,S05,Chennai,South,Electronics,62.8,44.8,83.8
+2026-12-24,S05,Chennai,South,Electronics,64.8,47.5,86.3
+2026-12-25,S05,Chennai,South,Electronics,70.7,49.0,95.7
+2026-12-26,S05,Chennai,South,Electronics,84.4,59.1,101.1
+2026-11-29,S05,Chennai,South,Ethnic Wear,339.1,232.8,429.7
+2026-11-30,S05,Chennai,South,Ethnic Wear,267.3,186.9,327.0
+2026-12-01,S05,Chennai,South,Ethnic Wear,281.0,190.7,357.7
+2026-12-02,S05,Chennai,South,Ethnic Wear,343.1,221.8,424.8
+2026-12-03,S05,Chennai,South,Ethnic Wear,344.3,229.5,417.6
+2026-12-04,S05,Chennai,South,Ethnic Wear,358.4,234.8,444.0
+2026-12-05,S05,Chennai,South,Ethnic Wear,389.3,254.8,489.2
+2026-12-06,S05,Chennai,South,Ethnic Wear,395.7,264.1,527.5
+2026-12-07,S05,Chennai,South,Ethnic Wear,346.2,235.3,409.8
+2026-12-08,S05,Chennai,South,Ethnic Wear,321.4,223.5,418.7
+2026-12-09,S05,Chennai,South,Ethnic Wear,337.0,239.1,447.3
+2026-12-10,S05,Chennai,South,Ethnic Wear,328.8,238.2,434.0
+2026-12-11,S05,Chennai,South,Ethnic Wear,305.9,224.0,380.7
+2026-12-12,S05,Chennai,South,Ethnic Wear,287.7,211.6,384.1
+2026-12-13,S05,Chennai,South,Ethnic Wear,252.4,185.1,332.0
+2026-12-14,S05,Chennai,South,Ethnic Wear,217.0,159.2,279.8
+2026-12-15,S05,Chennai,South,Ethnic Wear,205.7,143.2,250.2
+2026-12-16,S05,Chennai,South,Ethnic Wear,203.8,148.2,254.2
+2026-12-17,S05,Chennai,South,Ethnic Wear,160.3,121.5,196.1
+2026-12-18,S05,Chennai,South,Ethnic Wear,156.2,115.9,177.9
+2026-12-19,S05,Chennai,South,Ethnic Wear,163.6,124.6,202.0
+2026-12-20,S05,Chennai,South,Ethnic Wear,168.5,116.4,199.6
+2026-12-21,S05,Chennai,South,Ethnic Wear,142.3,109.0,170.2
+2026-12-22,S05,Chennai,South,Ethnic Wear,130.8,107.3,151.9
+2026-12-23,S05,Chennai,South,Ethnic Wear,139.0,109.0,160.4
+2026-12-24,S05,Chennai,South,Ethnic Wear,139.1,105.1,169.7
+2026-12-25,S05,Chennai,South,Ethnic Wear,143.6,112.3,166.1
+2026-12-26,S05,Chennai,South,Ethnic Wear,157.4,133.2,199.1
+2026-11-29,S05,Chennai,South,Grocery Staples,1670.1,1102.4,1892.3
+2026-11-30,S05,Chennai,South,Grocery Staples,1511.7,1081.4,1762.5
+2026-12-01,S05,Chennai,South,Grocery Staples,1503.4,1065.4,1884.5
+2026-12-02,S05,Chennai,South,Grocery Staples,1549.8,1013.7,1896.7
+2026-12-03,S05,Chennai,South,Grocery Staples,1536.1,979.8,1891.8
+2026-12-04,S05,Chennai,South,Grocery Staples,1488.6,994.3,1772.1
+2026-12-05,S05,Chennai,South,Grocery Staples,1424.9,1004.6,1688.0
+2026-12-06,S05,Chennai,South,Grocery Staples,1540.0,1047.9,1772.0
+2026-12-07,S05,Chennai,South,Grocery Staples,1314.1,967.4,1602.0
+2026-12-08,S05,Chennai,South,Grocery Staples,1357.3,988.3,1576.3
+2026-12-09,S05,Chennai,South,Grocery Staples,1250.3,1005.4,1605.9
+2026-12-10,S05,Chennai,South,Grocery Staples,1233.7,943.9,1686.0
+2026-12-11,S05,Chennai,South,Grocery Staples,1291.6,917.0,1681.7
+2026-12-12,S05,Chennai,South,Grocery Staples,1384.6,963.4,1746.7
+2026-12-13,S05,Chennai,South,Grocery Staples,1375.1,1044.9,1701.2
+2026-12-14,S05,Chennai,South,Grocery Staples,1119.6,851.0,1540.0
+2026-12-15,S05,Chennai,South,Grocery Staples,1084.0,837.0,1487.7
+2026-12-16,S05,Chennai,South,Grocery Staples,1163.8,857.0,1539.8
+2026-12-17,S05,Chennai,South,Grocery Staples,1097.1,851.5,1401.2
+2026-12-18,S05,Chennai,South,Grocery Staples,1211.6,831.7,1387.2
+2026-12-19,S05,Chennai,South,Grocery Staples,1109.7,898.4,1389.8
+2026-12-20,S05,Chennai,South,Grocery Staples,1167.7,868.9,1404.7
+2026-12-21,S05,Chennai,South,Grocery Staples,1100.3,866.4,1402.4
+2026-12-22,S05,Chennai,South,Grocery Staples,1061.4,833.6,1376.6
+2026-12-23,S05,Chennai,South,Grocery Staples,1077.7,835.4,1424.6
+2026-12-24,S05,Chennai,South,Grocery Staples,1148.5,806.9,1365.6
+2026-12-25,S05,Chennai,South,Grocery Staples,1101.2,815.2,1357.3
+2026-12-26,S05,Chennai,South,Grocery Staples,1127.6,888.8,1446.1
+2026-11-29,S05,Chennai,South,Home Decor,126.6,94.7,162.8
+2026-11-30,S05,Chennai,South,Home Decor,106.1,77.6,152.6
+2026-12-01,S05,Chennai,South,Home Decor,112.0,86.8,159.2
+2026-12-02,S05,Chennai,South,Home Decor,129.3,92.5,184.6
+2026-12-03,S05,Chennai,South,Home Decor,132.2,97.9,177.6
+2026-12-04,S05,Chennai,South,Home Decor,132.3,99.2,174.5
+2026-12-05,S05,Chennai,South,Home Decor,138.3,104.9,188.3
+2026-12-06,S05,Chennai,South,Home Decor,140.1,102.9,184.3
+2026-12-07,S05,Chennai,South,Home Decor,119.4,85.1,150.8
+2026-12-08,S05,Chennai,South,Home Decor,116.4,85.7,150.9
+2026-12-09,S05,Chennai,South,Home Decor,123.1,86.5,157.4
+2026-12-10,S05,Chennai,South,Home Decor,120.4,85.7,155.2
+2026-12-11,S05,Chennai,South,Home Decor,117.4,79.2,154.6
+2026-12-12,S05,Chennai,South,Home Decor,126.9,89.4,159.6
+2026-12-13,S05,Chennai,South,Home Decor,121.1,89.0,150.2
+2026-12-14,S05,Chennai,South,Home Decor,98.9,73.0,126.4
+2026-12-15,S05,Chennai,South,Home Decor,98.1,71.2,124.2
+2026-12-16,S05,Chennai,South,Home Decor,106.0,81.2,129.9
+2026-12-17,S05,Chennai,South,Home Decor,99.6,82.4,116.5
+2026-12-18,S05,Chennai,South,Home Decor,91.5,73.1,116.3
+2026-12-19,S05,Chennai,South,Home Decor,93.1,74.3,118.5
+2026-12-20,S05,Chennai,South,Home Decor,98.6,77.4,124.8
+2026-12-21,S05,Chennai,South,Home Decor,83.5,61.1,104.3
+2026-12-22,S05,Chennai,South,Home Decor,80.8,57.2,102.2
+2026-12-23,S05,Chennai,South,Home Decor,79.2,61.2,104.7
+2026-12-24,S05,Chennai,South,Home Decor,85.8,60.3,111.6
+2026-12-25,S05,Chennai,South,Home Decor,88.4,61.0,115.6
+2026-12-26,S05,Chennai,South,Home Decor,94.6,70.9,117.7
+2026-11-29,S05,Chennai,South,Jewellery,85.0,50.4,113.4
+2026-11-30,S05,Chennai,South,Jewellery,72.7,46.6,99.6
+2026-12-01,S05,Chennai,South,Jewellery,77.4,53.6,108.5
+2026-12-02,S05,Chennai,South,Jewellery,91.5,61.7,120.0
+2026-12-03,S05,Chennai,South,Jewellery,91.0,64.0,117.8
+2026-12-04,S05,Chennai,South,Jewellery,101.5,68.0,117.7
+2026-12-05,S05,Chennai,South,Jewellery,92.9,59.9,123.2
+2026-12-06,S05,Chennai,South,Jewellery,90.6,60.4,122.0
+2026-12-07,S05,Chennai,South,Jewellery,79.8,57.1,103.0
+2026-12-08,S05,Chennai,South,Jewellery,75.9,52.2,98.0
+2026-12-09,S05,Chennai,South,Jewellery,79.0,55.7,106.5
+2026-12-10,S05,Chennai,South,Jewellery,72.9,56.0,99.1
+2026-12-11,S05,Chennai,South,Jewellery,72.4,50.0,91.7
+2026-12-12,S05,Chennai,South,Jewellery,68.2,43.5,87.1
+2026-12-13,S05,Chennai,South,Jewellery,63.6,44.1,80.8
+2026-12-14,S05,Chennai,South,Jewellery,50.8,36.8,68.0
+2026-12-15,S05,Chennai,South,Jewellery,48.9,33.4,59.1
+2026-12-16,S05,Chennai,South,Jewellery,47.8,33.4,57.7
+2026-12-17,S05,Chennai,South,Jewellery,32.2,22.8,45.6
+2026-12-18,S05,Chennai,South,Jewellery,32.1,24.1,45.2
+2026-12-19,S05,Chennai,South,Jewellery,34.7,25.3,45.9
+2026-12-20,S05,Chennai,South,Jewellery,34.7,25.3,44.8
+2026-12-21,S05,Chennai,South,Jewellery,29.9,21.8,39.3
+2026-12-22,S05,Chennai,South,Jewellery,29.5,23.1,39.4
+2026-12-23,S05,Chennai,South,Jewellery,30.0,23.8,41.0
+2026-12-24,S05,Chennai,South,Jewellery,27.9,21.7,38.7
+2026-12-25,S05,Chennai,South,Jewellery,29.0,22.3,39.8
+2026-12-26,S05,Chennai,South,Jewellery,32.3,23.7,40.8
+2026-11-29,S05,Chennai,South,Sweets & Snacks,578.3,429.0,743.3
+2026-11-30,S05,Chennai,South,Sweets & Snacks,532.1,375.9,665.8
+2026-12-01,S05,Chennai,South,Sweets & Snacks,550.8,397.5,686.9
+2026-12-02,S05,Chennai,South,Sweets & Snacks,593.5,398.9,744.4
+2026-12-03,S05,Chennai,South,Sweets & Snacks,576.0,391.3,707.8
+2026-12-04,S05,Chennai,South,Sweets & Snacks,588.9,409.0,757.1
+2026-12-05,S05,Chennai,South,Sweets & Snacks,598.6,461.9,813.6
+2026-12-06,S05,Chennai,South,Sweets & Snacks,632.4,500.8,837.6
+2026-12-07,S05,Chennai,South,Sweets & Snacks,556.1,415.3,675.9
+2026-12-08,S05,Chennai,South,Sweets & Snacks,544.3,407.3,655.4
+2026-12-09,S05,Chennai,South,Sweets & Snacks,567.4,403.4,687.1
+2026-12-10,S05,Chennai,South,Sweets & Snacks,550.3,400.5,665.7
+2026-12-11,S05,Chennai,South,Sweets & Snacks,543.4,392.7,683.3
+2026-12-12,S05,Chennai,South,Sweets & Snacks,587.4,449.1,756.1
+2026-12-13,S05,Chennai,South,Sweets & Snacks,580.2,448.5,737.4
+2026-12-14,S05,Chennai,South,Sweets & Snacks,493.7,361.0,667.3
+2026-12-15,S05,Chennai,South,Sweets & Snacks,496.0,360.5,666.0
+2026-12-16,S05,Chennai,South,Sweets & Snacks,492.2,353.8,681.1
+2026-12-17,S05,Chennai,South,Sweets & Snacks,476.5,368.7,642.8
+2026-12-18,S05,Chennai,South,Sweets & Snacks,493.3,346.5,618.4
+2026-12-19,S05,Chennai,South,Sweets & Snacks,493.5,378.5,642.3
+2026-12-20,S05,Chennai,South,Sweets & Snacks,514.3,392.5,634.8
+2026-12-21,S05,Chennai,South,Sweets & Snacks,468.1,330.3,568.5
+2026-12-22,S05,Chennai,South,Sweets & Snacks,472.1,362.1,560.1
+2026-12-23,S05,Chennai,South,Sweets & Snacks,509.0,380.5,629.0
+2026-12-24,S05,Chennai,South,Sweets & Snacks,524.0,381.8,664.4
+2026-12-25,S05,Chennai,South,Sweets & Snacks,529.9,392.4,707.8
+2026-12-26,S05,Chennai,South,Sweets & Snacks,541.6,419.2,689.7
+2026-11-29,S01,Delhi,North,Beverages,634.8,463.5,746.5
+2026-11-30,S01,Delhi,North,Beverages,507.3,402.9,676.2
+2026-12-01,S01,Delhi,North,Beverages,538.4,424.4,693.9
+2026-12-02,S01,Delhi,North,Beverages,634.2,429.8,807.2
+2026-12-03,S01,Delhi,North,Beverages,655.0,437.8,797.2
+2026-12-04,S01,Delhi,North,Beverages,621.7,445.0,799.0
+2026-12-05,S01,Delhi,North,Beverages,687.0,471.3,827.3
+2026-12-06,S01,Delhi,North,Beverages,693.6,481.4,797.4
+2026-12-07,S01,Delhi,North,Beverages,547.4,407.1,685.1
+2026-12-08,S01,Delhi,North,Beverages,542.1,408.4,660.1
+2026-12-09,S01,Delhi,North,Beverages,587.7,429.6,745.7
+2026-12-10,S01,Delhi,North,Beverages,563.1,394.1,712.2
+2026-12-11,S01,Delhi,North,Beverages,543.0,400.5,660.1
+2026-12-12,S01,Delhi,North,Beverages,586.4,421.0,731.8
+2026-12-13,S01,Delhi,North,Beverages,594.0,429.9,753.5
+2026-12-14,S01,Delhi,North,Beverages,517.4,383.0,669.8
+2026-12-15,S01,Delhi,North,Beverages,502.9,399.2,634.4
+2026-12-16,S01,Delhi,North,Beverages,547.3,393.2,678.7
+2026-12-17,S01,Delhi,North,Beverages,523.9,384.3,655.2
+2026-12-18,S01,Delhi,North,Beverages,532.0,402.3,629.4
+2026-12-19,S01,Delhi,North,Beverages,565.6,442.2,713.4
+2026-12-20,S01,Delhi,North,Beverages,559.4,434.5,716.8
+2026-12-21,S01,Delhi,North,Beverages,539.0,416.1,686.5
+2026-12-22,S01,Delhi,North,Beverages,580.3,462.7,710.7
+2026-12-23,S01,Delhi,North,Beverages,611.1,486.9,760.8
+2026-12-24,S01,Delhi,North,Beverages,629.6,466.6,804.5
+2026-12-25,S01,Delhi,North,Beverages,684.8,495.8,825.1
+2026-12-26,S01,Delhi,North,Beverages,677.3,494.8,844.0
+2026-11-29,S01,Delhi,North,Dry Fruits & Gifting,325.7,204.1,410.0
+2026-11-30,S01,Delhi,North,Dry Fruits & Gifting,262.1,171.0,343.9
+2026-12-01,S01,Delhi,North,Dry Fruits & Gifting,273.6,183.8,359.3
+2026-12-02,S01,Delhi,North,Dry Fruits & Gifting,342.5,221.6,412.3
+2026-12-03,S01,Delhi,North,Dry Fruits & Gifting,343.0,225.9,420.8
+2026-12-04,S01,Delhi,North,Dry Fruits & Gifting,330.9,223.0,415.2
+2026-12-05,S01,Delhi,North,Dry Fruits & Gifting,331.6,219.2,418.8
+2026-12-06,S01,Delhi,North,Dry Fruits & Gifting,325.2,221.7,415.9
+2026-12-07,S01,Delhi,North,Dry Fruits & Gifting,277.5,195.9,339.6
+2026-12-08,S01,Delhi,North,Dry Fruits & Gifting,306.1,205.8,383.9
+2026-12-09,S01,Delhi,North,Dry Fruits & Gifting,324.7,230.8,432.6
+2026-12-10,S01,Delhi,North,Dry Fruits & Gifting,308.9,212.0,405.0
+2026-12-11,S01,Delhi,North,Dry Fruits & Gifting,285.8,192.7,368.7
+2026-12-12,S01,Delhi,North,Dry Fruits & Gifting,305.3,203.6,360.8
+2026-12-13,S01,Delhi,North,Dry Fruits & Gifting,272.0,197.6,334.2
+2026-12-14,S01,Delhi,North,Dry Fruits & Gifting,239.4,162.3,298.4
+2026-12-15,S01,Delhi,North,Dry Fruits & Gifting,233.8,152.6,290.0
+2026-12-16,S01,Delhi,North,Dry Fruits & Gifting,238.8,151.3,297.9
+2026-12-17,S01,Delhi,North,Dry Fruits & Gifting,205.8,145.6,289.9
+2026-12-18,S01,Delhi,North,Dry Fruits & Gifting,200.4,150.9,279.8
+2026-12-19,S01,Delhi,North,Dry Fruits & Gifting,228.7,161.3,331.7
+2026-12-20,S01,Delhi,North,Dry Fruits & Gifting,234.4,167.1,305.1
+2026-12-21,S01,Delhi,North,Dry Fruits & Gifting,237.0,169.3,333.3
+2026-12-22,S01,Delhi,North,Dry Fruits & Gifting,253.2,174.8,338.7
+2026-12-23,S01,Delhi,North,Dry Fruits & Gifting,288.1,169.8,361.9
+2026-12-24,S01,Delhi,North,Dry Fruits & Gifting,288.9,189.4,398.3
+2026-12-25,S01,Delhi,North,Dry Fruits & Gifting,310.4,195.3,424.7
+2026-12-26,S01,Delhi,North,Dry Fruits & Gifting,289.0,195.7,389.2
+2026-11-29,S01,Delhi,North,Electronics,114.2,80.9,154.1
+2026-11-30,S01,Delhi,North,Electronics,96.5,67.1,121.9
+2026-12-01,S01,Delhi,North,Electronics,106.0,73.2,136.5
+2026-12-02,S01,Delhi,North,Electronics,114.3,77.4,155.8
+2026-12-03,S01,Delhi,North,Electronics,114.3,82.9,144.4
+2026-12-04,S01,Delhi,North,Electronics,119.0,84.2,159.1
+2026-12-05,S01,Delhi,North,Electronics,130.0,93.0,183.1
+2026-12-06,S01,Delhi,North,Electronics,131.7,97.8,163.8
+2026-12-07,S01,Delhi,North,Electronics,112.5,81.8,125.2
+2026-12-08,S01,Delhi,North,Electronics,105.5,73.5,123.8
+2026-12-09,S01,Delhi,North,Electronics,109.1,73.7,137.7
+2026-12-10,S01,Delhi,North,Electronics,105.7,76.3,127.5
+2026-12-11,S01,Delhi,North,Electronics,106.1,71.8,142.0
+2026-12-12,S01,Delhi,North,Electronics,114.2,73.8,159.4
+2026-12-13,S01,Delhi,North,Electronics,111.2,72.6,130.0
+2026-12-14,S01,Delhi,North,Electronics,93.1,67.5,109.0
+2026-12-15,S01,Delhi,North,Electronics,86.8,62.7,112.4
+2026-12-16,S01,Delhi,North,Electronics,86.0,67.7,107.1
+2026-12-17,S01,Delhi,North,Electronics,70.2,61.2,93.8
+2026-12-18,S01,Delhi,North,Electronics,74.1,55.3,95.7
+2026-12-19,S01,Delhi,North,Electronics,80.4,60.1,117.1
+2026-12-20,S01,Delhi,North,Electronics,79.6,60.1,109.3
+2026-12-21,S01,Delhi,North,Electronics,69.6,53.8,91.7
+2026-12-22,S01,Delhi,North,Electronics,69.5,56.7,88.4
+2026-12-23,S01,Delhi,North,Electronics,68.8,54.8,93.8
+2026-12-24,S01,Delhi,North,Electronics,65.6,49.7,89.5
+2026-12-25,S01,Delhi,North,Electronics,66.7,45.4,87.9
+2026-12-26,S01,Delhi,North,Electronics,76.8,56.3,98.7
+2026-11-29,S01,Delhi,North,Ethnic Wear,470.9,276.1,564.8
+2026-11-30,S01,Delhi,North,Ethnic Wear,385.0,245.7,468.1
+2026-12-01,S01,Delhi,North,Ethnic Wear,425.3,274.0,540.0
+2026-12-02,S01,Delhi,North,Ethnic Wear,482.4,327.3,664.6
+2026-12-03,S01,Delhi,North,Ethnic Wear,484.3,337.9,651.1
+2026-12-04,S01,Delhi,North,Ethnic Wear,488.8,335.6,597.4
+2026-12-05,S01,Delhi,North,Ethnic Wear,503.1,343.5,581.7
+2026-12-06,S01,Delhi,North,Ethnic Wear,466.7,337.2,570.6
+2026-12-07,S01,Delhi,North,Ethnic Wear,400.7,296.2,494.0
+2026-12-08,S01,Delhi,North,Ethnic Wear,404.1,275.2,495.3
+2026-12-09,S01,Delhi,North,Ethnic Wear,408.0,281.0,468.8
+2026-12-10,S01,Delhi,North,Ethnic Wear,406.6,274.8,483.9
+2026-12-11,S01,Delhi,North,Ethnic Wear,379.3,277.6,460.0
+2026-12-12,S01,Delhi,North,Ethnic Wear,372.7,276.1,504.1
+2026-12-13,S01,Delhi,North,Ethnic Wear,361.4,268.4,486.9
+2026-12-14,S01,Delhi,North,Ethnic Wear,284.5,197.5,370.3
+2026-12-15,S01,Delhi,North,Ethnic Wear,270.7,181.6,340.5
+2026-12-16,S01,Delhi,North,Ethnic Wear,273.9,185.1,321.5
+2026-12-17,S01,Delhi,North,Ethnic Wear,197.9,115.4,249.2
+2026-12-18,S01,Delhi,North,Ethnic Wear,205.1,137.5,249.1
+2026-12-19,S01,Delhi,North,Ethnic Wear,189.8,138.6,305.5
+2026-12-20,S01,Delhi,North,Ethnic Wear,187.2,129.1,296.3
+2026-12-21,S01,Delhi,North,Ethnic Wear,175.5,119.8,240.4
+2026-12-22,S01,Delhi,North,Ethnic Wear,170.9,118.4,256.5
+2026-12-23,S01,Delhi,North,Ethnic Wear,182.0,120.6,254.2
+2026-12-24,S01,Delhi,North,Ethnic Wear,179.2,119.9,245.7
+2026-12-25,S01,Delhi,North,Ethnic Wear,182.6,135.9,242.7
+2026-12-26,S01,Delhi,North,Ethnic Wear,195.3,154.2,302.5
+2026-11-29,S01,Delhi,North,Grocery Staples,1817.5,1192.7,2043.7
+2026-11-30,S01,Delhi,North,Grocery Staples,1485.7,1136.3,1786.5
+2026-12-01,S01,Delhi,North,Grocery Staples,1454.2,1145.9,1888.6
+2026-12-02,S01,Delhi,North,Grocery Staples,1596.7,1033.6,1952.3
+2026-12-03,S01,Delhi,North,Grocery Staples,1596.3,1071.8,2004.4
+2026-12-04,S01,Delhi,North,Grocery Staples,1614.1,1126.0,1967.7
+2026-12-05,S01,Delhi,North,Grocery Staples,1580.0,1098.9,1908.8
+2026-12-06,S01,Delhi,North,Grocery Staples,1674.6,1151.7,1979.8
+2026-12-07,S01,Delhi,North,Grocery Staples,1479.7,1082.5,1794.8
+2026-12-08,S01,Delhi,North,Grocery Staples,1393.2,1104.3,1745.3
+2026-12-09,S01,Delhi,North,Grocery Staples,1237.9,1088.1,1805.4
+2026-12-10,S01,Delhi,North,Grocery Staples,1249.0,1046.4,1760.5
+2026-12-11,S01,Delhi,North,Grocery Staples,1214.9,992.8,1680.0
+2026-12-12,S01,Delhi,North,Grocery Staples,1336.4,1017.5,1749.4
+2026-12-13,S01,Delhi,North,Grocery Staples,1295.5,1018.8,1704.8
+2026-12-14,S01,Delhi,North,Grocery Staples,1248.8,865.7,1507.2
+2026-12-15,S01,Delhi,North,Grocery Staples,1197.3,855.7,1466.4
+2026-12-16,S01,Delhi,North,Grocery Staples,1216.9,869.9,1541.4
+2026-12-17,S01,Delhi,North,Grocery Staples,1160.9,921.5,1571.3
+2026-12-18,S01,Delhi,North,Grocery Staples,1162.3,933.0,1588.7
+2026-12-19,S01,Delhi,North,Grocery Staples,1228.9,966.6,1701.1
+2026-12-20,S01,Delhi,North,Grocery Staples,1262.9,976.8,1634.5
+2026-12-21,S01,Delhi,North,Grocery Staples,1125.9,857.0,1415.4
+2026-12-22,S01,Delhi,North,Grocery Staples,1074.5,830.8,1386.1
+2026-12-23,S01,Delhi,North,Grocery Staples,1153.8,818.3,1422.2
+2026-12-24,S01,Delhi,North,Grocery Staples,1168.2,807.1,1450.2
+2026-12-25,S01,Delhi,North,Grocery Staples,1143.3,829.5,1490.8
+2026-12-26,S01,Delhi,North,Grocery Staples,1236.5,973.6,1743.0
+2026-11-29,S01,Delhi,North,Home Decor,180.4,123.6,223.6
+2026-11-30,S01,Delhi,North,Home Decor,159.3,97.6,195.6
+2026-12-01,S01,Delhi,North,Home Decor,163.8,110.1,217.8
+2026-12-02,S01,Delhi,North,Home Decor,185.4,122.8,243.2
+2026-12-03,S01,Delhi,North,Home Decor,193.6,138.3,274.5
+2026-12-04,S01,Delhi,North,Home Decor,190.5,143.2,257.8
+2026-12-05,S01,Delhi,North,Home Decor,211.5,155.7,338.8
+2026-12-06,S01,Delhi,North,Home Decor,209.8,158.5,311.9
+2026-12-07,S01,Delhi,North,Home Decor,169.1,125.5,250.4
+2026-12-08,S01,Delhi,North,Home Decor,159.8,117.8,222.3
+2026-12-09,S01,Delhi,North,Home Decor,163.6,116.3,209.7
+2026-12-10,S01,Delhi,North,Home Decor,157.1,118.9,199.8
+2026-12-11,S01,Delhi,North,Home Decor,154.2,107.5,188.1
+2026-12-12,S01,Delhi,North,Home Decor,158.6,128.3,231.8
+2026-12-13,S01,Delhi,North,Home Decor,170.8,139.0,234.9
+2026-12-14,S01,Delhi,North,Home Decor,138.1,102.3,194.0
+2026-12-15,S01,Delhi,North,Home Decor,132.9,101.7,182.1
+2026-12-16,S01,Delhi,North,Home Decor,138.5,102.3,181.0
+2026-12-17,S01,Delhi,North,Home Decor,127.7,91.8,149.2
+2026-12-18,S01,Delhi,North,Home Decor,116.2,81.8,139.4
+2026-12-19,S01,Delhi,North,Home Decor,126.8,99.5,164.3
+2026-12-20,S01,Delhi,North,Home Decor,123.9,96.1,157.1
+2026-12-21,S01,Delhi,North,Home Decor,100.4,79.0,119.2
+2026-12-22,S01,Delhi,North,Home Decor,100.1,75.6,115.5
+2026-12-23,S01,Delhi,North,Home Decor,114.2,82.3,129.4
+2026-12-24,S01,Delhi,North,Home Decor,144.3,94.8,166.7
+2026-12-25,S01,Delhi,North,Home Decor,161.0,107.5,188.1
+2026-12-26,S01,Delhi,North,Home Decor,171.9,131.6,206.8
+2026-11-29,S01,Delhi,North,Jewellery,116.7,79.4,157.3
+2026-11-30,S01,Delhi,North,Jewellery,95.6,73.1,127.5
+2026-12-01,S01,Delhi,North,Jewellery,106.8,79.7,143.4
+2026-12-02,S01,Delhi,North,Jewellery,137.8,86.9,182.7
+2026-12-03,S01,Delhi,North,Jewellery,135.5,87.8,178.3
+2026-12-04,S01,Delhi,North,Jewellery,135.2,95.2,171.7
+2026-12-05,S01,Delhi,North,Jewellery,136.0,97.1,178.0
+2026-12-06,S01,Delhi,North,Jewellery,132.9,92.8,175.8
+2026-12-07,S01,Delhi,North,Jewellery,107.8,80.2,139.2
+2026-12-08,S01,Delhi,North,Jewellery,98.4,80.4,128.1
+2026-12-09,S01,Delhi,North,Jewellery,104.6,82.0,143.6
+2026-12-10,S01,Delhi,North,Jewellery,104.9,77.6,144.2
+2026-12-11,S01,Delhi,North,Jewellery,106.1,77.9,141.9
+2026-12-12,S01,Delhi,North,Jewellery,110.5,74.2,149.4
+2026-12-13,S01,Delhi,North,Jewellery,98.3,70.0,133.3
+2026-12-14,S01,Delhi,North,Jewellery,73.7,55.8,101.1
+2026-12-15,S01,Delhi,North,Jewellery,64.3,47.0,84.9
+2026-12-16,S01,Delhi,North,Jewellery,61.9,48.2,72.6
+2026-12-17,S01,Delhi,North,Jewellery,46.3,28.7,61.7
+2026-12-18,S01,Delhi,North,Jewellery,48.9,29.5,58.4
+2026-12-19,S01,Delhi,North,Jewellery,49.8,34.7,62.3
+2026-12-20,S01,Delhi,North,Jewellery,49.5,33.3,64.9
+2026-12-21,S01,Delhi,North,Jewellery,43.1,31.5,52.0
+2026-12-22,S01,Delhi,North,Jewellery,43.3,31.1,52.6
+2026-12-23,S01,Delhi,North,Jewellery,44.4,31.5,56.3
+2026-12-24,S01,Delhi,North,Jewellery,42.7,26.5,49.8
+2026-12-25,S01,Delhi,North,Jewellery,44.7,29.0,50.8
+2026-12-26,S01,Delhi,North,Jewellery,49.5,35.3,58.9
+2026-11-29,S01,Delhi,North,Sweets & Snacks,621.9,467.5,746.2
+2026-11-30,S01,Delhi,North,Sweets & Snacks,531.5,361.2,643.4
+2026-12-01,S01,Delhi,North,Sweets & Snacks,543.4,364.2,664.4
+2026-12-02,S01,Delhi,North,Sweets & Snacks,754.7,469.9,922.9
+2026-12-03,S01,Delhi,North,Sweets & Snacks,750.5,477.6,1009.0
+2026-12-04,S01,Delhi,North,Sweets & Snacks,741.4,478.1,989.3
+2026-12-05,S01,Delhi,North,Sweets & Snacks,698.2,510.6,925.9
+2026-12-06,S01,Delhi,North,Sweets & Snacks,678.0,506.1,924.8
+2026-12-07,S01,Delhi,North,Sweets & Snacks,622.5,438.4,781.1
+2026-12-08,S01,Delhi,North,Sweets & Snacks,602.2,409.5,776.7
+2026-12-09,S01,Delhi,North,Sweets & Snacks,640.9,404.4,847.2
+2026-12-10,S01,Delhi,North,Sweets & Snacks,653.3,396.4,812.7
+2026-12-11,S01,Delhi,North,Sweets & Snacks,641.3,396.2,827.5
+2026-12-12,S01,Delhi,North,Sweets & Snacks,606.7,429.1,859.4
+2026-12-13,S01,Delhi,North,Sweets & Snacks,589.2,424.8,791.6
+2026-12-14,S01,Delhi,North,Sweets & Snacks,509.5,334.2,675.3
+2026-12-15,S01,Delhi,North,Sweets & Snacks,492.7,319.8,627.0
+2026-12-16,S01,Delhi,North,Sweets & Snacks,463.8,324.3,621.2
+2026-12-17,S01,Delhi,North,Sweets & Snacks,434.9,311.5,582.7
+2026-12-18,S01,Delhi,North,Sweets & Snacks,452.5,287.8,600.2
+2026-12-19,S01,Delhi,North,Sweets & Snacks,449.9,310.9,626.3
+2026-12-20,S01,Delhi,North,Sweets & Snacks,491.7,356.2,658.8
+2026-12-21,S01,Delhi,North,Sweets & Snacks,440.7,310.5,580.4
+2026-12-22,S01,Delhi,North,Sweets & Snacks,487.3,355.7,600.5
+2026-12-23,S01,Delhi,North,Sweets & Snacks,515.7,377.6,678.0
+2026-12-24,S01,Delhi,North,Sweets & Snacks,552.4,375.8,710.7
+2026-12-25,S01,Delhi,North,Sweets & Snacks,510.0,343.5,715.7
+2026-12-26,S01,Delhi,North,Sweets & Snacks,521.5,361.2,711.7
+2026-11-29,S06,Hyderabad,South,Beverages,449.2,348.7,566.1
+2026-11-30,S06,Hyderabad,South,Beverages,380.2,299.0,500.0
+2026-12-01,S06,Hyderabad,South,Beverages,401.3,314.7,531.9
+2026-12-02,S06,Hyderabad,South,Beverages,418.2,306.5,502.4
+2026-12-03,S06,Hyderabad,South,Beverages,422.3,312.0,531.4
+2026-12-04,S06,Hyderabad,South,Beverages,434.5,343.1,554.2
+2026-12-05,S06,Hyderabad,South,Beverages,463.5,371.3,586.0
+2026-12-06,S06,Hyderabad,South,Beverages,466.1,351.0,562.4
+2026-12-07,S06,Hyderabad,South,Beverages,400.0,316.1,499.3
+2026-12-08,S06,Hyderabad,South,Beverages,380.7,299.4,464.1
+2026-12-09,S06,Hyderabad,South,Beverages,381.9,302.2,455.8
+2026-12-10,S06,Hyderabad,South,Beverages,396.9,298.3,466.0
+2026-12-11,S06,Hyderabad,South,Beverages,392.2,310.9,489.2
+2026-12-12,S06,Hyderabad,South,Beverages,422.0,353.4,538.9
+2026-12-13,S06,Hyderabad,South,Beverages,426.7,350.0,527.4
+2026-12-14,S06,Hyderabad,South,Beverages,383.4,297.1,480.5
+2026-12-15,S06,Hyderabad,South,Beverages,379.0,291.3,449.0
+2026-12-16,S06,Hyderabad,South,Beverages,393.7,300.0,476.3
+2026-12-17,S06,Hyderabad,South,Beverages,382.6,304.9,477.5
+2026-12-18,S06,Hyderabad,South,Beverages,373.6,295.5,474.2
+2026-12-19,S06,Hyderabad,South,Beverages,429.1,344.4,545.5
+2026-12-20,S06,Hyderabad,South,Beverages,439.7,341.5,545.1
+2026-12-21,S06,Hyderabad,South,Beverages,401.5,304.0,501.2
+2026-12-22,S06,Hyderabad,South,Beverages,376.8,300.2,475.3
+2026-12-23,S06,Hyderabad,South,Beverages,420.0,347.3,535.0
+2026-12-24,S06,Hyderabad,South,Beverages,438.1,338.6,536.1
+2026-12-25,S06,Hyderabad,South,Beverages,486.3,373.9,598.4
+2026-12-26,S06,Hyderabad,South,Beverages,510.1,386.5,658.8
+2026-11-29,S06,Hyderabad,South,Dry Fruits & Gifting,265.6,175.8,322.4
+2026-11-30,S06,Hyderabad,South,Dry Fruits & Gifting,223.4,155.6,261.0
+2026-12-01,S06,Hyderabad,South,Dry Fruits & Gifting,265.4,181.6,331.8
+2026-12-02,S06,Hyderabad,South,Dry Fruits & Gifting,256.8,164.3,309.3
+2026-12-03,S06,Hyderabad,South,Dry Fruits & Gifting,269.1,191.4,343.7
+2026-12-04,S06,Hyderabad,South,Dry Fruits & Gifting,300.4,210.9,394.9
+2026-12-05,S06,Hyderabad,South,Dry Fruits & Gifting,325.5,226.6,433.7
+2026-12-06,S06,Hyderabad,South,Dry Fruits & Gifting,307.7,225.4,425.8
+2026-12-07,S06,Hyderabad,South,Dry Fruits & Gifting,265.5,199.5,350.3
+2026-12-08,S06,Hyderabad,South,Dry Fruits & Gifting,267.1,197.4,343.6
+2026-12-09,S06,Hyderabad,South,Dry Fruits & Gifting,250.9,200.8,353.9
+2026-12-10,S06,Hyderabad,South,Dry Fruits & Gifting,244.8,187.5,339.1
+2026-12-11,S06,Hyderabad,South,Dry Fruits & Gifting,231.9,171.5,312.0
+2026-12-12,S06,Hyderabad,South,Dry Fruits & Gifting,237.6,173.7,304.7
+2026-12-13,S06,Hyderabad,South,Dry Fruits & Gifting,255.4,188.8,327.8
+2026-12-14,S06,Hyderabad,South,Dry Fruits & Gifting,214.8,155.2,308.5
+2026-12-15,S06,Hyderabad,South,Dry Fruits & Gifting,224.4,159.6,297.0
+2026-12-16,S06,Hyderabad,South,Dry Fruits & Gifting,203.0,137.8,268.8
+2026-12-17,S06,Hyderabad,South,Dry Fruits & Gifting,192.1,133.0,268.4
+2026-12-18,S06,Hyderabad,South,Dry Fruits & Gifting,203.1,153.2,282.3
+2026-12-19,S06,Hyderabad,South,Dry Fruits & Gifting,252.7,183.0,362.1
+2026-12-20,S06,Hyderabad,South,Dry Fruits & Gifting,255.2,189.6,372.1
+2026-12-21,S06,Hyderabad,South,Dry Fruits & Gifting,213.9,150.9,315.8
+2026-12-22,S06,Hyderabad,South,Dry Fruits & Gifting,195.8,150.5,272.1
+2026-12-23,S06,Hyderabad,South,Dry Fruits & Gifting,230.5,157.4,311.3
+2026-12-24,S06,Hyderabad,South,Dry Fruits & Gifting,262.3,183.8,360.7
+2026-12-25,S06,Hyderabad,South,Dry Fruits & Gifting,273.1,195.0,396.6
+2026-12-26,S06,Hyderabad,South,Dry Fruits & Gifting,243.7,184.4,331.0
+2026-11-29,S06,Hyderabad,South,Electronics,72.9,47.5,85.4
+2026-11-30,S06,Hyderabad,South,Electronics,59.6,42.7,77.9
+2026-12-01,S06,Hyderabad,South,Electronics,65.2,50.0,93.1
+2026-12-02,S06,Hyderabad,South,Electronics,71.9,47.4,87.9
+2026-12-03,S06,Hyderabad,South,Electronics,73.5,52.1,93.3
+2026-12-04,S06,Hyderabad,South,Electronics,75.0,50.8,90.4
+2026-12-05,S06,Hyderabad,South,Electronics,77.8,57.2,94.3
+2026-12-06,S06,Hyderabad,South,Electronics,78.3,59.8,95.0
+2026-12-07,S06,Hyderabad,South,Electronics,65.1,50.7,80.8
+2026-12-08,S06,Hyderabad,South,Electronics,58.4,48.2,75.2
+2026-12-09,S06,Hyderabad,South,Electronics,61.6,50.1,75.7
+2026-12-10,S06,Hyderabad,South,Electronics,63.3,44.3,78.5
+2026-12-11,S06,Hyderabad,South,Electronics,62.0,43.8,79.0
+2026-12-12,S06,Hyderabad,South,Electronics,69.6,49.0,84.1
+2026-12-13,S06,Hyderabad,South,Electronics,68.5,46.7,85.2
+2026-12-14,S06,Hyderabad,South,Electronics,57.2,38.2,71.3
+2026-12-15,S06,Hyderabad,South,Electronics,54.7,37.2,72.5
+2026-12-16,S06,Hyderabad,South,Electronics,59.5,39.0,76.4
+2026-12-17,S06,Hyderabad,South,Electronics,56.4,37.2,72.0
+2026-12-18,S06,Hyderabad,South,Electronics,53.8,37.7,68.6
+2026-12-19,S06,Hyderabad,South,Electronics,59.6,40.8,73.7
+2026-12-20,S06,Hyderabad,South,Electronics,58.8,41.0,72.4
+2026-12-21,S06,Hyderabad,South,Electronics,48.3,33.6,61.0
+2026-12-22,S06,Hyderabad,South,Electronics,46.1,30.8,60.1
+2026-12-23,S06,Hyderabad,South,Electronics,48.4,33.8,63.5
+2026-12-24,S06,Hyderabad,South,Electronics,48.4,34.1,60.4
+2026-12-25,S06,Hyderabad,South,Electronics,49.7,32.4,62.6
+2026-12-26,S06,Hyderabad,South,Electronics,56.8,40.3,72.0
+2026-11-29,S06,Hyderabad,South,Ethnic Wear,359.1,238.9,426.9
+2026-11-30,S06,Hyderabad,South,Ethnic Wear,291.7,194.0,354.5
+2026-12-01,S06,Hyderabad,South,Ethnic Wear,292.7,185.9,367.4
+2026-12-02,S06,Hyderabad,South,Ethnic Wear,351.1,217.2,411.9
+2026-12-03,S06,Hyderabad,South,Ethnic Wear,355.7,226.1,425.8
+2026-12-04,S06,Hyderabad,South,Ethnic Wear,374.0,235.0,416.6
+2026-12-05,S06,Hyderabad,South,Ethnic Wear,400.7,251.8,499.0
+2026-12-06,S06,Hyderabad,South,Ethnic Wear,395.2,257.8,507.1
+2026-12-07,S06,Hyderabad,South,Ethnic Wear,307.8,215.7,355.5
+2026-12-08,S06,Hyderabad,South,Ethnic Wear,285.7,199.0,360.5
+2026-12-09,S06,Hyderabad,South,Ethnic Wear,291.6,207.6,361.2
+2026-12-10,S06,Hyderabad,South,Ethnic Wear,286.6,204.4,340.1
+2026-12-11,S06,Hyderabad,South,Ethnic Wear,286.6,211.2,353.1
+2026-12-12,S06,Hyderabad,South,Ethnic Wear,280.1,210.4,345.4
+2026-12-13,S06,Hyderabad,South,Ethnic Wear,260.1,212.1,330.5
+2026-12-14,S06,Hyderabad,South,Ethnic Wear,210.7,145.5,241.5
+2026-12-15,S06,Hyderabad,South,Ethnic Wear,198.3,138.9,211.7
+2026-12-16,S06,Hyderabad,South,Ethnic Wear,190.6,138.5,228.6
+2026-12-17,S06,Hyderabad,South,Ethnic Wear,137.8,112.4,182.2
+2026-12-18,S06,Hyderabad,South,Ethnic Wear,142.7,111.7,172.1
+2026-12-19,S06,Hyderabad,South,Ethnic Wear,166.3,139.5,215.6
+2026-12-20,S06,Hyderabad,South,Ethnic Wear,165.9,132.7,229.2
+2026-12-21,S06,Hyderabad,South,Ethnic Wear,133.1,103.0,160.1
+2026-12-22,S06,Hyderabad,South,Ethnic Wear,122.8,95.8,144.5
+2026-12-23,S06,Hyderabad,South,Ethnic Wear,133.2,102.5,150.9
+2026-12-24,S06,Hyderabad,South,Ethnic Wear,141.1,115.1,177.9
+2026-12-25,S06,Hyderabad,South,Ethnic Wear,146.4,111.3,179.2
+2026-12-26,S06,Hyderabad,South,Ethnic Wear,155.6,127.6,197.7
+2026-11-29,S06,Hyderabad,South,Grocery Staples,1042.5,694.6,1238.9
+2026-11-30,S06,Hyderabad,South,Grocery Staples,895.9,645.0,1084.6
+2026-12-01,S06,Hyderabad,South,Grocery Staples,931.4,631.3,1177.9
+2026-12-02,S06,Hyderabad,South,Grocery Staples,1007.6,725.0,1266.2
+2026-12-03,S06,Hyderabad,South,Grocery Staples,983.1,707.9,1262.9
+2026-12-04,S06,Hyderabad,South,Grocery Staples,1008.3,732.6,1247.1
+2026-12-05,S06,Hyderabad,South,Grocery Staples,1017.0,790.7,1251.2
+2026-12-06,S06,Hyderabad,South,Grocery Staples,1051.2,779.6,1258.7
+2026-12-07,S06,Hyderabad,South,Grocery Staples,938.2,694.7,1153.4
+2026-12-08,S06,Hyderabad,South,Grocery Staples,966.1,678.3,1100.2
+2026-12-09,S06,Hyderabad,South,Grocery Staples,944.1,708.9,1144.9
+2026-12-10,S06,Hyderabad,South,Grocery Staples,909.3,665.9,1135.9
+2026-12-11,S06,Hyderabad,South,Grocery Staples,870.7,659.8,1118.7
+2026-12-12,S06,Hyderabad,South,Grocery Staples,872.1,740.4,1172.5
+2026-12-13,S06,Hyderabad,South,Grocery Staples,897.0,733.7,1177.7
+2026-12-14,S06,Hyderabad,South,Grocery Staples,815.8,621.4,1081.6
+2026-12-15,S06,Hyderabad,South,Grocery Staples,814.6,619.4,1047.4
+2026-12-16,S06,Hyderabad,South,Grocery Staples,852.8,598.8,1068.7
+2026-12-17,S06,Hyderabad,South,Grocery Staples,826.9,580.8,1013.4
+2026-12-18,S06,Hyderabad,South,Grocery Staples,798.7,645.7,1016.8
+2026-12-19,S06,Hyderabad,South,Grocery Staples,836.4,721.9,1065.7
+2026-12-20,S06,Hyderabad,South,Grocery Staples,833.1,704.8,1054.7
+2026-12-21,S06,Hyderabad,South,Grocery Staples,738.9,607.0,979.4
+2026-12-22,S06,Hyderabad,South,Grocery Staples,755.8,594.0,940.9
+2026-12-23,S06,Hyderabad,South,Grocery Staples,763.4,640.2,976.6
+2026-12-24,S06,Hyderabad,South,Grocery Staples,761.4,615.9,968.5
+2026-12-25,S06,Hyderabad,South,Grocery Staples,779.8,656.1,989.4
+2026-12-26,S06,Hyderabad,South,Grocery Staples,875.6,663.0,1024.4
+2026-11-29,S06,Hyderabad,South,Home Decor,125.5,94.9,153.9
+2026-11-30,S06,Hyderabad,South,Home Decor,105.2,74.6,136.4
+2026-12-01,S06,Hyderabad,South,Home Decor,107.9,82.1,146.3
+2026-12-02,S06,Hyderabad,South,Home Decor,118.7,84.1,160.0
+2026-12-03,S06,Hyderabad,South,Home Decor,117.2,86.6,155.1
+2026-12-04,S06,Hyderabad,South,Home Decor,122.8,90.6,168.9
+2026-12-05,S06,Hyderabad,South,Home Decor,125.5,103.7,172.7
+2026-12-06,S06,Hyderabad,South,Home Decor,130.3,96.1,173.8
+2026-12-07,S06,Hyderabad,South,Home Decor,109.9,78.5,146.9
+2026-12-08,S06,Hyderabad,South,Home Decor,104.5,78.8,138.6
+2026-12-09,S06,Hyderabad,South,Home Decor,108.1,84.3,138.2
+2026-12-10,S06,Hyderabad,South,Home Decor,107.0,80.8,132.0
+2026-12-11,S06,Hyderabad,South,Home Decor,110.7,79.5,142.5
+2026-12-12,S06,Hyderabad,South,Home Decor,113.3,89.8,151.2
+2026-12-13,S06,Hyderabad,South,Home Decor,108.4,89.2,145.7
+2026-12-14,S06,Hyderabad,South,Home Decor,92.2,68.5,126.2
+2026-12-15,S06,Hyderabad,South,Home Decor,87.8,67.3,118.9
+2026-12-16,S06,Hyderabad,South,Home Decor,92.5,68.9,125.6
+2026-12-17,S06,Hyderabad,South,Home Decor,84.4,63.1,106.9
+2026-12-18,S06,Hyderabad,South,Home Decor,84.7,63.6,106.5
+2026-12-19,S06,Hyderabad,South,Home Decor,90.9,68.0,121.9
+2026-12-20,S06,Hyderabad,South,Home Decor,87.1,71.0,116.3
+2026-12-21,S06,Hyderabad,South,Home Decor,77.8,60.8,101.8
+2026-12-22,S06,Hyderabad,South,Home Decor,72.8,53.8,95.7
+2026-12-23,S06,Hyderabad,South,Home Decor,82.2,61.0,108.2
+2026-12-24,S06,Hyderabad,South,Home Decor,82.2,57.6,103.7
+2026-12-25,S06,Hyderabad,South,Home Decor,86.9,60.4,112.2
+2026-12-26,S06,Hyderabad,South,Home Decor,94.2,68.0,120.1
+2026-11-29,S06,Hyderabad,South,Jewellery,80.7,52.4,110.8
+2026-11-30,S06,Hyderabad,South,Jewellery,70.1,50.0,95.9
+2026-12-01,S06,Hyderabad,South,Jewellery,71.0,50.7,92.2
+2026-12-02,S06,Hyderabad,South,Jewellery,94.5,61.9,128.6
+2026-12-03,S06,Hyderabad,South,Jewellery,90.6,63.3,121.8
+2026-12-04,S06,Hyderabad,South,Jewellery,93.6,65.5,125.2
+2026-12-05,S06,Hyderabad,South,Jewellery,89.4,59.3,116.9
+2026-12-06,S06,Hyderabad,South,Jewellery,92.2,59.3,120.8
+2026-12-07,S06,Hyderabad,South,Jewellery,77.6,53.3,101.5
+2026-12-08,S06,Hyderabad,South,Jewellery,78.9,51.4,104.0
+2026-12-09,S06,Hyderabad,South,Jewellery,75.0,54.6,102.7
+2026-12-10,S06,Hyderabad,South,Jewellery,72.3,55.3,94.7
+2026-12-11,S06,Hyderabad,South,Jewellery,72.9,50.2,96.5
+2026-12-12,S06,Hyderabad,South,Jewellery,71.8,44.3,95.4
+2026-12-13,S06,Hyderabad,South,Jewellery,69.9,45.1,91.0
+2026-12-14,S06,Hyderabad,South,Jewellery,54.4,37.6,68.5
+2026-12-15,S06,Hyderabad,South,Jewellery,51.4,35.6,63.1
+2026-12-16,S06,Hyderabad,South,Jewellery,49.9,33.6,59.6
+2026-12-17,S06,Hyderabad,South,Jewellery,33.8,23.2,47.4
+2026-12-18,S06,Hyderabad,South,Jewellery,35.7,22.8,47.3
+2026-12-19,S06,Hyderabad,South,Jewellery,34.9,25.4,47.6
+2026-12-20,S06,Hyderabad,South,Jewellery,36.2,24.9,48.0
+2026-12-21,S06,Hyderabad,South,Jewellery,31.8,21.9,41.0
+2026-12-22,S06,Hyderabad,South,Jewellery,30.0,21.8,39.2
+2026-12-23,S06,Hyderabad,South,Jewellery,30.1,21.6,39.5
+2026-12-24,S06,Hyderabad,South,Jewellery,30.3,22.1,38.2
+2026-12-25,S06,Hyderabad,South,Jewellery,32.2,22.3,40.1
+2026-12-26,S06,Hyderabad,South,Jewellery,32.0,22.4,40.8
+2026-11-29,S06,Hyderabad,South,Sweets & Snacks,500.7,366.9,626.9
+2026-11-30,S06,Hyderabad,South,Sweets & Snacks,418.0,309.8,544.0
+2026-12-01,S06,Hyderabad,South,Sweets & Snacks,442.5,334.1,559.5
+2026-12-02,S06,Hyderabad,South,Sweets & Snacks,492.4,351.0,625.9
+2026-12-03,S06,Hyderabad,South,Sweets & Snacks,486.4,367.2,647.4
+2026-12-04,S06,Hyderabad,South,Sweets & Snacks,480.6,354.6,619.1
+2026-12-05,S06,Hyderabad,South,Sweets & Snacks,483.8,391.1,680.2
+2026-12-06,S06,Hyderabad,South,Sweets & Snacks,497.2,379.7,607.6
+2026-12-07,S06,Hyderabad,South,Sweets & Snacks,431.6,349.8,539.8
+2026-12-08,S06,Hyderabad,South,Sweets & Snacks,432.3,328.2,537.0
+2026-12-09,S06,Hyderabad,South,Sweets & Snacks,448.0,342.6,566.0
+2026-12-10,S06,Hyderabad,South,Sweets & Snacks,442.9,333.8,555.7
+2026-12-11,S06,Hyderabad,South,Sweets & Snacks,444.1,326.5,542.0
+2026-12-12,S06,Hyderabad,South,Sweets & Snacks,473.1,362.6,584.7
+2026-12-13,S06,Hyderabad,South,Sweets & Snacks,443.4,333.0,538.3
+2026-12-14,S06,Hyderabad,South,Sweets & Snacks,398.1,291.5,503.1
+2026-12-15,S06,Hyderabad,South,Sweets & Snacks,378.9,285.6,482.9
+2026-12-16,S06,Hyderabad,South,Sweets & Snacks,415.1,286.1,501.2
+2026-12-17,S06,Hyderabad,South,Sweets & Snacks,391.5,281.7,486.2
+2026-12-18,S06,Hyderabad,South,Sweets & Snacks,384.1,277.2,464.4
+2026-12-19,S06,Hyderabad,South,Sweets & Snacks,422.2,305.5,506.1
+2026-12-20,S06,Hyderabad,South,Sweets & Snacks,400.8,299.6,489.3
+2026-12-21,S06,Hyderabad,South,Sweets & Snacks,394.2,281.1,462.8
+2026-12-22,S06,Hyderabad,South,Sweets & Snacks,392.8,289.0,466.8
+2026-12-23,S06,Hyderabad,South,Sweets & Snacks,454.1,329.5,599.1
+2026-12-24,S06,Hyderabad,South,Sweets & Snacks,480.8,333.2,632.0
+2026-12-25,S06,Hyderabad,South,Sweets & Snacks,487.7,348.8,654.5
+2026-12-26,S06,Hyderabad,South,Sweets & Snacks,494.7,364.3,613.1
+2026-11-29,S08,Jaipur,North,Beverages,286.3,209.0,354.7
+2026-11-30,S08,Jaipur,North,Beverages,244.5,175.8,306.5
+2026-12-01,S08,Jaipur,North,Beverages,262.9,205.0,355.0
+2026-12-02,S08,Jaipur,North,Beverages,282.1,197.8,346.2
+2026-12-03,S08,Jaipur,North,Beverages,281.4,207.2,351.8
+2026-12-04,S08,Jaipur,North,Beverages,277.0,211.0,349.1
+2026-12-05,S08,Jaipur,North,Beverages,314.4,231.5,406.8
+2026-12-06,S08,Jaipur,North,Beverages,305.5,215.2,365.2
+2026-12-07,S08,Jaipur,North,Beverages,259.7,188.7,333.5
+2026-12-08,S08,Jaipur,North,Beverages,250.2,199.9,322.7
+2026-12-09,S08,Jaipur,North,Beverages,264.6,199.6,342.0
+2026-12-10,S08,Jaipur,North,Beverages,257.4,199.0,330.5
+2026-12-11,S08,Jaipur,North,Beverages,254.6,193.2,316.0
+2026-12-12,S08,Jaipur,North,Beverages,297.8,216.3,366.9
+2026-12-13,S08,Jaipur,North,Beverages,277.8,207.4,337.5
+2026-12-14,S08,Jaipur,North,Beverages,236.3,174.5,300.7
+2026-12-15,S08,Jaipur,North,Beverages,236.9,170.1,302.7
+2026-12-16,S08,Jaipur,North,Beverages,258.9,193.2,319.1
+2026-12-17,S08,Jaipur,North,Beverages,260.2,197.9,324.5
+2026-12-18,S08,Jaipur,North,Beverages,261.8,202.5,337.7
+2026-12-19,S08,Jaipur,North,Beverages,303.0,219.6,370.9
+2026-12-20,S08,Jaipur,North,Beverages,284.3,211.3,341.5
+2026-12-21,S08,Jaipur,North,Beverages,243.0,184.4,317.4
+2026-12-22,S08,Jaipur,North,Beverages,245.5,183.8,301.1
+2026-12-23,S08,Jaipur,North,Beverages,280.7,215.7,347.6
+2026-12-24,S08,Jaipur,North,Beverages,308.8,222.2,385.2
+2026-12-25,S08,Jaipur,North,Beverages,341.3,246.0,422.7
+2026-12-26,S08,Jaipur,North,Beverages,355.7,259.6,425.0
+2026-11-29,S08,Jaipur,North,Dry Fruits & Gifting,175.9,118.3,212.4
+2026-11-30,S08,Jaipur,North,Dry Fruits & Gifting,148.3,119.0,181.3
+2026-12-01,S08,Jaipur,North,Dry Fruits & Gifting,162.3,131.1,204.1
+2026-12-02,S08,Jaipur,North,Dry Fruits & Gifting,165.2,121.3,204.2
+2026-12-03,S08,Jaipur,North,Dry Fruits & Gifting,157.3,116.4,199.2
+2026-12-04,S08,Jaipur,North,Dry Fruits & Gifting,170.5,133.5,203.9
+2026-12-05,S08,Jaipur,North,Dry Fruits & Gifting,183.7,144.7,229.2
+2026-12-06,S08,Jaipur,North,Dry Fruits & Gifting,187.1,135.2,224.7
+2026-12-07,S08,Jaipur,North,Dry Fruits & Gifting,170.4,126.7,198.5
+2026-12-08,S08,Jaipur,North,Dry Fruits & Gifting,168.8,125.2,191.0
+2026-12-09,S08,Jaipur,North,Dry Fruits & Gifting,169.4,127.9,200.9
+2026-12-10,S08,Jaipur,North,Dry Fruits & Gifting,169.3,123.3,194.1
+2026-12-11,S08,Jaipur,North,Dry Fruits & Gifting,167.2,117.5,193.1
+2026-12-12,S08,Jaipur,North,Dry Fruits & Gifting,162.8,113.3,192.7
+2026-12-13,S08,Jaipur,North,Dry Fruits & Gifting,158.8,123.5,188.5
+2026-12-14,S08,Jaipur,North,Dry Fruits & Gifting,137.1,110.6,167.5
+2026-12-15,S08,Jaipur,North,Dry Fruits & Gifting,129.7,104.8,157.0
+2026-12-16,S08,Jaipur,North,Dry Fruits & Gifting,134.1,100.3,166.9
+2026-12-17,S08,Jaipur,North,Dry Fruits & Gifting,123.2,98.9,154.7
+2026-12-18,S08,Jaipur,North,Dry Fruits & Gifting,127.8,106.1,159.7
+2026-12-19,S08,Jaipur,North,Dry Fruits & Gifting,137.7,106.8,176.8
+2026-12-20,S08,Jaipur,North,Dry Fruits & Gifting,132.4,101.9,186.1
+2026-12-21,S08,Jaipur,North,Dry Fruits & Gifting,129.0,97.0,166.1
+2026-12-22,S08,Jaipur,North,Dry Fruits & Gifting,148.0,106.9,184.1
+2026-12-23,S08,Jaipur,North,Dry Fruits & Gifting,164.9,120.6,196.1
+2026-12-24,S08,Jaipur,North,Dry Fruits & Gifting,174.4,127.0,214.9
+2026-12-25,S08,Jaipur,North,Dry Fruits & Gifting,174.7,116.1,214.9
+2026-12-26,S08,Jaipur,North,Dry Fruits & Gifting,171.8,117.6,197.9
+2026-11-29,S08,Jaipur,North,Electronics,56.8,39.9,76.2
+2026-11-30,S08,Jaipur,North,Electronics,47.7,30.8,62.7
+2026-12-01,S08,Jaipur,North,Electronics,52.5,37.8,78.1
+2026-12-02,S08,Jaipur,North,Electronics,56.1,38.5,69.6
+2026-12-03,S08,Jaipur,North,Electronics,56.1,39.8,73.3
+2026-12-04,S08,Jaipur,North,Electronics,61.4,45.5,83.9
+2026-12-05,S08,Jaipur,North,Electronics,58.1,46.0,77.8
+2026-12-06,S08,Jaipur,North,Electronics,57.9,46.5,74.4
+2026-12-07,S08,Jaipur,North,Electronics,49.5,38.2,62.6
+2026-12-08,S08,Jaipur,North,Electronics,45.2,33.6,62.2
+2026-12-09,S08,Jaipur,North,Electronics,47.8,33.5,58.8
+2026-12-10,S08,Jaipur,North,Electronics,45.8,31.4,62.6
+2026-12-11,S08,Jaipur,North,Electronics,48.7,31.2,61.2
+2026-12-12,S08,Jaipur,North,Electronics,49.9,36.0,61.6
+2026-12-13,S08,Jaipur,North,Electronics,48.2,35.8,57.7
+2026-12-14,S08,Jaipur,North,Electronics,40.9,26.0,52.0
+2026-12-15,S08,Jaipur,North,Electronics,40.1,27.0,52.0
+2026-12-16,S08,Jaipur,North,Electronics,40.9,28.7,55.2
+2026-12-17,S08,Jaipur,North,Electronics,36.1,26.6,47.8
+2026-12-18,S08,Jaipur,North,Electronics,37.6,28.1,52.5
+2026-12-19,S08,Jaipur,North,Electronics,41.6,30.8,52.9
+2026-12-20,S08,Jaipur,North,Electronics,39.3,28.2,53.4
+2026-12-21,S08,Jaipur,North,Electronics,34.4,25.9,46.5
+2026-12-22,S08,Jaipur,North,Electronics,33.3,24.5,43.6
+2026-12-23,S08,Jaipur,North,Electronics,34.3,25.3,47.5
+2026-12-24,S08,Jaipur,North,Electronics,33.1,23.4,44.6
+2026-12-25,S08,Jaipur,North,Electronics,34.4,24.8,48.9
+2026-12-26,S08,Jaipur,North,Electronics,38.9,26.5,51.9
+2026-11-29,S08,Jaipur,North,Ethnic Wear,240.7,182.9,332.4
+2026-11-30,S08,Jaipur,North,Ethnic Wear,177.8,142.8,234.4
+2026-12-01,S08,Jaipur,North,Ethnic Wear,194.8,147.4,243.9
+2026-12-02,S08,Jaipur,North,Ethnic Wear,211.6,157.7,252.7
+2026-12-03,S08,Jaipur,North,Ethnic Wear,209.3,159.4,253.1
+2026-12-04,S08,Jaipur,North,Ethnic Wear,208.8,165.4,249.6
+2026-12-05,S08,Jaipur,North,Ethnic Wear,231.1,172.8,293.6
+2026-12-06,S08,Jaipur,North,Ethnic Wear,235.5,162.2,294.2
+2026-12-07,S08,Jaipur,North,Ethnic Wear,189.9,148.7,222.2
+2026-12-08,S08,Jaipur,North,Ethnic Wear,181.4,136.5,212.5
+2026-12-09,S08,Jaipur,North,Ethnic Wear,182.0,135.6,226.5
+2026-12-10,S08,Jaipur,North,Ethnic Wear,175.9,134.9,213.6
+2026-12-11,S08,Jaipur,North,Ethnic Wear,163.1,134.8,212.4
+2026-12-12,S08,Jaipur,North,Ethnic Wear,161.0,131.2,228.2
+2026-12-13,S08,Jaipur,North,Ethnic Wear,159.7,134.0,204.2
+2026-12-14,S08,Jaipur,North,Ethnic Wear,125.8,96.8,152.4
+2026-12-15,S08,Jaipur,North,Ethnic Wear,112.4,90.2,142.3
+2026-12-16,S08,Jaipur,North,Ethnic Wear,116.9,90.7,140.9
+2026-12-17,S08,Jaipur,North,Ethnic Wear,88.1,63.5,115.3
+2026-12-18,S08,Jaipur,North,Ethnic Wear,82.2,60.5,108.7
+2026-12-19,S08,Jaipur,North,Ethnic Wear,89.9,65.6,121.6
+2026-12-20,S08,Jaipur,North,Ethnic Wear,85.5,61.1,118.9
+2026-12-21,S08,Jaipur,North,Ethnic Wear,71.9,54.6,99.7
+2026-12-22,S08,Jaipur,North,Ethnic Wear,71.1,52.0,94.3
+2026-12-23,S08,Jaipur,North,Ethnic Wear,74.5,52.6,96.4
+2026-12-24,S08,Jaipur,North,Ethnic Wear,76.3,56.5,96.0
+2026-12-25,S08,Jaipur,North,Ethnic Wear,78.9,59.1,99.9
+2026-12-26,S08,Jaipur,North,Ethnic Wear,86.6,68.5,113.0
+2026-11-29,S08,Jaipur,North,Grocery Staples,640.6,472.9,804.6
+2026-11-30,S08,Jaipur,North,Grocery Staples,542.9,415.7,683.6
+2026-12-01,S08,Jaipur,North,Grocery Staples,590.4,434.1,755.6
+2026-12-02,S08,Jaipur,North,Grocery Staples,612.2,488.0,846.0
+2026-12-03,S08,Jaipur,North,Grocery Staples,723.0,490.9,905.2
+2026-12-04,S08,Jaipur,North,Grocery Staples,706.0,512.7,917.5
+2026-12-05,S08,Jaipur,North,Grocery Staples,743.4,527.5,1010.0
+2026-12-06,S08,Jaipur,North,Grocery Staples,741.9,534.7,924.0
+2026-12-07,S08,Jaipur,North,Grocery Staples,629.7,489.9,748.1
+2026-12-08,S08,Jaipur,North,Grocery Staples,608.3,439.4,741.7
+2026-12-09,S08,Jaipur,North,Grocery Staples,627.3,502.6,785.3
+2026-12-10,S08,Jaipur,North,Grocery Staples,623.2,453.0,767.4
+2026-12-11,S08,Jaipur,North,Grocery Staples,634.2,466.0,824.6
+2026-12-12,S08,Jaipur,North,Grocery Staples,624.9,471.8,832.2
+2026-12-13,S08,Jaipur,North,Grocery Staples,599.4,447.6,765.4
+2026-12-14,S08,Jaipur,North,Grocery Staples,507.7,363.5,661.5
+2026-12-15,S08,Jaipur,North,Grocery Staples,500.1,368.5,642.6
+2026-12-16,S08,Jaipur,North,Grocery Staples,550.7,399.8,697.2
+2026-12-17,S08,Jaipur,North,Grocery Staples,524.3,383.9,657.6
+2026-12-18,S08,Jaipur,North,Grocery Staples,516.4,391.6,673.2
+2026-12-19,S08,Jaipur,North,Grocery Staples,546.6,431.6,758.4
+2026-12-20,S08,Jaipur,North,Grocery Staples,563.1,426.2,801.4
+2026-12-21,S08,Jaipur,North,Grocery Staples,529.2,379.5,674.9
+2026-12-22,S08,Jaipur,North,Grocery Staples,515.6,379.8,646.2
+2026-12-23,S08,Jaipur,North,Grocery Staples,526.1,357.8,653.1
+2026-12-24,S08,Jaipur,North,Grocery Staples,529.9,370.2,671.3
+2026-12-25,S08,Jaipur,North,Grocery Staples,521.5,363.3,682.8
+2026-12-26,S08,Jaipur,North,Grocery Staples,568.1,383.8,744.8
+2026-11-29,S08,Jaipur,North,Home Decor,71.0,51.9,91.8
+2026-11-30,S08,Jaipur,North,Home Decor,60.3,45.5,81.0
+2026-12-01,S08,Jaipur,North,Home Decor,62.6,48.6,90.0
+2026-12-02,S08,Jaipur,North,Home Decor,68.3,51.7,100.5
+2026-12-03,S08,Jaipur,North,Home Decor,66.3,50.4,89.7
+2026-12-04,S08,Jaipur,North,Home Decor,66.4,49.5,86.5
+2026-12-05,S08,Jaipur,North,Home Decor,65.9,52.9,89.1
+2026-12-06,S08,Jaipur,North,Home Decor,67.7,57.9,91.8
+2026-12-07,S08,Jaipur,North,Home Decor,60.0,50.4,86.3
+2026-12-08,S08,Jaipur,North,Home Decor,58.8,47.2,75.9
+2026-12-09,S08,Jaipur,North,Home Decor,58.5,48.3,76.4
+2026-12-10,S08,Jaipur,North,Home Decor,57.1,47.9,75.1
+2026-12-11,S08,Jaipur,North,Home Decor,56.9,42.4,75.2
+2026-12-12,S08,Jaipur,North,Home Decor,58.9,46.4,74.3
+2026-12-13,S08,Jaipur,North,Home Decor,59.1,45.1,77.7
+2026-12-14,S08,Jaipur,North,Home Decor,53.1,38.9,68.7
+2026-12-15,S08,Jaipur,North,Home Decor,50.1,35.9,67.7
+2026-12-16,S08,Jaipur,North,Home Decor,50.4,37.8,67.2
+2026-12-17,S08,Jaipur,North,Home Decor,45.0,33.4,61.0
+2026-12-18,S08,Jaipur,North,Home Decor,44.5,33.8,61.6
+2026-12-19,S08,Jaipur,North,Home Decor,44.9,37.1,60.8
+2026-12-20,S08,Jaipur,North,Home Decor,44.7,37.5,60.3
+2026-12-21,S08,Jaipur,North,Home Decor,41.6,32.5,53.9
+2026-12-22,S08,Jaipur,North,Home Decor,39.9,32.3,53.5
+2026-12-23,S08,Jaipur,North,Home Decor,41.2,34.9,55.4
+2026-12-24,S08,Jaipur,North,Home Decor,38.9,29.0,53.8
+2026-12-25,S08,Jaipur,North,Home Decor,41.4,30.2,55.5
+2026-12-26,S08,Jaipur,North,Home Decor,45.8,35.7,59.1
+2026-11-29,S08,Jaipur,North,Jewellery,57.1,37.4,72.8
+2026-11-30,S08,Jaipur,North,Jewellery,50.2,36.2,70.0
+2026-12-01,S08,Jaipur,North,Jewellery,52.8,37.5,72.0
+2026-12-02,S08,Jaipur,North,Jewellery,67.0,46.2,92.6
+2026-12-03,S08,Jaipur,North,Jewellery,70.1,47.2,96.0
+2026-12-04,S08,Jaipur,North,Jewellery,68.1,48.0,102.9
+2026-12-05,S08,Jaipur,North,Jewellery,72.8,50.1,103.5
+2026-12-06,S08,Jaipur,North,Jewellery,69.2,52.1,99.3
+2026-12-07,S08,Jaipur,North,Jewellery,55.3,41.4,69.4
+2026-12-08,S08,Jaipur,North,Jewellery,51.3,37.5,65.3
+2026-12-09,S08,Jaipur,North,Jewellery,55.7,38.5,80.4
+2026-12-10,S08,Jaipur,North,Jewellery,58.6,44.0,77.9
+2026-12-11,S08,Jaipur,North,Jewellery,53.7,35.5,68.6
+2026-12-12,S08,Jaipur,North,Jewellery,51.8,36.8,65.5
+2026-12-13,S08,Jaipur,North,Jewellery,48.9,33.9,63.7
+2026-12-14,S08,Jaipur,North,Jewellery,39.6,26.2,49.8
+2026-12-15,S08,Jaipur,North,Jewellery,34.0,23.3,45.3
+2026-12-16,S08,Jaipur,North,Jewellery,34.2,24.1,45.3
+2026-12-17,S08,Jaipur,North,Jewellery,23.2,13.6,35.2
+2026-12-18,S08,Jaipur,North,Jewellery,22.6,14.2,32.3
+2026-12-19,S08,Jaipur,North,Jewellery,24.1,15.6,32.1
+2026-12-20,S08,Jaipur,North,Jewellery,23.6,15.0,33.4
+2026-12-21,S08,Jaipur,North,Jewellery,20.7,13.1,26.5
+2026-12-22,S08,Jaipur,North,Jewellery,19.8,12.6,24.8
+2026-12-23,S08,Jaipur,North,Jewellery,20.8,12.5,26.5
+2026-12-24,S08,Jaipur,North,Jewellery,19.6,12.4,27.0
+2026-12-25,S08,Jaipur,North,Jewellery,20.2,11.1,26.4
+2026-12-26,S08,Jaipur,North,Jewellery,21.8,13.9,29.5
+2026-11-29,S08,Jaipur,North,Sweets & Snacks,303.4,200.6,370.7
+2026-11-30,S08,Jaipur,North,Sweets & Snacks,257.3,181.4,303.3
+2026-12-01,S08,Jaipur,North,Sweets & Snacks,277.2,196.8,344.1
+2026-12-02,S08,Jaipur,North,Sweets & Snacks,308.3,215.7,358.7
+2026-12-03,S08,Jaipur,North,Sweets & Snacks,301.4,228.5,371.8
+2026-12-04,S08,Jaipur,North,Sweets & Snacks,313.4,235.3,414.9
+2026-12-05,S08,Jaipur,North,Sweets & Snacks,336.7,245.5,443.5
+2026-12-06,S08,Jaipur,North,Sweets & Snacks,320.0,238.1,413.7
+2026-12-07,S08,Jaipur,North,Sweets & Snacks,273.6,199.0,361.9
+2026-12-08,S08,Jaipur,North,Sweets & Snacks,264.3,195.1,325.0
+2026-12-09,S08,Jaipur,North,Sweets & Snacks,275.9,199.3,372.0
+2026-12-10,S08,Jaipur,North,Sweets & Snacks,260.7,194.8,331.5
+2026-12-11,S08,Jaipur,North,Sweets & Snacks,258.3,190.7,347.9
+2026-12-12,S08,Jaipur,North,Sweets & Snacks,282.2,212.4,389.7
+2026-12-13,S08,Jaipur,North,Sweets & Snacks,269.6,210.5,383.3
+2026-12-14,S08,Jaipur,North,Sweets & Snacks,234.9,152.7,303.6
+2026-12-15,S08,Jaipur,North,Sweets & Snacks,221.0,155.9,290.1
+2026-12-16,S08,Jaipur,North,Sweets & Snacks,225.2,142.4,295.0
+2026-12-17,S08,Jaipur,North,Sweets & Snacks,191.6,150.1,266.3
+2026-12-18,S08,Jaipur,North,Sweets & Snacks,186.1,139.9,255.5
+2026-12-19,S08,Jaipur,North,Sweets & Snacks,189.8,157.5,274.9
+2026-12-20,S08,Jaipur,North,Sweets & Snacks,198.6,163.1,273.0
+2026-12-21,S08,Jaipur,North,Sweets & Snacks,209.9,145.5,266.1
+2026-12-22,S08,Jaipur,North,Sweets & Snacks,229.8,171.9,276.5
+2026-12-23,S08,Jaipur,North,Sweets & Snacks,237.8,176.9,299.4
+2026-12-24,S08,Jaipur,North,Sweets & Snacks,236.0,170.3,300.3
+2026-12-25,S08,Jaipur,North,Sweets & Snacks,231.9,173.2,317.2
+2026-12-26,S08,Jaipur,North,Sweets & Snacks,234.3,181.9,311.7
+2026-11-29,S04,Kolkata,East,Beverages,550.0,420.5,688.3
+2026-11-30,S04,Kolkata,East,Beverages,473.3,362.1,566.0
+2026-12-01,S04,Kolkata,East,Beverages,514.9,380.7,609.6
+2026-12-02,S04,Kolkata,East,Beverages,528.1,382.8,648.9
+2026-12-03,S04,Kolkata,East,Beverages,569.3,405.6,661.2
+2026-12-04,S04,Kolkata,East,Beverages,586.4,400.1,633.4
+2026-12-05,S04,Kolkata,East,Beverages,600.2,419.8,697.4
+2026-12-06,S04,Kolkata,East,Beverages,586.1,442.3,689.7
+2026-12-07,S04,Kolkata,East,Beverages,500.8,383.9,595.0
+2026-12-08,S04,Kolkata,East,Beverages,494.5,389.6,604.6
+2026-12-09,S04,Kolkata,East,Beverages,501.5,383.5,602.5
+2026-12-10,S04,Kolkata,East,Beverages,508.2,381.7,608.3
+2026-12-11,S04,Kolkata,East,Beverages,506.4,388.8,624.8
+2026-12-12,S04,Kolkata,East,Beverages,558.9,407.3,716.7
+2026-12-13,S04,Kolkata,East,Beverages,551.7,416.9,666.3
+2026-12-14,S04,Kolkata,East,Beverages,465.6,358.5,576.1
+2026-12-15,S04,Kolkata,East,Beverages,478.5,356.5,589.2
+2026-12-16,S04,Kolkata,East,Beverages,484.8,364.4,620.9
+2026-12-17,S04,Kolkata,East,Beverages,500.1,377.8,617.2
+2026-12-18,S04,Kolkata,East,Beverages,500.2,381.9,604.3
+2026-12-19,S04,Kolkata,East,Beverages,539.0,412.9,691.8
+2026-12-20,S04,Kolkata,East,Beverages,534.8,421.9,683.3
+2026-12-21,S04,Kolkata,East,Beverages,482.3,407.4,671.9
+2026-12-22,S04,Kolkata,East,Beverages,490.5,384.7,630.5
+2026-12-23,S04,Kolkata,East,Beverages,552.1,460.2,722.5
+2026-12-24,S04,Kolkata,East,Beverages,579.3,456.6,743.0
+2026-12-25,S04,Kolkata,East,Beverages,641.5,484.1,775.1
+2026-12-26,S04,Kolkata,East,Beverages,668.1,495.9,833.0
+2026-11-29,S04,Kolkata,East,Dry Fruits & Gifting,274.8,180.5,335.6
+2026-11-30,S04,Kolkata,East,Dry Fruits & Gifting,235.4,161.7,291.9
+2026-12-01,S04,Kolkata,East,Dry Fruits & Gifting,258.6,176.0,324.8
+2026-12-02,S04,Kolkata,East,Dry Fruits & Gifting,282.1,186.3,330.9
+2026-12-03,S04,Kolkata,East,Dry Fruits & Gifting,278.3,188.5,355.3
+2026-12-04,S04,Kolkata,East,Dry Fruits & Gifting,273.0,202.0,371.8
+2026-12-05,S04,Kolkata,East,Dry Fruits & Gifting,286.0,202.3,394.5
+2026-12-06,S04,Kolkata,East,Dry Fruits & Gifting,282.9,190.1,361.8
+2026-12-07,S04,Kolkata,East,Dry Fruits & Gifting,235.9,174.5,293.6
+2026-12-08,S04,Kolkata,East,Dry Fruits & Gifting,236.9,170.4,306.3
+2026-12-09,S04,Kolkata,East,Dry Fruits & Gifting,244.7,181.4,327.0
+2026-12-10,S04,Kolkata,East,Dry Fruits & Gifting,240.4,181.3,326.9
+2026-12-11,S04,Kolkata,East,Dry Fruits & Gifting,250.7,177.4,321.3
+2026-12-12,S04,Kolkata,East,Dry Fruits & Gifting,269.3,180.7,336.4
+2026-12-13,S04,Kolkata,East,Dry Fruits & Gifting,261.7,190.3,336.5
+2026-12-14,S04,Kolkata,East,Dry Fruits & Gifting,221.8,156.4,314.0
+2026-12-15,S04,Kolkata,East,Dry Fruits & Gifting,215.5,148.2,285.8
+2026-12-16,S04,Kolkata,East,Dry Fruits & Gifting,212.0,154.0,286.0
+2026-12-17,S04,Kolkata,East,Dry Fruits & Gifting,219.5,160.0,295.3
+2026-12-18,S04,Kolkata,East,Dry Fruits & Gifting,223.5,170.4,307.3
+2026-12-19,S04,Kolkata,East,Dry Fruits & Gifting,260.4,195.7,372.7
+2026-12-20,S04,Kolkata,East,Dry Fruits & Gifting,267.8,187.3,368.5
+2026-12-21,S04,Kolkata,East,Dry Fruits & Gifting,237.0,173.4,349.8
+2026-12-22,S04,Kolkata,East,Dry Fruits & Gifting,250.4,182.9,349.3
+2026-12-23,S04,Kolkata,East,Dry Fruits & Gifting,271.4,197.1,371.4
+2026-12-24,S04,Kolkata,East,Dry Fruits & Gifting,283.6,202.8,391.6
+2026-12-25,S04,Kolkata,East,Dry Fruits & Gifting,271.6,194.6,405.1
+2026-12-26,S04,Kolkata,East,Dry Fruits & Gifting,270.7,203.8,368.5
+2026-11-29,S04,Kolkata,East,Electronics,110.0,83.7,150.2
+2026-11-30,S04,Kolkata,East,Electronics,90.7,69.2,119.9
+2026-12-01,S04,Kolkata,East,Electronics,101.6,77.0,133.8
+2026-12-02,S04,Kolkata,East,Electronics,110.9,73.9,141.8
+2026-12-03,S04,Kolkata,East,Electronics,112.1,73.6,147.3
+2026-12-04,S04,Kolkata,East,Electronics,112.2,76.4,150.5
+2026-12-05,S04,Kolkata,East,Electronics,115.4,94.3,166.2
+2026-12-06,S04,Kolkata,East,Electronics,117.5,92.5,165.0
+2026-12-07,S04,Kolkata,East,Electronics,99.6,74.2,127.3
+2026-12-08,S04,Kolkata,East,Electronics,90.8,70.7,117.6
+2026-12-09,S04,Kolkata,East,Electronics,92.4,72.4,122.6
+2026-12-10,S04,Kolkata,East,Electronics,91.7,71.8,133.5
+2026-12-11,S04,Kolkata,East,Electronics,87.4,67.7,134.1
+2026-12-12,S04,Kolkata,East,Electronics,97.2,80.2,145.6
+2026-12-13,S04,Kolkata,East,Electronics,100.1,79.4,139.3
+2026-12-14,S04,Kolkata,East,Electronics,82.6,61.7,108.2
+2026-12-15,S04,Kolkata,East,Electronics,80.0,63.0,111.4
+2026-12-16,S04,Kolkata,East,Electronics,83.0,61.0,111.0
+2026-12-17,S04,Kolkata,East,Electronics,73.2,53.6,99.2
+2026-12-18,S04,Kolkata,East,Electronics,72.4,52.5,98.4
+2026-12-19,S04,Kolkata,East,Electronics,81.6,61.3,114.5
+2026-12-20,S04,Kolkata,East,Electronics,81.5,60.1,117.3
+2026-12-21,S04,Kolkata,East,Electronics,68.5,51.2,95.1
+2026-12-22,S04,Kolkata,East,Electronics,66.6,50.7,89.2
+2026-12-23,S04,Kolkata,East,Electronics,68.9,50.0,90.5
+2026-12-24,S04,Kolkata,East,Electronics,67.8,47.7,92.0
+2026-12-25,S04,Kolkata,East,Electronics,67.5,46.8,93.7
+2026-12-26,S04,Kolkata,East,Electronics,80.1,55.8,106.4
+2026-11-29,S04,Kolkata,East,Ethnic Wear,460.1,308.5,549.3
+2026-11-30,S04,Kolkata,East,Ethnic Wear,402.5,266.6,495.1
+2026-12-01,S04,Kolkata,East,Ethnic Wear,413.1,285.1,500.2
+2026-12-02,S04,Kolkata,East,Ethnic Wear,451.4,312.4,508.0
+2026-12-03,S04,Kolkata,East,Ethnic Wear,463.3,299.4,509.2
+2026-12-04,S04,Kolkata,East,Ethnic Wear,468.1,320.7,514.9
+2026-12-05,S04,Kolkata,East,Ethnic Wear,477.0,307.2,564.3
+2026-12-06,S04,Kolkata,East,Ethnic Wear,479.1,308.1,585.1
+2026-12-07,S04,Kolkata,East,Ethnic Wear,412.8,259.6,515.4
+2026-12-08,S04,Kolkata,East,Ethnic Wear,390.2,249.2,462.9
+2026-12-09,S04,Kolkata,East,Ethnic Wear,405.3,257.6,501.8
+2026-12-10,S04,Kolkata,East,Ethnic Wear,395.8,280.7,474.0
+2026-12-11,S04,Kolkata,East,Ethnic Wear,377.0,275.7,464.0
+2026-12-12,S04,Kolkata,East,Ethnic Wear,373.4,294.8,490.3
+2026-12-13,S04,Kolkata,East,Ethnic Wear,374.7,281.5,473.8
+2026-12-14,S04,Kolkata,East,Ethnic Wear,308.7,223.7,391.0
+2026-12-15,S04,Kolkata,East,Ethnic Wear,297.3,196.2,337.5
+2026-12-16,S04,Kolkata,East,Ethnic Wear,283.7,189.6,340.8
+2026-12-17,S04,Kolkata,East,Ethnic Wear,209.2,166.2,291.1
+2026-12-18,S04,Kolkata,East,Ethnic Wear,212.1,169.7,279.7
+2026-12-19,S04,Kolkata,East,Ethnic Wear,224.7,182.0,355.7
+2026-12-20,S04,Kolkata,East,Ethnic Wear,222.1,171.6,332.3
+2026-12-21,S04,Kolkata,East,Ethnic Wear,187.6,149.7,283.1
+2026-12-22,S04,Kolkata,East,Ethnic Wear,182.6,139.9,249.3
+2026-12-23,S04,Kolkata,East,Ethnic Wear,187.1,136.1,245.1
+2026-12-24,S04,Kolkata,East,Ethnic Wear,190.8,139.4,272.4
+2026-12-25,S04,Kolkata,East,Ethnic Wear,200.9,160.0,285.5
+2026-12-26,S04,Kolkata,East,Ethnic Wear,224.0,180.4,308.2
+2026-11-29,S04,Kolkata,East,Grocery Staples,1158.9,881.9,1527.8
+2026-11-30,S04,Kolkata,East,Grocery Staples,1097.2,839.7,1288.7
+2026-12-01,S04,Kolkata,East,Grocery Staples,1186.5,753.0,1314.8
+2026-12-02,S04,Kolkata,East,Grocery Staples,1231.3,858.0,1443.2
+2026-12-03,S04,Kolkata,East,Grocery Staples,1201.9,838.5,1407.9
+2026-12-04,S04,Kolkata,East,Grocery Staples,1219.4,862.0,1458.5
+2026-12-05,S04,Kolkata,East,Grocery Staples,1196.9,921.6,1490.0
+2026-12-06,S04,Kolkata,East,Grocery Staples,1357.9,964.0,1558.5
+2026-12-07,S04,Kolkata,East,Grocery Staples,1177.1,893.0,1356.9
+2026-12-08,S04,Kolkata,East,Grocery Staples,1071.2,834.0,1328.7
+2026-12-09,S04,Kolkata,East,Grocery Staples,1101.2,810.1,1344.1
+2026-12-10,S04,Kolkata,East,Grocery Staples,1036.9,764.0,1283.2
+2026-12-11,S04,Kolkata,East,Grocery Staples,990.9,734.1,1321.6
+2026-12-12,S04,Kolkata,East,Grocery Staples,999.5,757.8,1353.8
+2026-12-13,S04,Kolkata,East,Grocery Staples,1040.8,764.0,1399.2
+2026-12-14,S04,Kolkata,East,Grocery Staples,938.9,681.1,1229.8
+2026-12-15,S04,Kolkata,East,Grocery Staples,916.1,657.7,1142.2
+2026-12-16,S04,Kolkata,East,Grocery Staples,1009.3,703.8,1272.0
+2026-12-17,S04,Kolkata,East,Grocery Staples,911.0,670.4,1173.9
+2026-12-18,S04,Kolkata,East,Grocery Staples,911.5,699.8,1177.4
+2026-12-19,S04,Kolkata,East,Grocery Staples,929.2,773.3,1225.4
+2026-12-20,S04,Kolkata,East,Grocery Staples,958.7,751.8,1227.0
+2026-12-21,S04,Kolkata,East,Grocery Staples,843.0,667.6,1115.2
+2026-12-22,S04,Kolkata,East,Grocery Staples,855.3,680.8,1123.0
+2026-12-23,S04,Kolkata,East,Grocery Staples,849.9,693.3,1183.1
+2026-12-24,S04,Kolkata,East,Grocery Staples,833.3,656.8,1181.8
+2026-12-25,S04,Kolkata,East,Grocery Staples,858.7,659.1,1181.3
+2026-12-26,S04,Kolkata,East,Grocery Staples,929.9,703.5,1273.1
+2026-11-29,S04,Kolkata,East,Home Decor,133.5,103.2,180.7
+2026-11-30,S04,Kolkata,East,Home Decor,119.4,89.6,145.6
+2026-12-01,S04,Kolkata,East,Home Decor,128.9,91.4,159.7
+2026-12-02,S04,Kolkata,East,Home Decor,139.9,104.5,179.0
+2026-12-03,S04,Kolkata,East,Home Decor,148.0,96.5,194.2
+2026-12-04,S04,Kolkata,East,Home Decor,136.9,91.3,190.6
+2026-12-05,S04,Kolkata,East,Home Decor,143.7,101.2,194.5
+2026-12-06,S04,Kolkata,East,Home Decor,157.9,102.2,209.1
+2026-12-07,S04,Kolkata,East,Home Decor,134.6,89.8,162.5
+2026-12-08,S04,Kolkata,East,Home Decor,127.1,90.2,157.5
+2026-12-09,S04,Kolkata,East,Home Decor,136.3,94.7,158.4
+2026-12-10,S04,Kolkata,East,Home Decor,131.6,89.4,166.1
+2026-12-11,S04,Kolkata,East,Home Decor,125.4,92.5,157.3
+2026-12-12,S04,Kolkata,East,Home Decor,130.1,97.7,170.1
+2026-12-13,S04,Kolkata,East,Home Decor,137.1,96.4,177.4
+2026-12-14,S04,Kolkata,East,Home Decor,118.6,77.8,135.9
+2026-12-15,S04,Kolkata,East,Home Decor,107.9,72.8,123.3
+2026-12-16,S04,Kolkata,East,Home Decor,110.3,82.0,135.9
+2026-12-17,S04,Kolkata,East,Home Decor,91.3,79.7,112.7
+2026-12-18,S04,Kolkata,East,Home Decor,86.3,73.8,111.1
+2026-12-19,S04,Kolkata,East,Home Decor,93.9,75.7,118.0
+2026-12-20,S04,Kolkata,East,Home Decor,95.6,85.9,130.8
+2026-12-21,S04,Kolkata,East,Home Decor,80.3,65.0,104.0
+2026-12-22,S04,Kolkata,East,Home Decor,79.1,59.6,100.9
+2026-12-23,S04,Kolkata,East,Home Decor,86.9,66.9,105.7
+2026-12-24,S04,Kolkata,East,Home Decor,94.5,63.1,111.7
+2026-12-25,S04,Kolkata,East,Home Decor,103.5,72.7,116.3
+2026-12-26,S04,Kolkata,East,Home Decor,102.7,77.6,119.4
+2026-11-29,S04,Kolkata,East,Jewellery,90.5,59.0,112.6
+2026-11-30,S04,Kolkata,East,Jewellery,79.2,57.0,101.5
+2026-12-01,S04,Kolkata,East,Jewellery,85.8,60.6,110.9
+2026-12-02,S04,Kolkata,East,Jewellery,102.9,63.8,135.8
+2026-12-03,S04,Kolkata,East,Jewellery,104.3,66.3,133.2
+2026-12-04,S04,Kolkata,East,Jewellery,106.3,63.0,130.9
+2026-12-05,S04,Kolkata,East,Jewellery,100.3,59.3,130.7
+2026-12-06,S04,Kolkata,East,Jewellery,92.8,59.6,117.8
+2026-12-07,S04,Kolkata,East,Jewellery,78.3,55.5,99.5
+2026-12-08,S04,Kolkata,East,Jewellery,76.6,51.0,102.2
+2026-12-09,S04,Kolkata,East,Jewellery,84.6,59.9,108.4
+2026-12-10,S04,Kolkata,East,Jewellery,82.8,51.4,102.9
+2026-12-11,S04,Kolkata,East,Jewellery,77.8,51.3,99.7
+2026-12-12,S04,Kolkata,East,Jewellery,73.1,46.6,93.0
+2026-12-13,S04,Kolkata,East,Jewellery,72.2,47.7,92.1
+2026-12-14,S04,Kolkata,East,Jewellery,59.9,43.1,79.9
+2026-12-15,S04,Kolkata,East,Jewellery,55.1,38.6,70.5
+2026-12-16,S04,Kolkata,East,Jewellery,53.6,39.9,66.2
+2026-12-17,S04,Kolkata,East,Jewellery,36.9,28.0,50.7
+2026-12-18,S04,Kolkata,East,Jewellery,36.3,27.2,49.2
+2026-12-19,S04,Kolkata,East,Jewellery,37.8,28.8,50.8
+2026-12-20,S04,Kolkata,East,Jewellery,39.0,28.5,49.1
+2026-12-21,S04,Kolkata,East,Jewellery,33.9,24.7,42.6
+2026-12-22,S04,Kolkata,East,Jewellery,30.6,25.4,41.5
+2026-12-23,S04,Kolkata,East,Jewellery,33.8,24.9,44.9
+2026-12-24,S04,Kolkata,East,Jewellery,32.7,24.0,41.9
+2026-12-25,S04,Kolkata,East,Jewellery,31.6,24.4,40.8
+2026-12-26,S04,Kolkata,East,Jewellery,35.3,25.0,46.1
+2026-11-29,S04,Kolkata,East,Sweets & Snacks,477.3,360.8,614.6
+2026-11-30,S04,Kolkata,East,Sweets & Snacks,423.3,331.0,579.2
+2026-12-01,S04,Kolkata,East,Sweets & Snacks,443.8,325.2,571.3
+2026-12-02,S04,Kolkata,East,Sweets & Snacks,470.0,331.8,575.2
+2026-12-03,S04,Kolkata,East,Sweets & Snacks,458.3,346.2,567.4
+2026-12-04,S04,Kolkata,East,Sweets & Snacks,456.6,350.2,564.4
+2026-12-05,S04,Kolkata,East,Sweets & Snacks,484.6,367.9,623.7
+2026-12-06,S04,Kolkata,East,Sweets & Snacks,492.4,368.1,592.6
+2026-12-07,S04,Kolkata,East,Sweets & Snacks,434.4,333.4,527.8
+2026-12-08,S04,Kolkata,East,Sweets & Snacks,434.3,326.4,528.7
+2026-12-09,S04,Kolkata,East,Sweets & Snacks,453.4,351.4,566.2
+2026-12-10,S04,Kolkata,East,Sweets & Snacks,437.0,338.7,547.4
+2026-12-11,S04,Kolkata,East,Sweets & Snacks,433.4,325.1,530.9
+2026-12-12,S04,Kolkata,East,Sweets & Snacks,441.5,344.2,555.6
+2026-12-13,S04,Kolkata,East,Sweets & Snacks,436.1,336.3,537.6
+2026-12-14,S04,Kolkata,East,Sweets & Snacks,379.7,290.9,495.6
+2026-12-15,S04,Kolkata,East,Sweets & Snacks,385.8,287.7,500.9
+2026-12-16,S04,Kolkata,East,Sweets & Snacks,394.6,293.0,469.2
+2026-12-17,S04,Kolkata,East,Sweets & Snacks,379.8,269.0,484.8
+2026-12-18,S04,Kolkata,East,Sweets & Snacks,400.3,297.3,485.3
+2026-12-19,S04,Kolkata,East,Sweets & Snacks,441.4,363.9,560.4
+2026-12-20,S04,Kolkata,East,Sweets & Snacks,440.8,345.3,528.0
+2026-12-21,S04,Kolkata,East,Sweets & Snacks,407.6,319.8,477.2
+2026-12-22,S04,Kolkata,East,Sweets & Snacks,451.9,337.1,549.6
+2026-12-23,S04,Kolkata,East,Sweets & Snacks,466.9,357.4,608.0
+2026-12-24,S04,Kolkata,East,Sweets & Snacks,499.0,373.3,631.3
+2026-12-25,S04,Kolkata,East,Sweets & Snacks,501.2,355.9,633.8
+2026-12-26,S04,Kolkata,East,Sweets & Snacks,458.9,364.1,534.4
+2026-11-29,S07,Lucknow,North,Beverages,310.2,241.2,395.5
+2026-11-30,S07,Lucknow,North,Beverages,268.9,198.3,334.4
+2026-12-01,S07,Lucknow,North,Beverages,288.5,219.9,357.3
+2026-12-02,S07,Lucknow,North,Beverages,301.1,215.9,359.0
+2026-12-03,S07,Lucknow,North,Beverages,292.4,222.4,353.2
+2026-12-04,S07,Lucknow,North,Beverages,292.3,219.0,353.9
+2026-12-05,S07,Lucknow,North,Beverages,328.4,239.9,403.5
+2026-12-06,S07,Lucknow,North,Beverages,334.8,241.3,420.0
+2026-12-07,S07,Lucknow,North,Beverages,281.2,207.8,353.3
+2026-12-08,S07,Lucknow,North,Beverages,277.6,216.9,355.7
+2026-12-09,S07,Lucknow,North,Beverages,296.0,216.3,377.2
+2026-12-10,S07,Lucknow,North,Beverages,304.2,230.8,409.6
+2026-12-11,S07,Lucknow,North,Beverages,291.0,221.8,380.7
+2026-12-12,S07,Lucknow,North,Beverages,322.1,249.4,416.0
+2026-12-13,S07,Lucknow,North,Beverages,312.3,225.5,383.2
+2026-12-14,S07,Lucknow,North,Beverages,258.7,191.6,326.8
+2026-12-15,S07,Lucknow,North,Beverages,267.6,176.4,315.7
+2026-12-16,S07,Lucknow,North,Beverages,274.6,193.4,329.0
+2026-12-17,S07,Lucknow,North,Beverages,274.8,180.8,314.3
+2026-12-18,S07,Lucknow,North,Beverages,260.6,172.1,298.1
+2026-12-19,S07,Lucknow,North,Beverages,299.3,214.3,354.1
+2026-12-20,S07,Lucknow,North,Beverages,319.3,231.3,388.7
+2026-12-21,S07,Lucknow,North,Beverages,288.4,211.5,342.5
+2026-12-22,S07,Lucknow,North,Beverages,275.9,199.7,327.1
+2026-12-23,S07,Lucknow,North,Beverages,305.0,221.9,358.3
+2026-12-24,S07,Lucknow,North,Beverages,310.3,220.3,358.4
+2026-12-25,S07,Lucknow,North,Beverages,331.7,226.9,391.3
+2026-12-26,S07,Lucknow,North,Beverages,335.3,248.9,379.8
+2026-11-29,S07,Lucknow,North,Dry Fruits & Gifting,155.7,118.3,190.8
+2026-11-30,S07,Lucknow,North,Dry Fruits & Gifting,142.8,105.0,169.4
+2026-12-01,S07,Lucknow,North,Dry Fruits & Gifting,150.9,120.7,182.0
+2026-12-02,S07,Lucknow,North,Dry Fruits & Gifting,179.0,121.7,207.4
+2026-12-03,S07,Lucknow,North,Dry Fruits & Gifting,173.6,129.4,204.2
+2026-12-04,S07,Lucknow,North,Dry Fruits & Gifting,174.7,141.8,209.1
+2026-12-05,S07,Lucknow,North,Dry Fruits & Gifting,184.0,146.5,227.3
+2026-12-06,S07,Lucknow,North,Dry Fruits & Gifting,180.1,147.5,223.0
+2026-12-07,S07,Lucknow,North,Dry Fruits & Gifting,167.0,133.5,199.0
+2026-12-08,S07,Lucknow,North,Dry Fruits & Gifting,154.9,128.0,189.1
+2026-12-09,S07,Lucknow,North,Dry Fruits & Gifting,165.8,134.5,200.8
+2026-12-10,S07,Lucknow,North,Dry Fruits & Gifting,155.6,121.1,185.7
+2026-12-11,S07,Lucknow,North,Dry Fruits & Gifting,150.9,112.6,181.5
+2026-12-12,S07,Lucknow,North,Dry Fruits & Gifting,151.9,106.6,184.7
+2026-12-13,S07,Lucknow,North,Dry Fruits & Gifting,140.4,105.7,175.9
+2026-12-14,S07,Lucknow,North,Dry Fruits & Gifting,133.9,106.7,158.8
+2026-12-15,S07,Lucknow,North,Dry Fruits & Gifting,124.3,106.7,159.1
+2026-12-16,S07,Lucknow,North,Dry Fruits & Gifting,140.1,110.1,174.9
+2026-12-17,S07,Lucknow,North,Dry Fruits & Gifting,128.5,103.7,157.7
+2026-12-18,S07,Lucknow,North,Dry Fruits & Gifting,123.2,93.6,147.7
+2026-12-19,S07,Lucknow,North,Dry Fruits & Gifting,114.1,91.5,156.3
+2026-12-20,S07,Lucknow,North,Dry Fruits & Gifting,133.7,87.1,170.1
+2026-12-21,S07,Lucknow,North,Dry Fruits & Gifting,117.2,90.4,145.1
+2026-12-22,S07,Lucknow,North,Dry Fruits & Gifting,125.8,90.9,146.3
+2026-12-23,S07,Lucknow,North,Dry Fruits & Gifting,120.8,94.6,149.2
+2026-12-24,S07,Lucknow,North,Dry Fruits & Gifting,116.5,91.6,143.9
+2026-12-25,S07,Lucknow,North,Dry Fruits & Gifting,149.0,97.6,185.5
+2026-12-26,S07,Lucknow,North,Dry Fruits & Gifting,144.8,116.6,177.8
+2026-11-29,S07,Lucknow,North,Electronics,56.2,39.3,72.7
+2026-11-30,S07,Lucknow,North,Electronics,45.6,28.7,58.0
+2026-12-01,S07,Lucknow,North,Electronics,50.0,36.7,69.4
+2026-12-02,S07,Lucknow,North,Electronics,53.6,36.9,70.4
+2026-12-03,S07,Lucknow,North,Electronics,53.0,37.4,69.2
+2026-12-04,S07,Lucknow,North,Electronics,54.0,39.1,61.8
+2026-12-05,S07,Lucknow,North,Electronics,57.4,41.0,71.9
+2026-12-06,S07,Lucknow,North,Electronics,58.0,41.1,72.6
+2026-12-07,S07,Lucknow,North,Electronics,47.6,38.2,60.2
+2026-12-08,S07,Lucknow,North,Electronics,44.8,35.5,57.0
+2026-12-09,S07,Lucknow,North,Electronics,46.0,34.2,61.1
+2026-12-10,S07,Lucknow,North,Electronics,45.0,33.4,60.5
+2026-12-11,S07,Lucknow,North,Electronics,43.9,33.9,57.3
+2026-12-12,S07,Lucknow,North,Electronics,48.8,36.9,59.6
+2026-12-13,S07,Lucknow,North,Electronics,49.6,32.6,61.9
+2026-12-14,S07,Lucknow,North,Electronics,40.7,27.1,52.5
+2026-12-15,S07,Lucknow,North,Electronics,40.3,30.0,54.2
+2026-12-16,S07,Lucknow,North,Electronics,40.7,27.4,55.5
+2026-12-17,S07,Lucknow,North,Electronics,36.1,26.2,49.3
+2026-12-18,S07,Lucknow,North,Electronics,35.6,25.3,49.4
+2026-12-19,S07,Lucknow,North,Electronics,41.9,31.1,53.3
+2026-12-20,S07,Lucknow,North,Electronics,41.2,28.2,52.9
+2026-12-21,S07,Lucknow,North,Electronics,32.5,23.7,44.8
+2026-12-22,S07,Lucknow,North,Electronics,32.5,23.7,43.7
+2026-12-23,S07,Lucknow,North,Electronics,34.9,25.0,49.1
+2026-12-24,S07,Lucknow,North,Electronics,35.8,22.1,49.8
+2026-12-25,S07,Lucknow,North,Electronics,35.4,23.5,45.9
+2026-12-26,S07,Lucknow,North,Electronics,43.3,28.4,55.8
+2026-11-29,S07,Lucknow,North,Ethnic Wear,218.8,162.3,267.2
+2026-11-30,S07,Lucknow,North,Ethnic Wear,184.5,133.3,232.0
+2026-12-01,S07,Lucknow,North,Ethnic Wear,194.3,140.8,241.5
+2026-12-02,S07,Lucknow,North,Ethnic Wear,223.9,154.2,271.4
+2026-12-03,S07,Lucknow,North,Ethnic Wear,223.9,154.6,262.0
+2026-12-04,S07,Lucknow,North,Ethnic Wear,218.0,167.4,265.8
+2026-12-05,S07,Lucknow,North,Ethnic Wear,239.4,179.9,301.6
+2026-12-06,S07,Lucknow,North,Ethnic Wear,240.8,183.6,320.4
+2026-12-07,S07,Lucknow,North,Ethnic Wear,203.0,156.7,244.7
+2026-12-08,S07,Lucknow,North,Ethnic Wear,190.8,142.1,242.0
+2026-12-09,S07,Lucknow,North,Ethnic Wear,199.2,140.2,254.0
+2026-12-10,S07,Lucknow,North,Ethnic Wear,197.9,140.2,229.3
+2026-12-11,S07,Lucknow,North,Ethnic Wear,188.7,131.3,216.0
+2026-12-12,S07,Lucknow,North,Ethnic Wear,185.2,134.8,225.3
+2026-12-13,S07,Lucknow,North,Ethnic Wear,177.7,141.6,231.7
+2026-12-14,S07,Lucknow,North,Ethnic Wear,139.7,96.9,177.4
+2026-12-15,S07,Lucknow,North,Ethnic Wear,129.0,100.2,164.0
+2026-12-16,S07,Lucknow,North,Ethnic Wear,124.2,100.7,159.0
+2026-12-17,S07,Lucknow,North,Ethnic Wear,91.4,72.3,129.6
+2026-12-18,S07,Lucknow,North,Ethnic Wear,91.2,62.8,115.6
+2026-12-19,S07,Lucknow,North,Ethnic Wear,98.6,76.1,136.3
+2026-12-20,S07,Lucknow,North,Ethnic Wear,97.4,73.4,135.0
+2026-12-21,S07,Lucknow,North,Ethnic Wear,85.4,64.5,106.8
+2026-12-22,S07,Lucknow,North,Ethnic Wear,77.6,55.1,100.2
+2026-12-23,S07,Lucknow,North,Ethnic Wear,78.1,55.0,98.6
+2026-12-24,S07,Lucknow,North,Ethnic Wear,77.8,49.6,95.6
+2026-12-25,S07,Lucknow,North,Ethnic Wear,79.6,55.3,102.9
+2026-12-26,S07,Lucknow,North,Ethnic Wear,93.3,69.1,120.5
+2026-11-29,S07,Lucknow,North,Grocery Staples,760.5,575.0,1003.1
+2026-11-30,S07,Lucknow,North,Grocery Staples,682.2,544.5,899.2
+2026-12-01,S07,Lucknow,North,Grocery Staples,755.0,599.7,968.0
+2026-12-02,S07,Lucknow,North,Grocery Staples,802.4,607.8,985.1
+2026-12-03,S07,Lucknow,North,Grocery Staples,795.0,576.1,997.8
+2026-12-04,S07,Lucknow,North,Grocery Staples,816.1,589.1,1029.6
+2026-12-05,S07,Lucknow,North,Grocery Staples,832.6,604.4,1046.3
+2026-12-06,S07,Lucknow,North,Grocery Staples,820.4,645.9,1037.0
+2026-12-07,S07,Lucknow,North,Grocery Staples,750.8,574.3,909.2
+2026-12-08,S07,Lucknow,North,Grocery Staples,735.0,565.6,920.6
+2026-12-09,S07,Lucknow,North,Grocery Staples,732.1,587.4,947.0
+2026-12-10,S07,Lucknow,North,Grocery Staples,688.1,528.9,932.7
+2026-12-11,S07,Lucknow,North,Grocery Staples,667.2,546.6,921.9
+2026-12-12,S07,Lucknow,North,Grocery Staples,718.4,583.8,946.5
+2026-12-13,S07,Lucknow,North,Grocery Staples,732.7,541.5,943.8
+2026-12-14,S07,Lucknow,North,Grocery Staples,655.4,481.6,820.5
+2026-12-15,S07,Lucknow,North,Grocery Staples,635.4,454.4,822.2
+2026-12-16,S07,Lucknow,North,Grocery Staples,663.5,458.9,841.9
+2026-12-17,S07,Lucknow,North,Grocery Staples,613.1,457.4,801.2
+2026-12-18,S07,Lucknow,North,Grocery Staples,614.1,486.2,801.3
+2026-12-19,S07,Lucknow,North,Grocery Staples,643.4,526.3,855.2
+2026-12-20,S07,Lucknow,North,Grocery Staples,611.3,490.3,823.7
+2026-12-21,S07,Lucknow,North,Grocery Staples,576.0,461.1,745.0
+2026-12-22,S07,Lucknow,North,Grocery Staples,569.1,428.1,748.8
+2026-12-23,S07,Lucknow,North,Grocery Staples,571.0,437.8,766.7
+2026-12-24,S07,Lucknow,North,Grocery Staples,591.5,432.7,774.9
+2026-12-25,S07,Lucknow,North,Grocery Staples,576.1,441.3,799.0
+2026-12-26,S07,Lucknow,North,Grocery Staples,612.1,494.7,820.5
+2026-11-29,S07,Lucknow,North,Home Decor,75.6,47.4,90.7
+2026-11-30,S07,Lucknow,North,Home Decor,65.1,48.6,84.1
+2026-12-01,S07,Lucknow,North,Home Decor,71.1,51.3,96.5
+2026-12-02,S07,Lucknow,North,Home Decor,70.5,48.8,88.6
+2026-12-03,S07,Lucknow,North,Home Decor,70.3,49.7,87.8
+2026-12-04,S07,Lucknow,North,Home Decor,74.9,54.0,94.4
+2026-12-05,S07,Lucknow,North,Home Decor,74.8,57.0,95.1
+2026-12-06,S07,Lucknow,North,Home Decor,75.0,58.6,101.2
+2026-12-07,S07,Lucknow,North,Home Decor,61.4,49.7,80.6
+2026-12-08,S07,Lucknow,North,Home Decor,61.5,51.4,85.0
+2026-12-09,S07,Lucknow,North,Home Decor,66.3,52.5,89.5
+2026-12-10,S07,Lucknow,North,Home Decor,64.8,51.8,85.8
+2026-12-11,S07,Lucknow,North,Home Decor,66.7,48.8,94.5
+2026-12-12,S07,Lucknow,North,Home Decor,67.5,54.4,89.9
+2026-12-13,S07,Lucknow,North,Home Decor,67.4,52.6,96.3
+2026-12-14,S07,Lucknow,North,Home Decor,53.1,41.0,66.9
+2026-12-15,S07,Lucknow,North,Home Decor,52.6,39.3,66.0
+2026-12-16,S07,Lucknow,North,Home Decor,54.7,40.4,70.7
+2026-12-17,S07,Lucknow,North,Home Decor,50.4,34.2,60.8
+2026-12-18,S07,Lucknow,North,Home Decor,47.7,34.7,62.7
+2026-12-19,S07,Lucknow,North,Home Decor,49.0,37.9,60.6
+2026-12-20,S07,Lucknow,North,Home Decor,52.6,41.7,65.3
+2026-12-21,S07,Lucknow,North,Home Decor,45.8,33.0,58.3
+2026-12-22,S07,Lucknow,North,Home Decor,42.9,32.0,55.9
+2026-12-23,S07,Lucknow,North,Home Decor,43.6,33.8,56.5
+2026-12-24,S07,Lucknow,North,Home Decor,42.3,30.6,56.9
+2026-12-25,S07,Lucknow,North,Home Decor,42.4,28.4,58.0
+2026-12-26,S07,Lucknow,North,Home Decor,48.5,36.6,61.1
+2026-11-29,S07,Lucknow,North,Jewellery,67.3,42.7,87.3
+2026-11-30,S07,Lucknow,North,Jewellery,58.0,40.1,80.2
+2026-12-01,S07,Lucknow,North,Jewellery,56.9,45.6,79.9
+2026-12-02,S07,Lucknow,North,Jewellery,67.5,46.9,91.5
+2026-12-03,S07,Lucknow,North,Jewellery,67.8,47.2,93.2
+2026-12-04,S07,Lucknow,North,Jewellery,67.4,51.7,93.6
+2026-12-05,S07,Lucknow,North,Jewellery,68.6,47.0,92.3
+2026-12-06,S07,Lucknow,North,Jewellery,63.0,45.0,84.6
+2026-12-07,S07,Lucknow,North,Jewellery,52.9,42.0,69.4
+2026-12-08,S07,Lucknow,North,Jewellery,51.4,38.0,67.1
+2026-12-09,S07,Lucknow,North,Jewellery,54.6,37.5,77.9
+2026-12-10,S07,Lucknow,North,Jewellery,55.3,41.0,74.3
+2026-12-11,S07,Lucknow,North,Jewellery,54.7,38.5,72.6
+2026-12-12,S07,Lucknow,North,Jewellery,53.6,38.6,71.3
+2026-12-13,S07,Lucknow,North,Jewellery,49.0,33.6,64.7
+2026-12-14,S07,Lucknow,North,Jewellery,39.3,28.8,49.4
+2026-12-15,S07,Lucknow,North,Jewellery,34.8,27.2,47.0
+2026-12-16,S07,Lucknow,North,Jewellery,34.4,23.7,48.8
+2026-12-17,S07,Lucknow,North,Jewellery,23.6,14.9,36.8
+2026-12-18,S07,Lucknow,North,Jewellery,22.6,14.3,33.8
+2026-12-19,S07,Lucknow,North,Jewellery,23.8,15.1,33.4
+2026-12-20,S07,Lucknow,North,Jewellery,23.7,15.9,34.0
+2026-12-21,S07,Lucknow,North,Jewellery,22.0,15.1,29.4
+2026-12-22,S07,Lucknow,North,Jewellery,21.0,14.7,29.9
+2026-12-23,S07,Lucknow,North,Jewellery,21.6,15.1,28.8
+2026-12-24,S07,Lucknow,North,Jewellery,19.9,12.4,25.9
+2026-12-25,S07,Lucknow,North,Jewellery,20.6,13.6,27.0
+2026-12-26,S07,Lucknow,North,Jewellery,24.0,15.8,32.3
+2026-11-29,S07,Lucknow,North,Sweets & Snacks,316.5,222.2,396.7
+2026-11-30,S07,Lucknow,North,Sweets & Snacks,265.0,194.6,338.6
+2026-12-01,S07,Lucknow,North,Sweets & Snacks,285.8,212.2,365.7
+2026-12-02,S07,Lucknow,North,Sweets & Snacks,319.5,216.8,387.9
+2026-12-03,S07,Lucknow,North,Sweets & Snacks,315.2,225.1,382.8
+2026-12-04,S07,Lucknow,North,Sweets & Snacks,345.5,245.1,433.3
+2026-12-05,S07,Lucknow,North,Sweets & Snacks,362.1,264.0,505.5
+2026-12-06,S07,Lucknow,North,Sweets & Snacks,368.4,260.1,493.8
+2026-12-07,S07,Lucknow,North,Sweets & Snacks,298.6,233.2,391.6
+2026-12-08,S07,Lucknow,North,Sweets & Snacks,272.5,214.6,348.3
+2026-12-09,S07,Lucknow,North,Sweets & Snacks,286.5,217.6,372.7
+2026-12-10,S07,Lucknow,North,Sweets & Snacks,270.8,204.1,351.5
+2026-12-11,S07,Lucknow,North,Sweets & Snacks,263.1,203.0,330.5
+2026-12-12,S07,Lucknow,North,Sweets & Snacks,270.7,180.3,333.3
+2026-12-13,S07,Lucknow,North,Sweets & Snacks,267.9,207.4,359.3
+2026-12-14,S07,Lucknow,North,Sweets & Snacks,241.6,178.8,308.2
+2026-12-15,S07,Lucknow,North,Sweets & Snacks,234.4,169.8,288.0
+2026-12-16,S07,Lucknow,North,Sweets & Snacks,243.3,179.7,307.8
+2026-12-17,S07,Lucknow,North,Sweets & Snacks,220.1,158.1,265.6
+2026-12-18,S07,Lucknow,North,Sweets & Snacks,214.3,158.0,277.3
+2026-12-19,S07,Lucknow,North,Sweets & Snacks,233.2,175.9,283.1
+2026-12-20,S07,Lucknow,North,Sweets & Snacks,225.0,166.3,319.2
+2026-12-21,S07,Lucknow,North,Sweets & Snacks,205.0,151.4,263.3
+2026-12-22,S07,Lucknow,North,Sweets & Snacks,206.4,146.9,255.1
+2026-12-23,S07,Lucknow,North,Sweets & Snacks,221.5,165.6,292.1
+2026-12-24,S07,Lucknow,North,Sweets & Snacks,232.7,164.3,279.3
+2026-12-25,S07,Lucknow,North,Sweets & Snacks,228.5,170.0,327.2
+2026-12-26,S07,Lucknow,North,Sweets & Snacks,206.6,156.9,287.9
+2026-11-29,S02,Mumbai,West,Beverages,516.9,396.6,660.5
+2026-11-30,S02,Mumbai,West,Beverages,420.0,334.9,532.8
+2026-12-01,S02,Mumbai,West,Beverages,443.3,327.2,555.0
+2026-12-02,S02,Mumbai,West,Beverages,459.9,364.7,605.8
+2026-12-03,S02,Mumbai,West,Beverages,465.0,364.3,596.3
+2026-12-04,S02,Mumbai,West,Beverages,495.7,373.1,635.3
+2026-12-05,S02,Mumbai,West,Beverages,500.9,379.7,621.9
+2026-12-06,S02,Mumbai,West,Beverages,517.8,388.1,636.7
+2026-12-07,S02,Mumbai,West,Beverages,447.0,359.2,544.3
+2026-12-08,S02,Mumbai,West,Beverages,426.4,339.5,535.9
+2026-12-09,S02,Mumbai,West,Beverages,441.1,359.8,548.7
+2026-12-10,S02,Mumbai,West,Beverages,443.1,352.2,554.0
+2026-12-11,S02,Mumbai,West,Beverages,443.1,349.8,567.4
+2026-12-12,S02,Mumbai,West,Beverages,461.0,377.2,600.5
+2026-12-13,S02,Mumbai,West,Beverages,466.3,386.2,620.1
+2026-12-14,S02,Mumbai,West,Beverages,402.1,333.5,523.8
+2026-12-15,S02,Mumbai,West,Beverages,425.4,337.3,555.6
+2026-12-16,S02,Mumbai,West,Beverages,429.1,355.9,560.3
+2026-12-17,S02,Mumbai,West,Beverages,434.3,326.5,542.0
+2026-12-18,S02,Mumbai,West,Beverages,424.1,319.8,553.1
+2026-12-19,S02,Mumbai,West,Beverages,475.7,368.3,598.8
+2026-12-20,S02,Mumbai,West,Beverages,481.9,350.7,605.5
+2026-12-21,S02,Mumbai,West,Beverages,429.8,317.9,526.7
+2026-12-22,S02,Mumbai,West,Beverages,422.6,303.3,522.9
+2026-12-23,S02,Mumbai,West,Beverages,501.4,377.5,588.5
+2026-12-24,S02,Mumbai,West,Beverages,516.0,373.4,631.3
+2026-12-25,S02,Mumbai,West,Beverages,539.6,376.7,627.7
+2026-12-26,S02,Mumbai,West,Beverages,559.6,413.6,642.9
+2026-11-29,S02,Mumbai,West,Dry Fruits & Gifting,226.0,152.5,283.5
+2026-11-30,S02,Mumbai,West,Dry Fruits & Gifting,197.3,138.0,243.6
+2026-12-01,S02,Mumbai,West,Dry Fruits & Gifting,204.2,149.3,263.9
+2026-12-02,S02,Mumbai,West,Dry Fruits & Gifting,230.7,165.3,298.7
+2026-12-03,S02,Mumbai,West,Dry Fruits & Gifting,236.7,170.3,297.3
+2026-12-04,S02,Mumbai,West,Dry Fruits & Gifting,238.0,179.9,307.8
+2026-12-05,S02,Mumbai,West,Dry Fruits & Gifting,247.9,181.4,331.3
+2026-12-06,S02,Mumbai,West,Dry Fruits & Gifting,250.5,181.9,323.9
+2026-12-07,S02,Mumbai,West,Dry Fruits & Gifting,225.6,165.3,293.7
+2026-12-08,S02,Mumbai,West,Dry Fruits & Gifting,210.7,159.5,254.3
+2026-12-09,S02,Mumbai,West,Dry Fruits & Gifting,219.7,156.5,276.5
+2026-12-10,S02,Mumbai,West,Dry Fruits & Gifting,220.8,171.0,304.8
+2026-12-11,S02,Mumbai,West,Dry Fruits & Gifting,225.3,172.3,304.4
+2026-12-12,S02,Mumbai,West,Dry Fruits & Gifting,240.1,177.7,309.1
+2026-12-13,S02,Mumbai,West,Dry Fruits & Gifting,232.6,165.0,300.0
+2026-12-14,S02,Mumbai,West,Dry Fruits & Gifting,195.5,143.7,265.7
+2026-12-15,S02,Mumbai,West,Dry Fruits & Gifting,187.7,139.2,242.6
+2026-12-16,S02,Mumbai,West,Dry Fruits & Gifting,177.6,136.2,242.7
+2026-12-17,S02,Mumbai,West,Dry Fruits & Gifting,164.8,136.2,233.3
+2026-12-18,S02,Mumbai,West,Dry Fruits & Gifting,176.9,135.1,237.2
+2026-12-19,S02,Mumbai,West,Dry Fruits & Gifting,208.9,146.2,281.5
+2026-12-20,S02,Mumbai,West,Dry Fruits & Gifting,208.4,152.1,277.6
+2026-12-21,S02,Mumbai,West,Dry Fruits & Gifting,171.3,125.6,240.5
+2026-12-22,S02,Mumbai,West,Dry Fruits & Gifting,181.7,134.7,240.4
+2026-12-23,S02,Mumbai,West,Dry Fruits & Gifting,209.3,153.3,288.7
+2026-12-24,S02,Mumbai,West,Dry Fruits & Gifting,235.9,168.8,315.0
+2026-12-25,S02,Mumbai,West,Dry Fruits & Gifting,240.5,168.6,334.9
+2026-12-26,S02,Mumbai,West,Dry Fruits & Gifting,247.9,180.4,314.4
+2026-11-29,S02,Mumbai,West,Electronics,92.8,64.4,136.9
+2026-11-30,S02,Mumbai,West,Electronics,88.9,67.0,133.7
+2026-12-01,S02,Mumbai,West,Electronics,93.8,73.9,134.3
+2026-12-02,S02,Mumbai,West,Electronics,94.0,71.5,127.9
+2026-12-03,S02,Mumbai,West,Electronics,96.6,73.9,121.2
+2026-12-04,S02,Mumbai,West,Electronics,101.3,82.5,128.0
+2026-12-05,S02,Mumbai,West,Electronics,99.7,82.7,127.1
+2026-12-06,S02,Mumbai,West,Electronics,100.9,82.1,123.1
+2026-12-07,S02,Mumbai,West,Electronics,86.1,69.4,102.9
+2026-12-08,S02,Mumbai,West,Electronics,80.6,65.7,98.7
+2026-12-09,S02,Mumbai,West,Electronics,82.2,62.0,104.1
+2026-12-10,S02,Mumbai,West,Electronics,80.6,62.1,101.0
+2026-12-11,S02,Mumbai,West,Electronics,79.7,58.5,102.0
+2026-12-12,S02,Mumbai,West,Electronics,86.2,61.7,114.8
+2026-12-13,S02,Mumbai,West,Electronics,88.5,61.5,107.8
+2026-12-14,S02,Mumbai,West,Electronics,72.7,52.2,88.1
+2026-12-15,S02,Mumbai,West,Electronics,69.9,50.0,88.9
+2026-12-16,S02,Mumbai,West,Electronics,70.1,53.3,86.6
+2026-12-17,S02,Mumbai,West,Electronics,63.2,46.9,79.4
+2026-12-18,S02,Mumbai,West,Electronics,62.8,45.9,76.4
+2026-12-19,S02,Mumbai,West,Electronics,67.3,49.1,83.6
+2026-12-20,S02,Mumbai,West,Electronics,65.8,48.8,83.1
+2026-12-21,S02,Mumbai,West,Electronics,56.4,43.7,71.3
+2026-12-22,S02,Mumbai,West,Electronics,55.8,43.4,70.4
+2026-12-23,S02,Mumbai,West,Electronics,59.2,48.2,76.0
+2026-12-24,S02,Mumbai,West,Electronics,61.6,48.3,80.2
+2026-12-25,S02,Mumbai,West,Electronics,60.2,44.6,77.5
+2026-12-26,S02,Mumbai,West,Electronics,68.3,55.6,86.6
+2026-11-29,S02,Mumbai,West,Ethnic Wear,436.2,286.8,558.2
+2026-11-30,S02,Mumbai,West,Ethnic Wear,355.9,232.7,433.4
+2026-12-01,S02,Mumbai,West,Ethnic Wear,381.8,243.8,465.9
+2026-12-02,S02,Mumbai,West,Ethnic Wear,421.9,259.8,515.8
+2026-12-03,S02,Mumbai,West,Ethnic Wear,435.8,277.2,521.6
+2026-12-04,S02,Mumbai,West,Ethnic Wear,431.6,297.2,514.1
+2026-12-05,S02,Mumbai,West,Ethnic Wear,436.2,332.3,589.1
+2026-12-06,S02,Mumbai,West,Ethnic Wear,426.6,327.6,598.8
+2026-12-07,S02,Mumbai,West,Ethnic Wear,388.4,274.7,467.6
+2026-12-08,S02,Mumbai,West,Ethnic Wear,380.0,262.8,488.0
+2026-12-09,S02,Mumbai,West,Ethnic Wear,380.9,257.8,489.6
+2026-12-10,S02,Mumbai,West,Ethnic Wear,390.2,257.4,481.9
+2026-12-11,S02,Mumbai,West,Ethnic Wear,378.5,255.5,454.3
+2026-12-12,S02,Mumbai,West,Ethnic Wear,377.1,258.1,481.4
+2026-12-13,S02,Mumbai,West,Ethnic Wear,359.8,245.0,456.7
+2026-12-14,S02,Mumbai,West,Ethnic Wear,277.5,203.5,376.8
+2026-12-15,S02,Mumbai,West,Ethnic Wear,267.6,188.7,338.9
+2026-12-16,S02,Mumbai,West,Ethnic Wear,256.6,177.7,317.8
+2026-12-17,S02,Mumbai,West,Ethnic Wear,190.4,155.5,263.4
+2026-12-18,S02,Mumbai,West,Ethnic Wear,212.6,160.1,270.0
+2026-12-19,S02,Mumbai,West,Ethnic Wear,274.2,188.1,351.8
+2026-12-20,S02,Mumbai,West,Ethnic Wear,264.7,187.8,329.9
+2026-12-21,S02,Mumbai,West,Ethnic Wear,186.1,145.9,258.4
+2026-12-22,S02,Mumbai,West,Ethnic Wear,170.0,129.3,235.6
+2026-12-23,S02,Mumbai,West,Ethnic Wear,176.4,126.7,247.9
+2026-12-24,S02,Mumbai,West,Ethnic Wear,180.6,145.2,258.6
+2026-12-25,S02,Mumbai,West,Ethnic Wear,202.0,142.5,273.3
+2026-12-26,S02,Mumbai,West,Ethnic Wear,248.9,167.3,303.4
+2026-11-29,S02,Mumbai,West,Grocery Staples,1743.6,1149.6,2103.7
+2026-11-30,S02,Mumbai,West,Grocery Staples,1427.1,1083.1,1856.3
+2026-12-01,S02,Mumbai,West,Grocery Staples,1496.6,1027.8,1817.9
+2026-12-02,S02,Mumbai,West,Grocery Staples,1603.5,1017.6,1919.9
+2026-12-03,S02,Mumbai,West,Grocery Staples,1596.9,1017.2,1917.2
+2026-12-04,S02,Mumbai,West,Grocery Staples,1624.2,1089.2,1970.2
+2026-12-05,S02,Mumbai,West,Grocery Staples,1587.6,1104.3,1935.9
+2026-12-06,S02,Mumbai,West,Grocery Staples,1637.1,1082.2,1945.5
+2026-12-07,S02,Mumbai,West,Grocery Staples,1404.6,1002.6,1658.6
+2026-12-08,S02,Mumbai,West,Grocery Staples,1357.0,1013.8,1642.4
+2026-12-09,S02,Mumbai,West,Grocery Staples,1321.9,1011.4,1660.7
+2026-12-10,S02,Mumbai,West,Grocery Staples,1282.1,991.3,1626.7
+2026-12-11,S02,Mumbai,West,Grocery Staples,1267.7,987.5,1658.0
+2026-12-12,S02,Mumbai,West,Grocery Staples,1345.8,1020.4,1743.7
+2026-12-13,S02,Mumbai,West,Grocery Staples,1435.8,1033.8,1724.0
+2026-12-14,S02,Mumbai,West,Grocery Staples,1155.5,860.8,1500.6
+2026-12-15,S02,Mumbai,West,Grocery Staples,1115.5,847.3,1469.7
+2026-12-16,S02,Mumbai,West,Grocery Staples,1214.1,890.7,1584.0
+2026-12-17,S02,Mumbai,West,Grocery Staples,1163.8,904.5,1505.6
+2026-12-18,S02,Mumbai,West,Grocery Staples,1173.1,919.6,1486.5
+2026-12-19,S02,Mumbai,West,Grocery Staples,1282.2,916.3,1532.2
+2026-12-20,S02,Mumbai,West,Grocery Staples,1250.6,953.7,1551.1
+2026-12-21,S02,Mumbai,West,Grocery Staples,1113.4,864.8,1412.3
+2026-12-22,S02,Mumbai,West,Grocery Staples,1103.4,848.7,1416.4
+2026-12-23,S02,Mumbai,West,Grocery Staples,1116.8,872.8,1500.8
+2026-12-24,S02,Mumbai,West,Grocery Staples,1124.6,843.1,1480.5
+2026-12-25,S02,Mumbai,West,Grocery Staples,1128.2,866.3,1552.8
+2026-12-26,S02,Mumbai,West,Grocery Staples,1279.0,1003.8,1750.9
+2026-11-29,S02,Mumbai,West,Home Decor,147.0,107.0,196.8
+2026-11-30,S02,Mumbai,West,Home Decor,127.4,87.7,175.0
+2026-12-01,S02,Mumbai,West,Home Decor,133.4,90.3,176.7
+2026-12-02,S02,Mumbai,West,Home Decor,147.3,97.0,196.6
+2026-12-03,S02,Mumbai,West,Home Decor,148.5,103.4,201.8
+2026-12-04,S02,Mumbai,West,Home Decor,144.7,103.9,208.6
+2026-12-05,S02,Mumbai,West,Home Decor,149.3,114.4,202.8
+2026-12-06,S02,Mumbai,West,Home Decor,153.3,118.7,213.4
+2026-12-07,S02,Mumbai,West,Home Decor,132.8,96.8,182.8
+2026-12-08,S02,Mumbai,West,Home Decor,127.9,97.5,167.0
+2026-12-09,S02,Mumbai,West,Home Decor,131.7,104.0,169.5
+2026-12-10,S02,Mumbai,West,Home Decor,130.7,103.5,168.8
+2026-12-11,S02,Mumbai,West,Home Decor,131.0,98.1,174.2
+2026-12-12,S02,Mumbai,West,Home Decor,135.4,109.9,182.2
+2026-12-13,S02,Mumbai,West,Home Decor,137.6,110.8,178.0
+2026-12-14,S02,Mumbai,West,Home Decor,116.6,89.3,148.8
+2026-12-15,S02,Mumbai,West,Home Decor,99.9,73.7,132.4
+2026-12-16,S02,Mumbai,West,Home Decor,101.8,73.0,130.0
+2026-12-17,S02,Mumbai,West,Home Decor,90.6,75.9,117.9
+2026-12-18,S02,Mumbai,West,Home Decor,102.7,84.7,118.9
+2026-12-19,S02,Mumbai,West,Home Decor,109.8,88.3,136.6
+2026-12-20,S02,Mumbai,West,Home Decor,105.0,84.9,130.5
+2026-12-21,S02,Mumbai,West,Home Decor,86.1,70.7,105.3
+2026-12-22,S02,Mumbai,West,Home Decor,81.2,64.4,101.8
+2026-12-23,S02,Mumbai,West,Home Decor,84.0,71.6,104.7
+2026-12-24,S02,Mumbai,West,Home Decor,84.5,70.7,105.7
+2026-12-25,S02,Mumbai,West,Home Decor,89.6,71.1,116.3
+2026-12-26,S02,Mumbai,West,Home Decor,94.8,79.4,121.0
+2026-11-29,S02,Mumbai,West,Jewellery,91.0,60.4,116.5
+2026-11-30,S02,Mumbai,West,Jewellery,76.8,55.1,98.4
+2026-12-01,S02,Mumbai,West,Jewellery,79.4,57.6,109.4
+2026-12-02,S02,Mumbai,West,Jewellery,101.3,63.1,125.8
+2026-12-03,S02,Mumbai,West,Jewellery,97.5,68.0,120.9
+2026-12-04,S02,Mumbai,West,Jewellery,95.7,62.9,122.2
+2026-12-05,S02,Mumbai,West,Jewellery,96.9,63.2,126.6
+2026-12-06,S02,Mumbai,West,Jewellery,98.8,62.7,120.3
+2026-12-07,S02,Mumbai,West,Jewellery,78.9,55.2,106.6
+2026-12-08,S02,Mumbai,West,Jewellery,75.7,53.4,95.8
+2026-12-09,S02,Mumbai,West,Jewellery,77.7,58.3,96.1
+2026-12-10,S02,Mumbai,West,Jewellery,71.6,56.8,96.5
+2026-12-11,S02,Mumbai,West,Jewellery,77.5,56.1,98.2
+2026-12-12,S02,Mumbai,West,Jewellery,76.3,49.6,102.0
+2026-12-13,S02,Mumbai,West,Jewellery,74.0,52.0,96.6
+2026-12-14,S02,Mumbai,West,Jewellery,61.3,42.0,78.1
+2026-12-15,S02,Mumbai,West,Jewellery,54.2,38.2,64.5
+2026-12-16,S02,Mumbai,West,Jewellery,50.8,35.2,62.3
+2026-12-17,S02,Mumbai,West,Jewellery,34.8,23.1,48.5
+2026-12-18,S02,Mumbai,West,Jewellery,34.8,24.7,46.8
+2026-12-19,S02,Mumbai,West,Jewellery,37.2,27.4,48.8
+2026-12-20,S02,Mumbai,West,Jewellery,36.2,27.8,47.5
+2026-12-21,S02,Mumbai,West,Jewellery,33.1,23.9,42.4
+2026-12-22,S02,Mumbai,West,Jewellery,31.7,24.3,41.6
+2026-12-23,S02,Mumbai,West,Jewellery,33.5,24.2,43.4
+2026-12-24,S02,Mumbai,West,Jewellery,32.5,22.9,42.8
+2026-12-25,S02,Mumbai,West,Jewellery,33.1,23.4,42.4
+2026-12-26,S02,Mumbai,West,Jewellery,36.0,25.1,45.4
+2026-11-29,S02,Mumbai,West,Sweets & Snacks,561.7,374.1,700.7
+2026-11-30,S02,Mumbai,West,Sweets & Snacks,484.2,312.9,615.5
+2026-12-01,S02,Mumbai,West,Sweets & Snacks,518.0,357.3,681.1
+2026-12-02,S02,Mumbai,West,Sweets & Snacks,551.4,366.1,747.9
+2026-12-03,S02,Mumbai,West,Sweets & Snacks,558.0,372.5,754.2
+2026-12-04,S02,Mumbai,West,Sweets & Snacks,588.3,389.7,784.7
+2026-12-05,S02,Mumbai,West,Sweets & Snacks,600.7,429.7,790.6
+2026-12-06,S02,Mumbai,West,Sweets & Snacks,562.6,424.3,732.5
+2026-12-07,S02,Mumbai,West,Sweets & Snacks,487.3,371.3,608.2
+2026-12-08,S02,Mumbai,West,Sweets & Snacks,485.6,340.1,603.7
+2026-12-09,S02,Mumbai,West,Sweets & Snacks,520.0,376.6,652.8
+2026-12-10,S02,Mumbai,West,Sweets & Snacks,515.1,352.8,640.2
+2026-12-11,S02,Mumbai,West,Sweets & Snacks,517.9,364.2,626.4
+2026-12-12,S02,Mumbai,West,Sweets & Snacks,505.6,368.0,640.3
+2026-12-13,S02,Mumbai,West,Sweets & Snacks,505.9,351.1,606.0
+2026-12-14,S02,Mumbai,West,Sweets & Snacks,425.5,290.7,563.1
+2026-12-15,S02,Mumbai,West,Sweets & Snacks,422.8,287.2,552.2
+2026-12-16,S02,Mumbai,West,Sweets & Snacks,455.1,300.8,581.7
+2026-12-17,S02,Mumbai,West,Sweets & Snacks,434.7,291.9,557.3
+2026-12-18,S02,Mumbai,West,Sweets & Snacks,409.2,277.8,512.0
+2026-12-19,S02,Mumbai,West,Sweets & Snacks,456.2,309.9,581.6
+2026-12-20,S02,Mumbai,West,Sweets & Snacks,446.9,308.0,577.4
+2026-12-21,S02,Mumbai,West,Sweets & Snacks,459.0,291.0,540.2
+2026-12-22,S02,Mumbai,West,Sweets & Snacks,444.7,321.5,556.0
+2026-12-23,S02,Mumbai,West,Sweets & Snacks,489.2,348.0,619.1
+2026-12-24,S02,Mumbai,West,Sweets & Snacks,476.3,332.8,614.7
+2026-12-25,S02,Mumbai,West,Sweets & Snacks,472.0,314.2,623.9
+2026-12-26,S02,Mumbai,West,Sweets & Snacks,475.5,337.0,602.5
+2026-11-29,S09,Pune,West,Beverages,335.1,263.7,441.4
+2026-11-30,S09,Pune,West,Beverages,293.7,210.9,363.3
+2026-12-01,S09,Pune,West,Beverages,293.7,214.9,360.7
+2026-12-02,S09,Pune,West,Beverages,319.4,225.5,385.1
+2026-12-03,S09,Pune,West,Beverages,329.5,244.8,402.2
+2026-12-04,S09,Pune,West,Beverages,323.4,234.8,397.6
+2026-12-05,S09,Pune,West,Beverages,332.3,250.0,434.6
+2026-12-06,S09,Pune,West,Beverages,348.2,245.3,439.6
+2026-12-07,S09,Pune,West,Beverages,301.6,232.6,394.9
+2026-12-08,S09,Pune,West,Beverages,280.7,216.3,344.0
+2026-12-09,S09,Pune,West,Beverages,294.8,218.4,380.8
+2026-12-10,S09,Pune,West,Beverages,293.9,212.2,376.2
+2026-12-11,S09,Pune,West,Beverages,285.5,220.1,362.4
+2026-12-12,S09,Pune,West,Beverages,310.7,224.8,411.7
+2026-12-13,S09,Pune,West,Beverages,310.5,226.9,392.4
+2026-12-14,S09,Pune,West,Beverages,290.9,201.1,361.6
+2026-12-15,S09,Pune,West,Beverages,270.8,192.7,348.0
+2026-12-16,S09,Pune,West,Beverages,290.2,215.9,368.0
+2026-12-17,S09,Pune,West,Beverages,289.0,224.5,359.5
+2026-12-18,S09,Pune,West,Beverages,304.0,223.5,363.9
+2026-12-19,S09,Pune,West,Beverages,332.9,253.8,397.1
+2026-12-20,S09,Pune,West,Beverages,353.4,260.2,422.0
+2026-12-21,S09,Pune,West,Beverages,300.0,222.4,363.3
+2026-12-22,S09,Pune,West,Beverages,288.4,224.5,354.4
+2026-12-23,S09,Pune,West,Beverages,311.2,240.8,378.9
+2026-12-24,S09,Pune,West,Beverages,332.0,247.3,400.3
+2026-12-25,S09,Pune,West,Beverages,344.5,243.5,411.5
+2026-12-26,S09,Pune,West,Beverages,379.2,282.5,429.8
+2026-11-29,S09,Pune,West,Dry Fruits & Gifting,193.9,135.6,235.9
+2026-11-30,S09,Pune,West,Dry Fruits & Gifting,169.2,127.1,206.8
+2026-12-01,S09,Pune,West,Dry Fruits & Gifting,174.2,137.8,226.2
+2026-12-02,S09,Pune,West,Dry Fruits & Gifting,204.1,149.9,240.8
+2026-12-03,S09,Pune,West,Dry Fruits & Gifting,198.9,142.6,230.3
+2026-12-04,S09,Pune,West,Dry Fruits & Gifting,190.4,143.8,238.9
+2026-12-05,S09,Pune,West,Dry Fruits & Gifting,193.5,142.5,235.7
+2026-12-06,S09,Pune,West,Dry Fruits & Gifting,207.2,154.2,270.4
+2026-12-07,S09,Pune,West,Dry Fruits & Gifting,188.4,145.2,231.2
+2026-12-08,S09,Pune,West,Dry Fruits & Gifting,189.1,144.9,222.4
+2026-12-09,S09,Pune,West,Dry Fruits & Gifting,187.0,130.0,218.2
+2026-12-10,S09,Pune,West,Dry Fruits & Gifting,179.8,129.6,211.0
+2026-12-11,S09,Pune,West,Dry Fruits & Gifting,173.2,125.3,207.8
+2026-12-12,S09,Pune,West,Dry Fruits & Gifting,183.3,135.2,230.9
+2026-12-13,S09,Pune,West,Dry Fruits & Gifting,181.1,141.9,217.1
+2026-12-14,S09,Pune,West,Dry Fruits & Gifting,161.4,121.6,198.5
+2026-12-15,S09,Pune,West,Dry Fruits & Gifting,160.1,121.9,192.7
+2026-12-16,S09,Pune,West,Dry Fruits & Gifting,151.6,122.0,185.0
+2026-12-17,S09,Pune,West,Dry Fruits & Gifting,137.7,113.6,171.9
+2026-12-18,S09,Pune,West,Dry Fruits & Gifting,144.9,118.0,183.8
+2026-12-19,S09,Pune,West,Dry Fruits & Gifting,170.8,129.7,220.6
+2026-12-20,S09,Pune,West,Dry Fruits & Gifting,172.1,129.9,226.6
+2026-12-21,S09,Pune,West,Dry Fruits & Gifting,153.5,120.6,195.1
+2026-12-22,S09,Pune,West,Dry Fruits & Gifting,163.5,120.9,205.8
+2026-12-23,S09,Pune,West,Dry Fruits & Gifting,173.2,131.4,228.3
+2026-12-24,S09,Pune,West,Dry Fruits & Gifting,197.2,143.4,241.4
+2026-12-25,S09,Pune,West,Dry Fruits & Gifting,202.8,135.1,265.8
+2026-12-26,S09,Pune,West,Dry Fruits & Gifting,201.1,152.6,251.1
+2026-11-29,S09,Pune,West,Electronics,57.1,40.5,79.4
+2026-11-30,S09,Pune,West,Electronics,47.7,32.3,63.2
+2026-12-01,S09,Pune,West,Electronics,50.8,37.7,72.8
+2026-12-02,S09,Pune,West,Electronics,57.2,41.8,73.6
+2026-12-03,S09,Pune,West,Electronics,56.6,41.9,75.5
+2026-12-04,S09,Pune,West,Electronics,58.9,40.3,78.5
+2026-12-05,S09,Pune,West,Electronics,61.8,47.6,83.6
+2026-12-06,S09,Pune,West,Electronics,59.1,45.7,77.6
+2026-12-07,S09,Pune,West,Electronics,52.1,38.6,66.1
+2026-12-08,S09,Pune,West,Electronics,47.9,35.3,63.3
+2026-12-09,S09,Pune,West,Electronics,49.5,37.1,67.2
+2026-12-10,S09,Pune,West,Electronics,47.9,35.3,67.5
+2026-12-11,S09,Pune,West,Electronics,49.0,32.7,64.1
+2026-12-12,S09,Pune,West,Electronics,54.8,37.5,72.2
+2026-12-13,S09,Pune,West,Electronics,51.3,36.4,65.1
+2026-12-14,S09,Pune,West,Electronics,44.0,31.0,58.0
+2026-12-15,S09,Pune,West,Electronics,43.2,29.7,57.9
+2026-12-16,S09,Pune,West,Electronics,44.1,30.4,59.1
+2026-12-17,S09,Pune,West,Electronics,41.8,25.7,56.0
+2026-12-18,S09,Pune,West,Electronics,40.9,27.0,51.6
+2026-12-19,S09,Pune,West,Electronics,44.8,33.7,58.5
+2026-12-20,S09,Pune,West,Electronics,42.7,30.8,56.1
+2026-12-21,S09,Pune,West,Electronics,36.4,25.1,49.8
+2026-12-22,S09,Pune,West,Electronics,36.2,25.1,46.8
+2026-12-23,S09,Pune,West,Electronics,38.1,28.7,50.6
+2026-12-24,S09,Pune,West,Electronics,38.6,26.5,51.1
+2026-12-25,S09,Pune,West,Electronics,39.9,25.0,54.7
+2026-12-26,S09,Pune,West,Electronics,46.0,32.6,61.8
+2026-11-29,S09,Pune,West,Ethnic Wear,298.9,210.3,395.3
+2026-11-30,S09,Pune,West,Ethnic Wear,246.8,186.8,316.9
+2026-12-01,S09,Pune,West,Ethnic Wear,263.6,191.0,345.3
+2026-12-02,S09,Pune,West,Ethnic Wear,280.0,178.1,346.8
+2026-12-03,S09,Pune,West,Ethnic Wear,279.2,187.3,330.6
+2026-12-04,S09,Pune,West,Ethnic Wear,268.8,191.1,334.3
+2026-12-05,S09,Pune,West,Ethnic Wear,302.8,218.0,396.0
+2026-12-06,S09,Pune,West,Ethnic Wear,322.6,216.9,414.8
+2026-12-07,S09,Pune,West,Ethnic Wear,263.0,194.4,333.5
+2026-12-08,S09,Pune,West,Ethnic Wear,238.5,167.1,308.4
+2026-12-09,S09,Pune,West,Ethnic Wear,242.4,176.2,328.5
+2026-12-10,S09,Pune,West,Ethnic Wear,246.1,173.0,311.2
+2026-12-11,S09,Pune,West,Ethnic Wear,232.2,163.0,294.0
+2026-12-12,S09,Pune,West,Ethnic Wear,219.0,156.3,268.4
+2026-12-13,S09,Pune,West,Ethnic Wear,216.0,151.9,259.7
+2026-12-14,S09,Pune,West,Ethnic Wear,184.6,118.7,212.3
+2026-12-15,S09,Pune,West,Ethnic Wear,162.7,112.7,203.0
+2026-12-16,S09,Pune,West,Ethnic Wear,159.4,120.2,200.3
+2026-12-17,S09,Pune,West,Ethnic Wear,124.0,99.8,161.8
+2026-12-18,S09,Pune,West,Ethnic Wear,120.0,97.4,160.6
+2026-12-19,S09,Pune,West,Ethnic Wear,125.8,95.1,168.5
+2026-12-20,S09,Pune,West,Ethnic Wear,118.9,94.3,159.2
+2026-12-21,S09,Pune,West,Ethnic Wear,104.7,89.6,134.6
+2026-12-22,S09,Pune,West,Ethnic Wear,103.6,81.8,130.2
+2026-12-23,S09,Pune,West,Ethnic Wear,104.9,89.7,130.9
+2026-12-24,S09,Pune,West,Ethnic Wear,104.1,89.3,131.2
+2026-12-25,S09,Pune,West,Ethnic Wear,113.6,86.6,135.5
+2026-12-26,S09,Pune,West,Ethnic Wear,128.1,116.6,154.8
+2026-11-29,S09,Pune,West,Grocery Staples,985.5,710.1,1239.0
+2026-11-30,S09,Pune,West,Grocery Staples,839.4,659.5,1041.0
+2026-12-01,S09,Pune,West,Grocery Staples,888.7,677.1,1111.4
+2026-12-02,S09,Pune,West,Grocery Staples,965.4,672.1,1264.3
+2026-12-03,S09,Pune,West,Grocery Staples,944.5,658.8,1182.4
+2026-12-04,S09,Pune,West,Grocery Staples,994.2,703.4,1243.9
+2026-12-05,S09,Pune,West,Grocery Staples,985.4,752.0,1188.6
+2026-12-06,S09,Pune,West,Grocery Staples,1015.9,768.9,1252.0
+2026-12-07,S09,Pune,West,Grocery Staples,948.2,709.9,1142.3
+2026-12-08,S09,Pune,West,Grocery Staples,854.8,667.6,1087.2
+2026-12-09,S09,Pune,West,Grocery Staples,906.1,656.1,1122.4
+2026-12-10,S09,Pune,West,Grocery Staples,847.9,648.7,1080.0
+2026-12-11,S09,Pune,West,Grocery Staples,872.5,628.9,1097.5
+2026-12-12,S09,Pune,West,Grocery Staples,881.1,685.2,1134.4
+2026-12-13,S09,Pune,West,Grocery Staples,945.8,638.6,1118.7
+2026-12-14,S09,Pune,West,Grocery Staples,833.1,582.7,1040.4
+2026-12-15,S09,Pune,West,Grocery Staples,801.5,560.4,1012.4
+2026-12-16,S09,Pune,West,Grocery Staples,793.1,568.8,1069.7
+2026-12-17,S09,Pune,West,Grocery Staples,753.5,606.3,1015.6
+2026-12-18,S09,Pune,West,Grocery Staples,753.2,606.7,1065.4
+2026-12-19,S09,Pune,West,Grocery Staples,794.8,626.0,1051.4
+2026-12-20,S09,Pune,West,Grocery Staples,793.4,640.8,1054.6
+2026-12-21,S09,Pune,West,Grocery Staples,725.8,533.2,955.8
+2026-12-22,S09,Pune,West,Grocery Staples,716.4,563.9,931.7
+2026-12-23,S09,Pune,West,Grocery Staples,684.1,582.2,959.8
+2026-12-24,S09,Pune,West,Grocery Staples,723.5,543.4,976.2
+2026-12-25,S09,Pune,West,Grocery Staples,758.4,572.0,989.7
+2026-12-26,S09,Pune,West,Grocery Staples,759.5,609.4,1043.4
+2026-11-29,S09,Pune,West,Home Decor,76.9,49.8,93.8
+2026-11-30,S09,Pune,West,Home Decor,63.0,46.4,86.2
+2026-12-01,S09,Pune,West,Home Decor,67.2,47.4,94.9
+2026-12-02,S09,Pune,West,Home Decor,77.3,54.7,115.9
+2026-12-03,S09,Pune,West,Home Decor,78.2,58.2,112.8
+2026-12-04,S09,Pune,West,Home Decor,78.6,56.6,111.0
+2026-12-05,S09,Pune,West,Home Decor,81.2,66.1,102.9
+2026-12-06,S09,Pune,West,Home Decor,82.6,61.3,105.2
+2026-12-07,S09,Pune,West,Home Decor,70.9,55.2,91.7
+2026-12-08,S09,Pune,West,Home Decor,68.1,53.5,85.1
+2026-12-09,S09,Pune,West,Home Decor,69.6,51.5,90.8
+2026-12-10,S09,Pune,West,Home Decor,70.6,52.5,90.5
+2026-12-11,S09,Pune,West,Home Decor,71.4,49.3,95.1
+2026-12-12,S09,Pune,West,Home Decor,75.9,60.2,97.7
+2026-12-13,S09,Pune,West,Home Decor,73.4,65.1,93.8
+2026-12-14,S09,Pune,West,Home Decor,61.2,46.6,78.4
+2026-12-15,S09,Pune,West,Home Decor,58.9,44.6,73.7
+2026-12-16,S09,Pune,West,Home Decor,62.8,44.8,81.9
+2026-12-17,S09,Pune,West,Home Decor,58.2,42.7,73.6
+2026-12-18,S09,Pune,West,Home Decor,55.8,41.4,72.2
+2026-12-19,S09,Pune,West,Home Decor,58.8,43.8,74.0
+2026-12-20,S09,Pune,West,Home Decor,59.5,49.3,74.9
+2026-12-21,S09,Pune,West,Home Decor,51.2,33.6,63.7
+2026-12-22,S09,Pune,West,Home Decor,49.7,35.6,62.8
+2026-12-23,S09,Pune,West,Home Decor,53.3,36.9,65.2
+2026-12-24,S09,Pune,West,Home Decor,49.4,34.6,65.1
+2026-12-25,S09,Pune,West,Home Decor,52.0,34.5,69.5
+2026-12-26,S09,Pune,West,Home Decor,56.1,41.8,70.0
+2026-11-29,S09,Pune,West,Jewellery,51.7,36.0,67.8
+2026-11-30,S09,Pune,West,Jewellery,42.9,32.6,60.5
+2026-12-01,S09,Pune,West,Jewellery,45.7,34.2,68.8
+2026-12-02,S09,Pune,West,Jewellery,52.6,39.5,74.5
+2026-12-03,S09,Pune,West,Jewellery,54.6,38.7,78.2
+2026-12-04,S09,Pune,West,Jewellery,57.8,43.8,85.7
+2026-12-05,S09,Pune,West,Jewellery,56.1,41.8,77.8
+2026-12-06,S09,Pune,West,Jewellery,53.1,41.6,77.2
+2026-12-07,S09,Pune,West,Jewellery,44.6,36.0,63.6
+2026-12-08,S09,Pune,West,Jewellery,41.1,33.0,58.9
+2026-12-09,S09,Pune,West,Jewellery,41.8,31.7,59.9
+2026-12-10,S09,Pune,West,Jewellery,40.3,30.8,56.5
+2026-12-11,S09,Pune,West,Jewellery,38.5,29.5,53.9
+2026-12-12,S09,Pune,West,Jewellery,40.9,32.0,58.9
+2026-12-13,S09,Pune,West,Jewellery,38.3,31.0,50.9
+2026-12-14,S09,Pune,West,Jewellery,32.0,24.3,43.3
+2026-12-15,S09,Pune,West,Jewellery,28.0,23.5,40.8
+2026-12-16,S09,Pune,West,Jewellery,27.9,21.4,42.0
+2026-12-17,S09,Pune,West,Jewellery,20.0,14.0,35.8
+2026-12-18,S09,Pune,West,Jewellery,20.3,13.0,30.3
+2026-12-19,S09,Pune,West,Jewellery,20.8,14.2,30.6
+2026-12-20,S09,Pune,West,Jewellery,21.4,13.1,26.5
+2026-12-21,S09,Pune,West,Jewellery,19.0,9.9,23.8
+2026-12-22,S09,Pune,West,Jewellery,18.7,9.7,23.2
+2026-12-23,S09,Pune,West,Jewellery,19.5,9.8,24.3
+2026-12-24,S09,Pune,West,Jewellery,18.2,11.1,23.3
+2026-12-25,S09,Pune,West,Jewellery,19.3,11.9,25.7
+2026-12-26,S09,Pune,West,Jewellery,22.5,16.0,32.4
+2026-11-29,S09,Pune,West,Sweets & Snacks,390.2,272.3,503.1
+2026-11-30,S09,Pune,West,Sweets & Snacks,343.1,225.1,415.6
+2026-12-01,S09,Pune,West,Sweets & Snacks,355.4,248.4,446.8
+2026-12-02,S09,Pune,West,Sweets & Snacks,377.8,262.4,453.6
+2026-12-03,S09,Pune,West,Sweets & Snacks,368.3,256.6,507.3
+2026-12-04,S09,Pune,West,Sweets & Snacks,361.5,261.8,494.0
+2026-12-05,S09,Pune,West,Sweets & Snacks,393.4,312.8,563.0
+2026-12-06,S09,Pune,West,Sweets & Snacks,416.7,321.1,638.8
+2026-12-07,S09,Pune,West,Sweets & Snacks,356.3,260.8,450.7
+2026-12-08,S09,Pune,West,Sweets & Snacks,323.9,258.2,439.2
+2026-12-09,S09,Pune,West,Sweets & Snacks,337.9,254.0,406.2
+2026-12-10,S09,Pune,West,Sweets & Snacks,352.1,275.7,467.2
+2026-12-11,S09,Pune,West,Sweets & Snacks,346.0,263.9,456.8
+2026-12-12,S09,Pune,West,Sweets & Snacks,354.0,271.3,501.6
+2026-12-13,S09,Pune,West,Sweets & Snacks,346.3,264.2,461.4
+2026-12-14,S09,Pune,West,Sweets & Snacks,288.8,218.7,367.3
+2026-12-15,S09,Pune,West,Sweets & Snacks,283.8,218.5,384.0
+2026-12-16,S09,Pune,West,Sweets & Snacks,283.8,215.2,373.7
+2026-12-17,S09,Pune,West,Sweets & Snacks,265.3,191.9,352.3
+2026-12-18,S09,Pune,West,Sweets & Snacks,264.3,190.0,343.0
+2026-12-19,S09,Pune,West,Sweets & Snacks,283.0,208.7,389.8
+2026-12-20,S09,Pune,West,Sweets & Snacks,297.3,216.6,401.6
+2026-12-21,S09,Pune,West,Sweets & Snacks,279.1,212.2,365.4
+2026-12-22,S09,Pune,West,Sweets & Snacks,286.7,226.8,354.2
+2026-12-23,S09,Pune,West,Sweets & Snacks,296.6,233.3,395.0
+2026-12-24,S09,Pune,West,Sweets & Snacks,308.3,229.8,418.5
+2026-12-25,S09,Pune,West,Sweets & Snacks,328.3,240.2,464.5
+2026-12-26,S09,Pune,West,Sweets & Snacks,317.0,245.6,453.9

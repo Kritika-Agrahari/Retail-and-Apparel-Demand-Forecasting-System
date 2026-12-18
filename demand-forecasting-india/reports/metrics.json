@@ -1,0 +1,65 @@
+{
+  "selected_model": "poisson_63",
+  "val_WAPE_india": 0.18753541789474554,
+  "val_WAPE_gregorian_only": 0.21019053337056984,
+  "test": {
+    "pred_india": {
+      "WAPE": 0.1884,
+      "MAE": 58.33778,
+      "RMSE": 109.50915,
+      "sMAPE": 0.20456,
+      "Bias": -0.0328
+    },
+    "pred_gregorian": {
+      "WAPE": 0.2247,
+      "MAE": 69.57915,
+      "RMSE": 127.50142,
+      "sMAPE": 0.25234,
+      "Bias": -0.01862
+    },
+    "pred_festival_aligned": {
+      "WAPE": 0.26676,
+      "MAE": 82.6011,
+      "RMSE": 143.6275,
+      "sMAPE": 0.309,
+      "Bias": 0.00588
+    },
+    "pred_seasonal_naive": {
+      "WAPE": 0.33283,
+      "MAE": 103.06022,
+      "RMSE": 184.23743,
+      "sMAPE": 0.37146,
+      "Bias": -0.05851
+    },
+    "pred_moving_avg_28": {
+      "WAPE": 0.30682,
+      "MAE": 95.00654,
+      "RMSE": 163.54618,
+      "sMAPE": 0.3668,
+      "Bias": -0.019
+    }
+  },
+  "test_interval_80": {
+    "nominal": 0.8,
+    "coverage": 0.7346656976744186,
+    "mean_width": 165.3419645636223
+  },
+  "walk_forward_cv_mean": {
+    "WAPE_india": 0.19385,
+    "WAPE_gregorian": 0.21989,
+    "WAPE_seasonal_naive": 0.31539
+  },
+  "splits": {
+    "val_start": "2024-07-01",
+    "test_start": "2025-07-01",
+    "embargo_days": 28,
+    "horizon": 28,
+    "warmup_days": 365
+  },
+  "n_features": {
+    "india": 76,
+    "gregorian_only": 37
+  },
+  "train_rows": 158400,
+  "test_rows": 41280
+}
